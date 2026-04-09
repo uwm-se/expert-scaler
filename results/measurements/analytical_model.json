@@ -1,0 +1,2620 @@
+{
+  "models": [
+    {
+      "model": "Mixtral-8x7B",
+      "config": {
+        "name": "Mixtral-8x7B",
+        "experts": 8,
+        "top_k": 2,
+        "layers": 32,
+        "expert_gb": 0.33,
+        "hidden": 4096,
+        "baseline_tps": 16.7
+      },
+      "throughput_vs_replicas": [
+        {
+          "baseline_throughput_tps": 16.7,
+          "ef_throughput_tps": 20.7,
+          "throughput_gain_pct": 24.0,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.875,
+          "baseline_cov": 0.07,
+          "ef_cov": 0.049,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 0.0,
+          "gini": 0.0,
+          "avg_replicas": 1
+        },
+        {
+          "baseline_throughput_tps": 16.7,
+          "ef_throughput_tps": 21.0,
+          "throughput_gain_pct": 25.88,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.75,
+          "baseline_cov": 0.07,
+          "ef_cov": 0.049,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 4.55,
+          "gini": 0.0,
+          "avg_replicas": 2
+        },
+        {
+          "baseline_throughput_tps": 16.7,
+          "ef_throughput_tps": 21.3,
+          "throughput_gain_pct": 27.75,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.625,
+          "baseline_cov": 0.07,
+          "ef_cov": 0.049,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 9.1,
+          "gini": 0.0,
+          "avg_replicas": 3
+        },
+        {
+          "baseline_throughput_tps": 16.7,
+          "ef_throughput_tps": 21.6,
+          "throughput_gain_pct": 29.62,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.5,
+          "baseline_cov": 0.07,
+          "ef_cov": 0.049,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 13.65,
+          "gini": 0.0,
+          "avg_replicas": 4
+        },
+        {
+          "baseline_throughput_tps": 16.7,
+          "ef_throughput_tps": 22.3,
+          "throughput_gain_pct": 33.38,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.25,
+          "baseline_cov": 0.07,
+          "ef_cov": 0.049,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 22.76,
+          "gini": 0.0,
+          "avg_replicas": 6
+        },
+        {
+          "baseline_throughput_tps": 16.7,
+          "ef_throughput_tps": 22.9,
+          "throughput_gain_pct": 37.13,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.0,
+          "baseline_cov": 0.07,
+          "ef_cov": 0.049,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 31.86,
+          "gini": 0.0,
+          "avg_replicas": 8
+        },
+        {
+          "baseline_throughput_tps": 16.7,
+          "ef_throughput_tps": 20.7,
+          "throughput_gain_pct": 24.0,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.875,
+          "baseline_cov": 0.077,
+          "ef_cov": 0.0539,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 0.0,
+          "gini": 0.1,
+          "avg_replicas": 1
+        },
+        {
+          "baseline_throughput_tps": 16.7,
+          "ef_throughput_tps": 21.0,
+          "throughput_gain_pct": 25.88,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.75,
+          "baseline_cov": 0.077,
+          "ef_cov": 0.0539,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 4.55,
+          "gini": 0.1,
+          "avg_replicas": 2
+        },
+        {
+          "baseline_throughput_tps": 16.7,
+          "ef_throughput_tps": 21.3,
+          "throughput_gain_pct": 27.75,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.625,
+          "baseline_cov": 0.077,
+          "ef_cov": 0.0539,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 9.1,
+          "gini": 0.1,
+          "avg_replicas": 3
+        },
+        {
+          "baseline_throughput_tps": 16.7,
+          "ef_throughput_tps": 21.6,
+          "throughput_gain_pct": 29.62,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.5,
+          "baseline_cov": 0.077,
+          "ef_cov": 0.0539,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 13.65,
+          "gini": 0.1,
+          "avg_replicas": 4
+        },
+        {
+          "baseline_throughput_tps": 16.7,
+          "ef_throughput_tps": 22.3,
+          "throughput_gain_pct": 33.38,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.25,
+          "baseline_cov": 0.077,
+          "ef_cov": 0.0539,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 22.76,
+          "gini": 0.1,
+          "avg_replicas": 6
+        },
+        {
+          "baseline_throughput_tps": 16.7,
+          "ef_throughput_tps": 22.9,
+          "throughput_gain_pct": 37.13,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.0,
+          "baseline_cov": 0.077,
+          "ef_cov": 0.0539,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 31.86,
+          "gini": 0.1,
+          "avg_replicas": 8
+        },
+        {
+          "baseline_throughput_tps": 16.7,
+          "ef_throughput_tps": 20.7,
+          "throughput_gain_pct": 24.0,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.875,
+          "baseline_cov": 0.091,
+          "ef_cov": 0.0637,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 0.0,
+          "gini": 0.3,
+          "avg_replicas": 1
+        },
+        {
+          "baseline_throughput_tps": 16.7,
+          "ef_throughput_tps": 21.0,
+          "throughput_gain_pct": 25.87,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.75,
+          "baseline_cov": 0.091,
+          "ef_cov": 0.0637,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 4.55,
+          "gini": 0.3,
+          "avg_replicas": 2
+        },
+        {
+          "baseline_throughput_tps": 16.7,
+          "ef_throughput_tps": 21.3,
+          "throughput_gain_pct": 27.75,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.625,
+          "baseline_cov": 0.091,
+          "ef_cov": 0.0637,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 9.1,
+          "gini": 0.3,
+          "avg_replicas": 3
+        },
+        {
+          "baseline_throughput_tps": 16.7,
+          "ef_throughput_tps": 21.6,
+          "throughput_gain_pct": 29.62,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.5,
+          "baseline_cov": 0.091,
+          "ef_cov": 0.0637,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 13.65,
+          "gini": 0.3,
+          "avg_replicas": 4
+        },
+        {
+          "baseline_throughput_tps": 16.7,
+          "ef_throughput_tps": 22.3,
+          "throughput_gain_pct": 33.38,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.25,
+          "baseline_cov": 0.091,
+          "ef_cov": 0.0637,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 22.76,
+          "gini": 0.3,
+          "avg_replicas": 6
+        },
+        {
+          "baseline_throughput_tps": 16.7,
+          "ef_throughput_tps": 22.9,
+          "throughput_gain_pct": 37.12,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.0,
+          "baseline_cov": 0.091,
+          "ef_cov": 0.0637,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 31.86,
+          "gini": 0.3,
+          "avg_replicas": 8
+        },
+        {
+          "baseline_throughput_tps": 16.7,
+          "ef_throughput_tps": 20.7,
+          "throughput_gain_pct": 24.0,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.875,
+          "baseline_cov": 0.105,
+          "ef_cov": 0.0735,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 0.0,
+          "gini": 0.5,
+          "avg_replicas": 1
+        },
+        {
+          "baseline_throughput_tps": 16.7,
+          "ef_throughput_tps": 21.0,
+          "throughput_gain_pct": 25.88,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.75,
+          "baseline_cov": 0.105,
+          "ef_cov": 0.0735,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 4.55,
+          "gini": 0.5,
+          "avg_replicas": 2
+        },
+        {
+          "baseline_throughput_tps": 16.7,
+          "ef_throughput_tps": 21.3,
+          "throughput_gain_pct": 27.75,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.625,
+          "baseline_cov": 0.105,
+          "ef_cov": 0.0735,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 9.1,
+          "gini": 0.5,
+          "avg_replicas": 3
+        },
+        {
+          "baseline_throughput_tps": 16.7,
+          "ef_throughput_tps": 21.6,
+          "throughput_gain_pct": 29.63,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.5,
+          "baseline_cov": 0.105,
+          "ef_cov": 0.0735,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 13.65,
+          "gini": 0.5,
+          "avg_replicas": 4
+        },
+        {
+          "baseline_throughput_tps": 16.7,
+          "ef_throughput_tps": 22.3,
+          "throughput_gain_pct": 33.38,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.25,
+          "baseline_cov": 0.105,
+          "ef_cov": 0.0735,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 22.76,
+          "gini": 0.5,
+          "avg_replicas": 6
+        },
+        {
+          "baseline_throughput_tps": 16.7,
+          "ef_throughput_tps": 22.9,
+          "throughput_gain_pct": 37.13,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.0,
+          "baseline_cov": 0.105,
+          "ef_cov": 0.0735,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 31.86,
+          "gini": 0.5,
+          "avg_replicas": 8
+        }
+      ],
+      "comm_vs_replicas": [
+        {
+          "total_dispatches": 2048,
+          "remote_dispatches": 1792,
+          "p_remote": 0.875,
+          "comm_bytes": 14680064,
+          "comm_gb": 0.0147,
+          "avg_replicas": 1,
+          "gini": 0.0
+        },
+        {
+          "total_dispatches": 2048,
+          "remote_dispatches": 1926,
+          "p_remote": 0.875,
+          "comm_bytes": 15781068,
+          "comm_gb": 0.0158,
+          "avg_replicas": 1,
+          "gini": 0.15
+        },
+        {
+          "total_dispatches": 2048,
+          "remote_dispatches": 2060,
+          "p_remote": 0.875,
+          "comm_bytes": 16882073,
+          "comm_gb": 0.0169,
+          "avg_replicas": 1,
+          "gini": 0.3
+        },
+        {
+          "total_dispatches": 2048,
+          "remote_dispatches": 1536,
+          "p_remote": 0.75,
+          "comm_bytes": 12582912,
+          "comm_gb": 0.0126,
+          "avg_replicas": 2,
+          "gini": 0.0
+        },
+        {
+          "total_dispatches": 2048,
+          "remote_dispatches": 1651,
+          "p_remote": 0.75,
+          "comm_bytes": 13526630,
+          "comm_gb": 0.0135,
+          "avg_replicas": 2,
+          "gini": 0.15
+        },
+        {
+          "total_dispatches": 2048,
+          "remote_dispatches": 1766,
+          "p_remote": 0.75,
+          "comm_bytes": 14470348,
+          "comm_gb": 0.0145,
+          "avg_replicas": 2,
+          "gini": 0.3
+        },
+        {
+          "total_dispatches": 2048,
+          "remote_dispatches": 1280,
+          "p_remote": 0.625,
+          "comm_bytes": 10485760,
+          "comm_gb": 0.0105,
+          "avg_replicas": 3,
+          "gini": 0.0
+        },
+        {
+          "total_dispatches": 2048,
+          "remote_dispatches": 1376,
+          "p_remote": 0.625,
+          "comm_bytes": 11272192,
+          "comm_gb": 0.0113,
+          "avg_replicas": 3,
+          "gini": 0.15
+        },
+        {
+          "total_dispatches": 2048,
+          "remote_dispatches": 1472,
+          "p_remote": 0.625,
+          "comm_bytes": 12058624,
+          "comm_gb": 0.0121,
+          "avg_replicas": 3,
+          "gini": 0.3
+        },
+        {
+          "total_dispatches": 2048,
+          "remote_dispatches": 1024,
+          "p_remote": 0.5,
+          "comm_bytes": 8388608,
+          "comm_gb": 0.0084,
+          "avg_replicas": 4,
+          "gini": 0.0
+        },
+        {
+          "total_dispatches": 2048,
+          "remote_dispatches": 1100,
+          "p_remote": 0.5,
+          "comm_bytes": 9017753,
+          "comm_gb": 0.009,
+          "avg_replicas": 4,
+          "gini": 0.15
+        },
+        {
+          "total_dispatches": 2048,
+          "remote_dispatches": 1177,
+          "p_remote": 0.5,
+          "comm_bytes": 9646899,
+          "comm_gb": 0.0096,
+          "avg_replicas": 4,
+          "gini": 0.3
+        },
+        {
+          "total_dispatches": 2048,
+          "remote_dispatches": 512,
+          "p_remote": 0.25,
+          "comm_bytes": 4194304,
+          "comm_gb": 0.0042,
+          "avg_replicas": 6,
+          "gini": 0.0
+        },
+        {
+          "total_dispatches": 2048,
+          "remote_dispatches": 550,
+          "p_remote": 0.25,
+          "comm_bytes": 4508876,
+          "comm_gb": 0.0045,
+          "avg_replicas": 6,
+          "gini": 0.15
+        },
+        {
+          "total_dispatches": 2048,
+          "remote_dispatches": 588,
+          "p_remote": 0.25,
+          "comm_bytes": 4823449,
+          "comm_gb": 0.0048,
+          "avg_replicas": 6,
+          "gini": 0.3
+        },
+        {
+          "total_dispatches": 2048,
+          "remote_dispatches": 0,
+          "p_remote": 0.0,
+          "comm_bytes": 0,
+          "comm_gb": 0.0,
+          "avg_replicas": 8,
+          "gini": 0.0
+        },
+        {
+          "total_dispatches": 2048,
+          "remote_dispatches": 0,
+          "p_remote": 0.0,
+          "comm_bytes": 0,
+          "comm_gb": 0.0,
+          "avg_replicas": 8,
+          "gini": 0.15
+        },
+        {
+          "total_dispatches": 2048,
+          "remote_dispatches": 0,
+          "p_remote": 0.0,
+          "comm_bytes": 0,
+          "comm_gb": 0.0,
+          "avg_replicas": 8,
+          "gini": 0.3
+        }
+      ],
+      "memory_vs_hot_experts": [
+        {
+          "num_hot_experts": 1,
+          "replicas_per_hot_expert": 2,
+          "total_replicas": 32,
+          "total_memory_gb": 10.56,
+          "per_gpu_memory_gb": 1.32,
+          "pct_gpu_capacity": 1.65,
+          "hot_fraction": 0.1
+        },
+        {
+          "num_hot_experts": 1,
+          "replicas_per_hot_expert": 3,
+          "total_replicas": 64,
+          "total_memory_gb": 21.12,
+          "per_gpu_memory_gb": 2.64,
+          "pct_gpu_capacity": 3.3,
+          "hot_fraction": 0.1
+        },
+        {
+          "num_hot_experts": 1,
+          "replicas_per_hot_expert": 4,
+          "total_replicas": 96,
+          "total_memory_gb": 31.68,
+          "per_gpu_memory_gb": 3.96,
+          "pct_gpu_capacity": 4.95,
+          "hot_fraction": 0.1
+        },
+        {
+          "num_hot_experts": 1,
+          "replicas_per_hot_expert": 2,
+          "total_replicas": 32,
+          "total_memory_gb": 10.56,
+          "per_gpu_memory_gb": 1.32,
+          "pct_gpu_capacity": 1.65,
+          "hot_fraction": 0.2
+        },
+        {
+          "num_hot_experts": 1,
+          "replicas_per_hot_expert": 3,
+          "total_replicas": 64,
+          "total_memory_gb": 21.12,
+          "per_gpu_memory_gb": 2.64,
+          "pct_gpu_capacity": 3.3,
+          "hot_fraction": 0.2
+        },
+        {
+          "num_hot_experts": 1,
+          "replicas_per_hot_expert": 4,
+          "total_replicas": 96,
+          "total_memory_gb": 31.68,
+          "per_gpu_memory_gb": 3.96,
+          "pct_gpu_capacity": 4.95,
+          "hot_fraction": 0.2
+        },
+        {
+          "num_hot_experts": 2,
+          "replicas_per_hot_expert": 2,
+          "total_replicas": 64,
+          "total_memory_gb": 21.12,
+          "per_gpu_memory_gb": 2.64,
+          "pct_gpu_capacity": 3.3,
+          "hot_fraction": 0.3
+        },
+        {
+          "num_hot_experts": 2,
+          "replicas_per_hot_expert": 3,
+          "total_replicas": 128,
+          "total_memory_gb": 42.24,
+          "per_gpu_memory_gb": 5.28,
+          "pct_gpu_capacity": 6.6,
+          "hot_fraction": 0.3
+        },
+        {
+          "num_hot_experts": 2,
+          "replicas_per_hot_expert": 4,
+          "total_replicas": 192,
+          "total_memory_gb": 63.36,
+          "per_gpu_memory_gb": 7.92,
+          "pct_gpu_capacity": 9.9,
+          "hot_fraction": 0.3
+        },
+        {
+          "num_hot_experts": 4,
+          "replicas_per_hot_expert": 2,
+          "total_replicas": 128,
+          "total_memory_gb": 42.24,
+          "per_gpu_memory_gb": 5.28,
+          "pct_gpu_capacity": 6.6,
+          "hot_fraction": 0.5
+        },
+        {
+          "num_hot_experts": 4,
+          "replicas_per_hot_expert": 3,
+          "total_replicas": 256,
+          "total_memory_gb": 84.48,
+          "per_gpu_memory_gb": 10.56,
+          "pct_gpu_capacity": 13.2,
+          "hot_fraction": 0.5
+        },
+        {
+          "num_hot_experts": 4,
+          "replicas_per_hot_expert": 4,
+          "total_replicas": 384,
+          "total_memory_gb": 126.72,
+          "per_gpu_memory_gb": 15.84,
+          "pct_gpu_capacity": 19.8,
+          "hot_fraction": 0.5
+        },
+        {
+          "num_hot_experts": 6,
+          "replicas_per_hot_expert": 2,
+          "total_replicas": 192,
+          "total_memory_gb": 63.36,
+          "per_gpu_memory_gb": 7.92,
+          "pct_gpu_capacity": 9.9,
+          "hot_fraction": 0.75
+        },
+        {
+          "num_hot_experts": 6,
+          "replicas_per_hot_expert": 3,
+          "total_replicas": 384,
+          "total_memory_gb": 126.72,
+          "per_gpu_memory_gb": 15.84,
+          "pct_gpu_capacity": 19.8,
+          "hot_fraction": 0.75
+        },
+        {
+          "num_hot_experts": 6,
+          "replicas_per_hot_expert": 4,
+          "total_replicas": 576,
+          "total_memory_gb": 190.08,
+          "per_gpu_memory_gb": 23.76,
+          "pct_gpu_capacity": 29.7,
+          "hot_fraction": 0.75
+        },
+        {
+          "num_hot_experts": 8,
+          "replicas_per_hot_expert": 2,
+          "total_replicas": 256,
+          "total_memory_gb": 84.48,
+          "per_gpu_memory_gb": 10.56,
+          "pct_gpu_capacity": 13.2,
+          "hot_fraction": 1.0
+        },
+        {
+          "num_hot_experts": 8,
+          "replicas_per_hot_expert": 3,
+          "total_replicas": 512,
+          "total_memory_gb": 168.96,
+          "per_gpu_memory_gb": 21.12,
+          "pct_gpu_capacity": 26.4,
+          "hot_fraction": 1.0
+        },
+        {
+          "num_hot_experts": 8,
+          "replicas_per_hot_expert": 4,
+          "total_replicas": 768,
+          "total_memory_gb": 253.44,
+          "per_gpu_memory_gb": 31.68,
+          "pct_gpu_capacity": 39.6,
+          "hot_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "model": "Custom-32E",
+      "config": {
+        "name": "Custom-32E",
+        "experts": 32,
+        "top_k": 4,
+        "layers": 32,
+        "expert_gb": 0.12,
+        "hidden": 4096,
+        "baseline_tps": 12.0
+      },
+      "throughput_vs_replicas": [
+        {
+          "baseline_throughput_tps": 12.0,
+          "ef_throughput_tps": 12.7,
+          "throughput_gain_pct": 6.0,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.875,
+          "baseline_cov": 0.07,
+          "ef_cov": 0.0648,
+          "cov_reduction_pct": 7.5,
+          "dispatch_latency_reduction_us": 0.0,
+          "gini": 0.0,
+          "avg_replicas": 1
+        },
+        {
+          "baseline_throughput_tps": 12.0,
+          "ef_throughput_tps": 13.7,
+          "throughput_gain_pct": 13.88,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.75,
+          "baseline_cov": 0.07,
+          "ef_cov": 0.0595,
+          "cov_reduction_pct": 15.0,
+          "dispatch_latency_reduction_us": 9.1,
+          "gini": 0.0,
+          "avg_replicas": 2
+        },
+        {
+          "baseline_throughput_tps": 12.0,
+          "ef_throughput_tps": 14.6,
+          "throughput_gain_pct": 21.75,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.625,
+          "baseline_cov": 0.07,
+          "ef_cov": 0.0543,
+          "cov_reduction_pct": 22.5,
+          "dispatch_latency_reduction_us": 18.2,
+          "gini": 0.0,
+          "avg_replicas": 3
+        },
+        {
+          "baseline_throughput_tps": 12.0,
+          "ef_throughput_tps": 15.6,
+          "throughput_gain_pct": 29.62,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.5,
+          "baseline_cov": 0.07,
+          "ef_cov": 0.049,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 27.31,
+          "gini": 0.0,
+          "avg_replicas": 4
+        },
+        {
+          "baseline_throughput_tps": 12.0,
+          "ef_throughput_tps": 16.0,
+          "throughput_gain_pct": 33.38,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.25,
+          "baseline_cov": 0.07,
+          "ef_cov": 0.049,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 45.51,
+          "gini": 0.0,
+          "avg_replicas": 6
+        },
+        {
+          "baseline_throughput_tps": 12.0,
+          "ef_throughput_tps": 16.5,
+          "throughput_gain_pct": 37.13,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.0,
+          "baseline_cov": 0.07,
+          "ef_cov": 0.049,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 63.72,
+          "gini": 0.0,
+          "avg_replicas": 8
+        },
+        {
+          "baseline_throughput_tps": 12.0,
+          "ef_throughput_tps": 12.7,
+          "throughput_gain_pct": 6.0,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.875,
+          "baseline_cov": 0.077,
+          "ef_cov": 0.0712,
+          "cov_reduction_pct": 7.5,
+          "dispatch_latency_reduction_us": 0.0,
+          "gini": 0.1,
+          "avg_replicas": 1
+        },
+        {
+          "baseline_throughput_tps": 12.0,
+          "ef_throughput_tps": 13.7,
+          "throughput_gain_pct": 13.88,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.75,
+          "baseline_cov": 0.077,
+          "ef_cov": 0.0655,
+          "cov_reduction_pct": 15.0,
+          "dispatch_latency_reduction_us": 9.1,
+          "gini": 0.1,
+          "avg_replicas": 2
+        },
+        {
+          "baseline_throughput_tps": 12.0,
+          "ef_throughput_tps": 14.6,
+          "throughput_gain_pct": 21.75,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.625,
+          "baseline_cov": 0.077,
+          "ef_cov": 0.0597,
+          "cov_reduction_pct": 22.5,
+          "dispatch_latency_reduction_us": 18.2,
+          "gini": 0.1,
+          "avg_replicas": 3
+        },
+        {
+          "baseline_throughput_tps": 12.0,
+          "ef_throughput_tps": 15.6,
+          "throughput_gain_pct": 29.62,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.5,
+          "baseline_cov": 0.077,
+          "ef_cov": 0.0539,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 27.31,
+          "gini": 0.1,
+          "avg_replicas": 4
+        },
+        {
+          "baseline_throughput_tps": 12.0,
+          "ef_throughput_tps": 16.0,
+          "throughput_gain_pct": 33.38,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.25,
+          "baseline_cov": 0.077,
+          "ef_cov": 0.0539,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 45.51,
+          "gini": 0.1,
+          "avg_replicas": 6
+        },
+        {
+          "baseline_throughput_tps": 12.0,
+          "ef_throughput_tps": 16.5,
+          "throughput_gain_pct": 37.13,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.0,
+          "baseline_cov": 0.077,
+          "ef_cov": 0.0539,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 63.72,
+          "gini": 0.1,
+          "avg_replicas": 8
+        },
+        {
+          "baseline_throughput_tps": 12.0,
+          "ef_throughput_tps": 12.7,
+          "throughput_gain_pct": 6.0,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.875,
+          "baseline_cov": 0.091,
+          "ef_cov": 0.0842,
+          "cov_reduction_pct": 7.5,
+          "dispatch_latency_reduction_us": 0.0,
+          "gini": 0.3,
+          "avg_replicas": 1
+        },
+        {
+          "baseline_throughput_tps": 12.0,
+          "ef_throughput_tps": 13.7,
+          "throughput_gain_pct": 13.88,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.75,
+          "baseline_cov": 0.091,
+          "ef_cov": 0.0774,
+          "cov_reduction_pct": 15.0,
+          "dispatch_latency_reduction_us": 9.1,
+          "gini": 0.3,
+          "avg_replicas": 2
+        },
+        {
+          "baseline_throughput_tps": 12.0,
+          "ef_throughput_tps": 14.6,
+          "throughput_gain_pct": 21.75,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.625,
+          "baseline_cov": 0.091,
+          "ef_cov": 0.0705,
+          "cov_reduction_pct": 22.5,
+          "dispatch_latency_reduction_us": 18.2,
+          "gini": 0.3,
+          "avg_replicas": 3
+        },
+        {
+          "baseline_throughput_tps": 12.0,
+          "ef_throughput_tps": 15.6,
+          "throughput_gain_pct": 29.62,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.5,
+          "baseline_cov": 0.091,
+          "ef_cov": 0.0637,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 27.31,
+          "gini": 0.3,
+          "avg_replicas": 4
+        },
+        {
+          "baseline_throughput_tps": 12.0,
+          "ef_throughput_tps": 16.0,
+          "throughput_gain_pct": 33.38,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.25,
+          "baseline_cov": 0.091,
+          "ef_cov": 0.0637,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 45.51,
+          "gini": 0.3,
+          "avg_replicas": 6
+        },
+        {
+          "baseline_throughput_tps": 12.0,
+          "ef_throughput_tps": 16.5,
+          "throughput_gain_pct": 37.12,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.0,
+          "baseline_cov": 0.091,
+          "ef_cov": 0.0637,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 63.72,
+          "gini": 0.3,
+          "avg_replicas": 8
+        },
+        {
+          "baseline_throughput_tps": 12.0,
+          "ef_throughput_tps": 12.7,
+          "throughput_gain_pct": 6.0,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.875,
+          "baseline_cov": 0.105,
+          "ef_cov": 0.0971,
+          "cov_reduction_pct": 7.5,
+          "dispatch_latency_reduction_us": 0.0,
+          "gini": 0.5,
+          "avg_replicas": 1
+        },
+        {
+          "baseline_throughput_tps": 12.0,
+          "ef_throughput_tps": 13.7,
+          "throughput_gain_pct": 13.87,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.75,
+          "baseline_cov": 0.105,
+          "ef_cov": 0.0893,
+          "cov_reduction_pct": 15.0,
+          "dispatch_latency_reduction_us": 9.1,
+          "gini": 0.5,
+          "avg_replicas": 2
+        },
+        {
+          "baseline_throughput_tps": 12.0,
+          "ef_throughput_tps": 14.6,
+          "throughput_gain_pct": 21.75,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.625,
+          "baseline_cov": 0.105,
+          "ef_cov": 0.0814,
+          "cov_reduction_pct": 22.5,
+          "dispatch_latency_reduction_us": 18.2,
+          "gini": 0.5,
+          "avg_replicas": 3
+        },
+        {
+          "baseline_throughput_tps": 12.0,
+          "ef_throughput_tps": 15.6,
+          "throughput_gain_pct": 29.63,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.5,
+          "baseline_cov": 0.105,
+          "ef_cov": 0.0735,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 27.31,
+          "gini": 0.5,
+          "avg_replicas": 4
+        },
+        {
+          "baseline_throughput_tps": 12.0,
+          "ef_throughput_tps": 16.0,
+          "throughput_gain_pct": 33.38,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.25,
+          "baseline_cov": 0.105,
+          "ef_cov": 0.0735,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 45.51,
+          "gini": 0.5,
+          "avg_replicas": 6
+        },
+        {
+          "baseline_throughput_tps": 12.0,
+          "ef_throughput_tps": 16.5,
+          "throughput_gain_pct": 37.13,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.0,
+          "baseline_cov": 0.105,
+          "ef_cov": 0.0735,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 63.72,
+          "gini": 0.5,
+          "avg_replicas": 8
+        }
+      ],
+      "comm_vs_replicas": [
+        {
+          "total_dispatches": 4096,
+          "remote_dispatches": 3584,
+          "p_remote": 0.875,
+          "comm_bytes": 29360128,
+          "comm_gb": 0.0294,
+          "avg_replicas": 1,
+          "gini": 0.0
+        },
+        {
+          "total_dispatches": 4096,
+          "remote_dispatches": 3852,
+          "p_remote": 0.875,
+          "comm_bytes": 31562137,
+          "comm_gb": 0.0316,
+          "avg_replicas": 1,
+          "gini": 0.15
+        },
+        {
+          "total_dispatches": 4096,
+          "remote_dispatches": 4121,
+          "p_remote": 0.875,
+          "comm_bytes": 33764147,
+          "comm_gb": 0.0338,
+          "avg_replicas": 1,
+          "gini": 0.3
+        },
+        {
+          "total_dispatches": 4096,
+          "remote_dispatches": 3072,
+          "p_remote": 0.75,
+          "comm_bytes": 25165824,
+          "comm_gb": 0.0252,
+          "avg_replicas": 2,
+          "gini": 0.0
+        },
+        {
+          "total_dispatches": 4096,
+          "remote_dispatches": 3302,
+          "p_remote": 0.75,
+          "comm_bytes": 27053260,
+          "comm_gb": 0.0271,
+          "avg_replicas": 2,
+          "gini": 0.15
+        },
+        {
+          "total_dispatches": 4096,
+          "remote_dispatches": 3532,
+          "p_remote": 0.75,
+          "comm_bytes": 28940697,
+          "comm_gb": 0.0289,
+          "avg_replicas": 2,
+          "gini": 0.3
+        },
+        {
+          "total_dispatches": 4096,
+          "remote_dispatches": 2560,
+          "p_remote": 0.625,
+          "comm_bytes": 20971520,
+          "comm_gb": 0.021,
+          "avg_replicas": 3,
+          "gini": 0.0
+        },
+        {
+          "total_dispatches": 4096,
+          "remote_dispatches": 2752,
+          "p_remote": 0.625,
+          "comm_bytes": 22544384,
+          "comm_gb": 0.0225,
+          "avg_replicas": 3,
+          "gini": 0.15
+        },
+        {
+          "total_dispatches": 4096,
+          "remote_dispatches": 2944,
+          "p_remote": 0.625,
+          "comm_bytes": 24117248,
+          "comm_gb": 0.0241,
+          "avg_replicas": 3,
+          "gini": 0.3
+        },
+        {
+          "total_dispatches": 4096,
+          "remote_dispatches": 2048,
+          "p_remote": 0.5,
+          "comm_bytes": 16777216,
+          "comm_gb": 0.0168,
+          "avg_replicas": 4,
+          "gini": 0.0
+        },
+        {
+          "total_dispatches": 4096,
+          "remote_dispatches": 2201,
+          "p_remote": 0.5,
+          "comm_bytes": 18035507,
+          "comm_gb": 0.018,
+          "avg_replicas": 4,
+          "gini": 0.15
+        },
+        {
+          "total_dispatches": 4096,
+          "remote_dispatches": 2355,
+          "p_remote": 0.5,
+          "comm_bytes": 19293798,
+          "comm_gb": 0.0193,
+          "avg_replicas": 4,
+          "gini": 0.3
+        },
+        {
+          "total_dispatches": 4096,
+          "remote_dispatches": 1024,
+          "p_remote": 0.25,
+          "comm_bytes": 8388608,
+          "comm_gb": 0.0084,
+          "avg_replicas": 6,
+          "gini": 0.0
+        },
+        {
+          "total_dispatches": 4096,
+          "remote_dispatches": 1100,
+          "p_remote": 0.25,
+          "comm_bytes": 9017753,
+          "comm_gb": 0.009,
+          "avg_replicas": 6,
+          "gini": 0.15
+        },
+        {
+          "total_dispatches": 4096,
+          "remote_dispatches": 1177,
+          "p_remote": 0.25,
+          "comm_bytes": 9646899,
+          "comm_gb": 0.0096,
+          "avg_replicas": 6,
+          "gini": 0.3
+        },
+        {
+          "total_dispatches": 4096,
+          "remote_dispatches": 0,
+          "p_remote": 0.0,
+          "comm_bytes": 0,
+          "comm_gb": 0.0,
+          "avg_replicas": 8,
+          "gini": 0.0
+        },
+        {
+          "total_dispatches": 4096,
+          "remote_dispatches": 0,
+          "p_remote": 0.0,
+          "comm_bytes": 0,
+          "comm_gb": 0.0,
+          "avg_replicas": 8,
+          "gini": 0.15
+        },
+        {
+          "total_dispatches": 4096,
+          "remote_dispatches": 0,
+          "p_remote": 0.0,
+          "comm_bytes": 0,
+          "comm_gb": 0.0,
+          "avg_replicas": 8,
+          "gini": 0.3
+        }
+      ],
+      "memory_vs_hot_experts": [
+        {
+          "num_hot_experts": 3,
+          "replicas_per_hot_expert": 2,
+          "total_replicas": 96,
+          "total_memory_gb": 11.52,
+          "per_gpu_memory_gb": 1.44,
+          "pct_gpu_capacity": 1.8,
+          "hot_fraction": 0.1
+        },
+        {
+          "num_hot_experts": 3,
+          "replicas_per_hot_expert": 3,
+          "total_replicas": 192,
+          "total_memory_gb": 23.04,
+          "per_gpu_memory_gb": 2.88,
+          "pct_gpu_capacity": 3.6,
+          "hot_fraction": 0.1
+        },
+        {
+          "num_hot_experts": 3,
+          "replicas_per_hot_expert": 4,
+          "total_replicas": 288,
+          "total_memory_gb": 34.56,
+          "per_gpu_memory_gb": 4.32,
+          "pct_gpu_capacity": 5.4,
+          "hot_fraction": 0.1
+        },
+        {
+          "num_hot_experts": 6,
+          "replicas_per_hot_expert": 2,
+          "total_replicas": 192,
+          "total_memory_gb": 23.04,
+          "per_gpu_memory_gb": 2.88,
+          "pct_gpu_capacity": 3.6,
+          "hot_fraction": 0.2
+        },
+        {
+          "num_hot_experts": 6,
+          "replicas_per_hot_expert": 3,
+          "total_replicas": 384,
+          "total_memory_gb": 46.08,
+          "per_gpu_memory_gb": 5.76,
+          "pct_gpu_capacity": 7.2,
+          "hot_fraction": 0.2
+        },
+        {
+          "num_hot_experts": 6,
+          "replicas_per_hot_expert": 4,
+          "total_replicas": 576,
+          "total_memory_gb": 69.12,
+          "per_gpu_memory_gb": 8.64,
+          "pct_gpu_capacity": 10.8,
+          "hot_fraction": 0.2
+        },
+        {
+          "num_hot_experts": 9,
+          "replicas_per_hot_expert": 2,
+          "total_replicas": 288,
+          "total_memory_gb": 34.56,
+          "per_gpu_memory_gb": 4.32,
+          "pct_gpu_capacity": 5.4,
+          "hot_fraction": 0.3
+        },
+        {
+          "num_hot_experts": 9,
+          "replicas_per_hot_expert": 3,
+          "total_replicas": 576,
+          "total_memory_gb": 69.12,
+          "per_gpu_memory_gb": 8.64,
+          "pct_gpu_capacity": 10.8,
+          "hot_fraction": 0.3
+        },
+        {
+          "num_hot_experts": 9,
+          "replicas_per_hot_expert": 4,
+          "total_replicas": 864,
+          "total_memory_gb": 103.68,
+          "per_gpu_memory_gb": 12.96,
+          "pct_gpu_capacity": 16.2,
+          "hot_fraction": 0.3
+        },
+        {
+          "num_hot_experts": 16,
+          "replicas_per_hot_expert": 2,
+          "total_replicas": 512,
+          "total_memory_gb": 61.44,
+          "per_gpu_memory_gb": 7.68,
+          "pct_gpu_capacity": 9.6,
+          "hot_fraction": 0.5
+        },
+        {
+          "num_hot_experts": 16,
+          "replicas_per_hot_expert": 3,
+          "total_replicas": 1024,
+          "total_memory_gb": 122.88,
+          "per_gpu_memory_gb": 15.36,
+          "pct_gpu_capacity": 19.2,
+          "hot_fraction": 0.5
+        },
+        {
+          "num_hot_experts": 16,
+          "replicas_per_hot_expert": 4,
+          "total_replicas": 1536,
+          "total_memory_gb": 184.32,
+          "per_gpu_memory_gb": 23.04,
+          "pct_gpu_capacity": 28.8,
+          "hot_fraction": 0.5
+        },
+        {
+          "num_hot_experts": 24,
+          "replicas_per_hot_expert": 2,
+          "total_replicas": 768,
+          "total_memory_gb": 92.16,
+          "per_gpu_memory_gb": 11.52,
+          "pct_gpu_capacity": 14.4,
+          "hot_fraction": 0.75
+        },
+        {
+          "num_hot_experts": 24,
+          "replicas_per_hot_expert": 3,
+          "total_replicas": 1536,
+          "total_memory_gb": 184.32,
+          "per_gpu_memory_gb": 23.04,
+          "pct_gpu_capacity": 28.8,
+          "hot_fraction": 0.75
+        },
+        {
+          "num_hot_experts": 24,
+          "replicas_per_hot_expert": 4,
+          "total_replicas": 2304,
+          "total_memory_gb": 276.48,
+          "per_gpu_memory_gb": 34.56,
+          "pct_gpu_capacity": 43.2,
+          "hot_fraction": 0.75
+        },
+        {
+          "num_hot_experts": 32,
+          "replicas_per_hot_expert": 2,
+          "total_replicas": 1024,
+          "total_memory_gb": 122.88,
+          "per_gpu_memory_gb": 15.36,
+          "pct_gpu_capacity": 19.2,
+          "hot_fraction": 1.0
+        },
+        {
+          "num_hot_experts": 32,
+          "replicas_per_hot_expert": 3,
+          "total_replicas": 2048,
+          "total_memory_gb": 245.76,
+          "per_gpu_memory_gb": 30.72,
+          "pct_gpu_capacity": 38.4,
+          "hot_fraction": 1.0
+        },
+        {
+          "num_hot_experts": 32,
+          "replicas_per_hot_expert": 4,
+          "total_replicas": 3072,
+          "total_memory_gb": 368.64,
+          "per_gpu_memory_gb": 46.08,
+          "pct_gpu_capacity": 57.6,
+          "hot_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "model": "Custom-64E",
+      "config": {
+        "name": "Custom-64E",
+        "experts": 64,
+        "top_k": 6,
+        "layers": 48,
+        "expert_gb": 0.08,
+        "hidden": 4096,
+        "baseline_tps": 8.0
+      },
+      "throughput_vs_replicas": [
+        {
+          "baseline_throughput_tps": 8.0,
+          "ef_throughput_tps": 8.2,
+          "throughput_gain_pct": 3.0,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.875,
+          "baseline_cov": 0.07,
+          "ef_cov": 0.0674,
+          "cov_reduction_pct": 3.75,
+          "dispatch_latency_reduction_us": 0.0,
+          "gini": 0.0,
+          "avg_replicas": 1
+        },
+        {
+          "baseline_throughput_tps": 8.0,
+          "ef_throughput_tps": 8.6,
+          "throughput_gain_pct": 7.87,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.75,
+          "baseline_cov": 0.07,
+          "ef_cov": 0.0648,
+          "cov_reduction_pct": 7.5,
+          "dispatch_latency_reduction_us": 13.65,
+          "gini": 0.0,
+          "avg_replicas": 2
+        },
+        {
+          "baseline_throughput_tps": 8.0,
+          "ef_throughput_tps": 9.0,
+          "throughput_gain_pct": 12.75,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.625,
+          "baseline_cov": 0.07,
+          "ef_cov": 0.0621,
+          "cov_reduction_pct": 11.25,
+          "dispatch_latency_reduction_us": 27.31,
+          "gini": 0.0,
+          "avg_replicas": 3
+        },
+        {
+          "baseline_throughput_tps": 8.0,
+          "ef_throughput_tps": 9.4,
+          "throughput_gain_pct": 17.62,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.5,
+          "baseline_cov": 0.07,
+          "ef_cov": 0.0595,
+          "cov_reduction_pct": 15.0,
+          "dispatch_latency_reduction_us": 40.96,
+          "gini": 0.0,
+          "avg_replicas": 4
+        },
+        {
+          "baseline_throughput_tps": 8.0,
+          "ef_throughput_tps": 10.2,
+          "throughput_gain_pct": 27.38,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.25,
+          "baseline_cov": 0.07,
+          "ef_cov": 0.0543,
+          "cov_reduction_pct": 22.5,
+          "dispatch_latency_reduction_us": 68.27,
+          "gini": 0.0,
+          "avg_replicas": 6
+        },
+        {
+          "baseline_throughput_tps": 8.0,
+          "ef_throughput_tps": 11.0,
+          "throughput_gain_pct": 37.13,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.0,
+          "baseline_cov": 0.07,
+          "ef_cov": 0.049,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 95.57,
+          "gini": 0.0,
+          "avg_replicas": 8
+        },
+        {
+          "baseline_throughput_tps": 8.0,
+          "ef_throughput_tps": 8.2,
+          "throughput_gain_pct": 3.0,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.875,
+          "baseline_cov": 0.077,
+          "ef_cov": 0.0741,
+          "cov_reduction_pct": 3.75,
+          "dispatch_latency_reduction_us": 0.0,
+          "gini": 0.1,
+          "avg_replicas": 1
+        },
+        {
+          "baseline_throughput_tps": 8.0,
+          "ef_throughput_tps": 8.6,
+          "throughput_gain_pct": 7.88,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.75,
+          "baseline_cov": 0.077,
+          "ef_cov": 0.0712,
+          "cov_reduction_pct": 7.5,
+          "dispatch_latency_reduction_us": 13.65,
+          "gini": 0.1,
+          "avg_replicas": 2
+        },
+        {
+          "baseline_throughput_tps": 8.0,
+          "ef_throughput_tps": 9.0,
+          "throughput_gain_pct": 12.75,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.625,
+          "baseline_cov": 0.077,
+          "ef_cov": 0.0683,
+          "cov_reduction_pct": 11.25,
+          "dispatch_latency_reduction_us": 27.31,
+          "gini": 0.1,
+          "avg_replicas": 3
+        },
+        {
+          "baseline_throughput_tps": 8.0,
+          "ef_throughput_tps": 9.4,
+          "throughput_gain_pct": 17.62,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.5,
+          "baseline_cov": 0.077,
+          "ef_cov": 0.0655,
+          "cov_reduction_pct": 15.0,
+          "dispatch_latency_reduction_us": 40.96,
+          "gini": 0.1,
+          "avg_replicas": 4
+        },
+        {
+          "baseline_throughput_tps": 8.0,
+          "ef_throughput_tps": 10.2,
+          "throughput_gain_pct": 27.38,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.25,
+          "baseline_cov": 0.077,
+          "ef_cov": 0.0597,
+          "cov_reduction_pct": 22.5,
+          "dispatch_latency_reduction_us": 68.27,
+          "gini": 0.1,
+          "avg_replicas": 6
+        },
+        {
+          "baseline_throughput_tps": 8.0,
+          "ef_throughput_tps": 11.0,
+          "throughput_gain_pct": 37.13,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.0,
+          "baseline_cov": 0.077,
+          "ef_cov": 0.0539,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 95.57,
+          "gini": 0.1,
+          "avg_replicas": 8
+        },
+        {
+          "baseline_throughput_tps": 8.0,
+          "ef_throughput_tps": 8.2,
+          "throughput_gain_pct": 3.0,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.875,
+          "baseline_cov": 0.091,
+          "ef_cov": 0.0876,
+          "cov_reduction_pct": 3.75,
+          "dispatch_latency_reduction_us": 0.0,
+          "gini": 0.3,
+          "avg_replicas": 1
+        },
+        {
+          "baseline_throughput_tps": 8.0,
+          "ef_throughput_tps": 8.6,
+          "throughput_gain_pct": 7.87,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.75,
+          "baseline_cov": 0.091,
+          "ef_cov": 0.0842,
+          "cov_reduction_pct": 7.5,
+          "dispatch_latency_reduction_us": 13.65,
+          "gini": 0.3,
+          "avg_replicas": 2
+        },
+        {
+          "baseline_throughput_tps": 8.0,
+          "ef_throughput_tps": 9.0,
+          "throughput_gain_pct": 12.75,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.625,
+          "baseline_cov": 0.091,
+          "ef_cov": 0.0808,
+          "cov_reduction_pct": 11.25,
+          "dispatch_latency_reduction_us": 27.31,
+          "gini": 0.3,
+          "avg_replicas": 3
+        },
+        {
+          "baseline_throughput_tps": 8.0,
+          "ef_throughput_tps": 9.4,
+          "throughput_gain_pct": 17.63,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.5,
+          "baseline_cov": 0.091,
+          "ef_cov": 0.0774,
+          "cov_reduction_pct": 15.0,
+          "dispatch_latency_reduction_us": 40.96,
+          "gini": 0.3,
+          "avg_replicas": 4
+        },
+        {
+          "baseline_throughput_tps": 8.0,
+          "ef_throughput_tps": 10.2,
+          "throughput_gain_pct": 27.38,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.25,
+          "baseline_cov": 0.091,
+          "ef_cov": 0.0705,
+          "cov_reduction_pct": 22.5,
+          "dispatch_latency_reduction_us": 68.27,
+          "gini": 0.3,
+          "avg_replicas": 6
+        },
+        {
+          "baseline_throughput_tps": 8.0,
+          "ef_throughput_tps": 11.0,
+          "throughput_gain_pct": 37.12,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.0,
+          "baseline_cov": 0.091,
+          "ef_cov": 0.0637,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 95.57,
+          "gini": 0.3,
+          "avg_replicas": 8
+        },
+        {
+          "baseline_throughput_tps": 8.0,
+          "ef_throughput_tps": 8.2,
+          "throughput_gain_pct": 3.0,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.875,
+          "baseline_cov": 0.105,
+          "ef_cov": 0.1011,
+          "cov_reduction_pct": 3.75,
+          "dispatch_latency_reduction_us": 0.0,
+          "gini": 0.5,
+          "avg_replicas": 1
+        },
+        {
+          "baseline_throughput_tps": 8.0,
+          "ef_throughput_tps": 8.6,
+          "throughput_gain_pct": 7.87,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.75,
+          "baseline_cov": 0.105,
+          "ef_cov": 0.0971,
+          "cov_reduction_pct": 7.5,
+          "dispatch_latency_reduction_us": 13.65,
+          "gini": 0.5,
+          "avg_replicas": 2
+        },
+        {
+          "baseline_throughput_tps": 8.0,
+          "ef_throughput_tps": 9.0,
+          "throughput_gain_pct": 12.75,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.625,
+          "baseline_cov": 0.105,
+          "ef_cov": 0.0932,
+          "cov_reduction_pct": 11.25,
+          "dispatch_latency_reduction_us": 27.31,
+          "gini": 0.5,
+          "avg_replicas": 3
+        },
+        {
+          "baseline_throughput_tps": 8.0,
+          "ef_throughput_tps": 9.4,
+          "throughput_gain_pct": 17.62,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.5,
+          "baseline_cov": 0.105,
+          "ef_cov": 0.0893,
+          "cov_reduction_pct": 15.0,
+          "dispatch_latency_reduction_us": 40.96,
+          "gini": 0.5,
+          "avg_replicas": 4
+        },
+        {
+          "baseline_throughput_tps": 8.0,
+          "ef_throughput_tps": 10.2,
+          "throughput_gain_pct": 27.37,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.25,
+          "baseline_cov": 0.105,
+          "ef_cov": 0.0814,
+          "cov_reduction_pct": 22.5,
+          "dispatch_latency_reduction_us": 68.27,
+          "gini": 0.5,
+          "avg_replicas": 6
+        },
+        {
+          "baseline_throughput_tps": 8.0,
+          "ef_throughput_tps": 11.0,
+          "throughput_gain_pct": 37.13,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.0,
+          "baseline_cov": 0.105,
+          "ef_cov": 0.0735,
+          "cov_reduction_pct": 30.0,
+          "dispatch_latency_reduction_us": 95.57,
+          "gini": 0.5,
+          "avg_replicas": 8
+        }
+      ],
+      "comm_vs_replicas": [
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 5376,
+          "p_remote": 0.875,
+          "comm_bytes": 44040192,
+          "comm_gb": 0.044,
+          "avg_replicas": 1,
+          "gini": 0.0
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 5779,
+          "p_remote": 0.875,
+          "comm_bytes": 47343206,
+          "comm_gb": 0.0473,
+          "avg_replicas": 1,
+          "gini": 0.15
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 6182,
+          "p_remote": 0.875,
+          "comm_bytes": 50646220,
+          "comm_gb": 0.0506,
+          "avg_replicas": 1,
+          "gini": 0.3
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 4608,
+          "p_remote": 0.75,
+          "comm_bytes": 37748736,
+          "comm_gb": 0.0377,
+          "avg_replicas": 2,
+          "gini": 0.0
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 4953,
+          "p_remote": 0.75,
+          "comm_bytes": 40579891,
+          "comm_gb": 0.0406,
+          "avg_replicas": 2,
+          "gini": 0.15
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 5299,
+          "p_remote": 0.75,
+          "comm_bytes": 43411046,
+          "comm_gb": 0.0434,
+          "avg_replicas": 2,
+          "gini": 0.3
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 3840,
+          "p_remote": 0.625,
+          "comm_bytes": 31457280,
+          "comm_gb": 0.0315,
+          "avg_replicas": 3,
+          "gini": 0.0
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 4128,
+          "p_remote": 0.625,
+          "comm_bytes": 33816576,
+          "comm_gb": 0.0338,
+          "avg_replicas": 3,
+          "gini": 0.15
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 4416,
+          "p_remote": 0.625,
+          "comm_bytes": 36175872,
+          "comm_gb": 0.0362,
+          "avg_replicas": 3,
+          "gini": 0.3
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 3072,
+          "p_remote": 0.5,
+          "comm_bytes": 25165824,
+          "comm_gb": 0.0252,
+          "avg_replicas": 4,
+          "gini": 0.0
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 3302,
+          "p_remote": 0.5,
+          "comm_bytes": 27053260,
+          "comm_gb": 0.0271,
+          "avg_replicas": 4,
+          "gini": 0.15
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 3532,
+          "p_remote": 0.5,
+          "comm_bytes": 28940697,
+          "comm_gb": 0.0289,
+          "avg_replicas": 4,
+          "gini": 0.3
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 1536,
+          "p_remote": 0.25,
+          "comm_bytes": 12582912,
+          "comm_gb": 0.0126,
+          "avg_replicas": 6,
+          "gini": 0.0
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 1651,
+          "p_remote": 0.25,
+          "comm_bytes": 13526630,
+          "comm_gb": 0.0135,
+          "avg_replicas": 6,
+          "gini": 0.15
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 1766,
+          "p_remote": 0.25,
+          "comm_bytes": 14470348,
+          "comm_gb": 0.0145,
+          "avg_replicas": 6,
+          "gini": 0.3
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 0,
+          "p_remote": 0.0,
+          "comm_bytes": 0,
+          "comm_gb": 0.0,
+          "avg_replicas": 8,
+          "gini": 0.0
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 0,
+          "p_remote": 0.0,
+          "comm_bytes": 0,
+          "comm_gb": 0.0,
+          "avg_replicas": 8,
+          "gini": 0.15
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 0,
+          "p_remote": 0.0,
+          "comm_bytes": 0,
+          "comm_gb": 0.0,
+          "avg_replicas": 8,
+          "gini": 0.3
+        }
+      ],
+      "memory_vs_hot_experts": [
+        {
+          "num_hot_experts": 6,
+          "replicas_per_hot_expert": 2,
+          "total_replicas": 288,
+          "total_memory_gb": 23.04,
+          "per_gpu_memory_gb": 2.88,
+          "pct_gpu_capacity": 3.6,
+          "hot_fraction": 0.1
+        },
+        {
+          "num_hot_experts": 6,
+          "replicas_per_hot_expert": 3,
+          "total_replicas": 576,
+          "total_memory_gb": 46.08,
+          "per_gpu_memory_gb": 5.76,
+          "pct_gpu_capacity": 7.2,
+          "hot_fraction": 0.1
+        },
+        {
+          "num_hot_experts": 6,
+          "replicas_per_hot_expert": 4,
+          "total_replicas": 864,
+          "total_memory_gb": 69.12,
+          "per_gpu_memory_gb": 8.64,
+          "pct_gpu_capacity": 10.8,
+          "hot_fraction": 0.1
+        },
+        {
+          "num_hot_experts": 12,
+          "replicas_per_hot_expert": 2,
+          "total_replicas": 576,
+          "total_memory_gb": 46.08,
+          "per_gpu_memory_gb": 5.76,
+          "pct_gpu_capacity": 7.2,
+          "hot_fraction": 0.2
+        },
+        {
+          "num_hot_experts": 12,
+          "replicas_per_hot_expert": 3,
+          "total_replicas": 1152,
+          "total_memory_gb": 92.16,
+          "per_gpu_memory_gb": 11.52,
+          "pct_gpu_capacity": 14.4,
+          "hot_fraction": 0.2
+        },
+        {
+          "num_hot_experts": 12,
+          "replicas_per_hot_expert": 4,
+          "total_replicas": 1728,
+          "total_memory_gb": 138.24,
+          "per_gpu_memory_gb": 17.28,
+          "pct_gpu_capacity": 21.6,
+          "hot_fraction": 0.2
+        },
+        {
+          "num_hot_experts": 19,
+          "replicas_per_hot_expert": 2,
+          "total_replicas": 912,
+          "total_memory_gb": 72.96,
+          "per_gpu_memory_gb": 9.12,
+          "pct_gpu_capacity": 11.4,
+          "hot_fraction": 0.3
+        },
+        {
+          "num_hot_experts": 19,
+          "replicas_per_hot_expert": 3,
+          "total_replicas": 1824,
+          "total_memory_gb": 145.92,
+          "per_gpu_memory_gb": 18.24,
+          "pct_gpu_capacity": 22.8,
+          "hot_fraction": 0.3
+        },
+        {
+          "num_hot_experts": 19,
+          "replicas_per_hot_expert": 4,
+          "total_replicas": 2736,
+          "total_memory_gb": 218.88,
+          "per_gpu_memory_gb": 27.36,
+          "pct_gpu_capacity": 34.2,
+          "hot_fraction": 0.3
+        },
+        {
+          "num_hot_experts": 32,
+          "replicas_per_hot_expert": 2,
+          "total_replicas": 1536,
+          "total_memory_gb": 122.88,
+          "per_gpu_memory_gb": 15.36,
+          "pct_gpu_capacity": 19.2,
+          "hot_fraction": 0.5
+        },
+        {
+          "num_hot_experts": 32,
+          "replicas_per_hot_expert": 3,
+          "total_replicas": 3072,
+          "total_memory_gb": 245.76,
+          "per_gpu_memory_gb": 30.72,
+          "pct_gpu_capacity": 38.4,
+          "hot_fraction": 0.5
+        },
+        {
+          "num_hot_experts": 32,
+          "replicas_per_hot_expert": 4,
+          "total_replicas": 4608,
+          "total_memory_gb": 368.64,
+          "per_gpu_memory_gb": 46.08,
+          "pct_gpu_capacity": 57.6,
+          "hot_fraction": 0.5
+        },
+        {
+          "num_hot_experts": 48,
+          "replicas_per_hot_expert": 2,
+          "total_replicas": 2304,
+          "total_memory_gb": 184.32,
+          "per_gpu_memory_gb": 23.04,
+          "pct_gpu_capacity": 28.8,
+          "hot_fraction": 0.75
+        },
+        {
+          "num_hot_experts": 48,
+          "replicas_per_hot_expert": 3,
+          "total_replicas": 4608,
+          "total_memory_gb": 368.64,
+          "per_gpu_memory_gb": 46.08,
+          "pct_gpu_capacity": 57.6,
+          "hot_fraction": 0.75
+        },
+        {
+          "num_hot_experts": 48,
+          "replicas_per_hot_expert": 4,
+          "total_replicas": 6912,
+          "total_memory_gb": 552.96,
+          "per_gpu_memory_gb": 69.12,
+          "pct_gpu_capacity": 86.4,
+          "hot_fraction": 0.75
+        },
+        {
+          "num_hot_experts": 64,
+          "replicas_per_hot_expert": 2,
+          "total_replicas": 3072,
+          "total_memory_gb": 245.76,
+          "per_gpu_memory_gb": 30.72,
+          "pct_gpu_capacity": 38.4,
+          "hot_fraction": 1.0
+        },
+        {
+          "num_hot_experts": 64,
+          "replicas_per_hot_expert": 3,
+          "total_replicas": 6144,
+          "total_memory_gb": 491.52,
+          "per_gpu_memory_gb": 61.44,
+          "pct_gpu_capacity": 76.8,
+          "hot_fraction": 1.0
+        },
+        {
+          "num_hot_experts": 64,
+          "replicas_per_hot_expert": 4,
+          "total_replicas": 9216,
+          "total_memory_gb": 737.28,
+          "per_gpu_memory_gb": 92.16,
+          "pct_gpu_capacity": 115.2,
+          "hot_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "model": "DeepSeek-V2",
+      "config": {
+        "name": "DeepSeek-V2",
+        "experts": 160,
+        "top_k": 6,
+        "layers": 60,
+        "expert_gb": 0.05,
+        "hidden": 5120,
+        "baseline_tps": 5.0
+      },
+      "throughput_vs_replicas": [
+        {
+          "baseline_throughput_tps": 5.0,
+          "ef_throughput_tps": 5.1,
+          "throughput_gain_pct": 1.2,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.875,
+          "baseline_cov": 0.07,
+          "ef_cov": 0.069,
+          "cov_reduction_pct": 1.5,
+          "dispatch_latency_reduction_us": 0.0,
+          "gini": 0.0,
+          "avg_replicas": 1
+        },
+        {
+          "baseline_throughput_tps": 5.0,
+          "ef_throughput_tps": 5.2,
+          "throughput_gain_pct": 4.28,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.75,
+          "baseline_cov": 0.07,
+          "ef_cov": 0.0679,
+          "cov_reduction_pct": 3.0,
+          "dispatch_latency_reduction_us": 17.07,
+          "gini": 0.0,
+          "avg_replicas": 2
+        },
+        {
+          "baseline_throughput_tps": 5.0,
+          "ef_throughput_tps": 5.4,
+          "throughput_gain_pct": 7.35,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.625,
+          "baseline_cov": 0.07,
+          "ef_cov": 0.0669,
+          "cov_reduction_pct": 4.5,
+          "dispatch_latency_reduction_us": 34.13,
+          "gini": 0.0,
+          "avg_replicas": 3
+        },
+        {
+          "baseline_throughput_tps": 5.0,
+          "ef_throughput_tps": 5.5,
+          "throughput_gain_pct": 10.43,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.5,
+          "baseline_cov": 0.07,
+          "ef_cov": 0.0658,
+          "cov_reduction_pct": 6.0,
+          "dispatch_latency_reduction_us": 51.2,
+          "gini": 0.0,
+          "avg_replicas": 4
+        },
+        {
+          "baseline_throughput_tps": 5.0,
+          "ef_throughput_tps": 5.8,
+          "throughput_gain_pct": 16.57,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.25,
+          "baseline_cov": 0.07,
+          "ef_cov": 0.0637,
+          "cov_reduction_pct": 9.0,
+          "dispatch_latency_reduction_us": 85.33,
+          "gini": 0.0,
+          "avg_replicas": 6
+        },
+        {
+          "baseline_throughput_tps": 5.0,
+          "ef_throughput_tps": 6.1,
+          "throughput_gain_pct": 22.72,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.0,
+          "baseline_cov": 0.07,
+          "ef_cov": 0.0616,
+          "cov_reduction_pct": 12.0,
+          "dispatch_latency_reduction_us": 119.47,
+          "gini": 0.0,
+          "avg_replicas": 8
+        },
+        {
+          "baseline_throughput_tps": 5.0,
+          "ef_throughput_tps": 5.1,
+          "throughput_gain_pct": 1.2,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.875,
+          "baseline_cov": 0.077,
+          "ef_cov": 0.0758,
+          "cov_reduction_pct": 1.5,
+          "dispatch_latency_reduction_us": 0.0,
+          "gini": 0.1,
+          "avg_replicas": 1
+        },
+        {
+          "baseline_throughput_tps": 5.0,
+          "ef_throughput_tps": 5.2,
+          "throughput_gain_pct": 4.28,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.75,
+          "baseline_cov": 0.077,
+          "ef_cov": 0.0747,
+          "cov_reduction_pct": 3.0,
+          "dispatch_latency_reduction_us": 17.07,
+          "gini": 0.1,
+          "avg_replicas": 2
+        },
+        {
+          "baseline_throughput_tps": 5.0,
+          "ef_throughput_tps": 5.4,
+          "throughput_gain_pct": 7.35,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.625,
+          "baseline_cov": 0.077,
+          "ef_cov": 0.0735,
+          "cov_reduction_pct": 4.5,
+          "dispatch_latency_reduction_us": 34.13,
+          "gini": 0.1,
+          "avg_replicas": 3
+        },
+        {
+          "baseline_throughput_tps": 5.0,
+          "ef_throughput_tps": 5.5,
+          "throughput_gain_pct": 10.42,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.5,
+          "baseline_cov": 0.077,
+          "ef_cov": 0.0724,
+          "cov_reduction_pct": 6.0,
+          "dispatch_latency_reduction_us": 51.2,
+          "gini": 0.1,
+          "avg_replicas": 4
+        },
+        {
+          "baseline_throughput_tps": 5.0,
+          "ef_throughput_tps": 5.8,
+          "throughput_gain_pct": 16.58,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.25,
+          "baseline_cov": 0.077,
+          "ef_cov": 0.0701,
+          "cov_reduction_pct": 9.0,
+          "dispatch_latency_reduction_us": 85.33,
+          "gini": 0.1,
+          "avg_replicas": 6
+        },
+        {
+          "baseline_throughput_tps": 5.0,
+          "ef_throughput_tps": 6.1,
+          "throughput_gain_pct": 22.72,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.0,
+          "baseline_cov": 0.077,
+          "ef_cov": 0.0678,
+          "cov_reduction_pct": 12.0,
+          "dispatch_latency_reduction_us": 119.47,
+          "gini": 0.1,
+          "avg_replicas": 8
+        },
+        {
+          "baseline_throughput_tps": 5.0,
+          "ef_throughput_tps": 5.1,
+          "throughput_gain_pct": 1.2,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.875,
+          "baseline_cov": 0.091,
+          "ef_cov": 0.0896,
+          "cov_reduction_pct": 1.5,
+          "dispatch_latency_reduction_us": 0.0,
+          "gini": 0.3,
+          "avg_replicas": 1
+        },
+        {
+          "baseline_throughput_tps": 5.0,
+          "ef_throughput_tps": 5.2,
+          "throughput_gain_pct": 4.27,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.75,
+          "baseline_cov": 0.091,
+          "ef_cov": 0.0883,
+          "cov_reduction_pct": 3.0,
+          "dispatch_latency_reduction_us": 17.07,
+          "gini": 0.3,
+          "avg_replicas": 2
+        },
+        {
+          "baseline_throughput_tps": 5.0,
+          "ef_throughput_tps": 5.4,
+          "throughput_gain_pct": 7.35,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.625,
+          "baseline_cov": 0.091,
+          "ef_cov": 0.0869,
+          "cov_reduction_pct": 4.5,
+          "dispatch_latency_reduction_us": 34.13,
+          "gini": 0.3,
+          "avg_replicas": 3
+        },
+        {
+          "baseline_throughput_tps": 5.0,
+          "ef_throughput_tps": 5.5,
+          "throughput_gain_pct": 10.43,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.5,
+          "baseline_cov": 0.091,
+          "ef_cov": 0.0855,
+          "cov_reduction_pct": 6.0,
+          "dispatch_latency_reduction_us": 51.2,
+          "gini": 0.3,
+          "avg_replicas": 4
+        },
+        {
+          "baseline_throughput_tps": 5.0,
+          "ef_throughput_tps": 5.8,
+          "throughput_gain_pct": 16.57,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.25,
+          "baseline_cov": 0.091,
+          "ef_cov": 0.0828,
+          "cov_reduction_pct": 9.0,
+          "dispatch_latency_reduction_us": 85.33,
+          "gini": 0.3,
+          "avg_replicas": 6
+        },
+        {
+          "baseline_throughput_tps": 5.0,
+          "ef_throughput_tps": 6.1,
+          "throughput_gain_pct": 22.73,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.0,
+          "baseline_cov": 0.091,
+          "ef_cov": 0.0801,
+          "cov_reduction_pct": 12.0,
+          "dispatch_latency_reduction_us": 119.47,
+          "gini": 0.3,
+          "avg_replicas": 8
+        },
+        {
+          "baseline_throughput_tps": 5.0,
+          "ef_throughput_tps": 5.1,
+          "throughput_gain_pct": 1.2,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.875,
+          "baseline_cov": 0.105,
+          "ef_cov": 0.1034,
+          "cov_reduction_pct": 1.5,
+          "dispatch_latency_reduction_us": 0.0,
+          "gini": 0.5,
+          "avg_replicas": 1
+        },
+        {
+          "baseline_throughput_tps": 5.0,
+          "ef_throughput_tps": 5.2,
+          "throughput_gain_pct": 4.27,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.75,
+          "baseline_cov": 0.105,
+          "ef_cov": 0.1019,
+          "cov_reduction_pct": 3.0,
+          "dispatch_latency_reduction_us": 17.07,
+          "gini": 0.5,
+          "avg_replicas": 2
+        },
+        {
+          "baseline_throughput_tps": 5.0,
+          "ef_throughput_tps": 5.4,
+          "throughput_gain_pct": 7.35,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.625,
+          "baseline_cov": 0.105,
+          "ef_cov": 0.1003,
+          "cov_reduction_pct": 4.5,
+          "dispatch_latency_reduction_us": 34.13,
+          "gini": 0.5,
+          "avg_replicas": 3
+        },
+        {
+          "baseline_throughput_tps": 5.0,
+          "ef_throughput_tps": 5.5,
+          "throughput_gain_pct": 10.42,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.5,
+          "baseline_cov": 0.105,
+          "ef_cov": 0.0987,
+          "cov_reduction_pct": 6.0,
+          "dispatch_latency_reduction_us": 51.2,
+          "gini": 0.5,
+          "avg_replicas": 4
+        },
+        {
+          "baseline_throughput_tps": 5.0,
+          "ef_throughput_tps": 5.8,
+          "throughput_gain_pct": 16.57,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.25,
+          "baseline_cov": 0.105,
+          "ef_cov": 0.0956,
+          "cov_reduction_pct": 9.0,
+          "dispatch_latency_reduction_us": 85.33,
+          "gini": 0.5,
+          "avg_replicas": 6
+        },
+        {
+          "baseline_throughput_tps": 5.0,
+          "ef_throughput_tps": 6.1,
+          "throughput_gain_pct": 22.73,
+          "p_remote_baseline": 0.875,
+          "p_remote_ef": 0.0,
+          "baseline_cov": 0.105,
+          "ef_cov": 0.0924,
+          "cov_reduction_pct": 12.0,
+          "dispatch_latency_reduction_us": 119.47,
+          "gini": 0.5,
+          "avg_replicas": 8
+        }
+      ],
+      "comm_vs_replicas": [
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 5376,
+          "p_remote": 0.875,
+          "comm_bytes": 55050240,
+          "comm_gb": 0.0551,
+          "avg_replicas": 1,
+          "gini": 0.0
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 5779,
+          "p_remote": 0.875,
+          "comm_bytes": 59179008,
+          "comm_gb": 0.0592,
+          "avg_replicas": 1,
+          "gini": 0.15
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 6182,
+          "p_remote": 0.875,
+          "comm_bytes": 63307776,
+          "comm_gb": 0.0633,
+          "avg_replicas": 1,
+          "gini": 0.3
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 4608,
+          "p_remote": 0.75,
+          "comm_bytes": 47185920,
+          "comm_gb": 0.0472,
+          "avg_replicas": 2,
+          "gini": 0.0
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 4953,
+          "p_remote": 0.75,
+          "comm_bytes": 50724863,
+          "comm_gb": 0.0507,
+          "avg_replicas": 2,
+          "gini": 0.15
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 5299,
+          "p_remote": 0.75,
+          "comm_bytes": 54263808,
+          "comm_gb": 0.0543,
+          "avg_replicas": 2,
+          "gini": 0.3
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 3840,
+          "p_remote": 0.625,
+          "comm_bytes": 39321600,
+          "comm_gb": 0.0393,
+          "avg_replicas": 3,
+          "gini": 0.0
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 4128,
+          "p_remote": 0.625,
+          "comm_bytes": 42270720,
+          "comm_gb": 0.0423,
+          "avg_replicas": 3,
+          "gini": 0.15
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 4416,
+          "p_remote": 0.625,
+          "comm_bytes": 45219840,
+          "comm_gb": 0.0452,
+          "avg_replicas": 3,
+          "gini": 0.3
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 3072,
+          "p_remote": 0.5,
+          "comm_bytes": 31457280,
+          "comm_gb": 0.0315,
+          "avg_replicas": 4,
+          "gini": 0.0
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 3302,
+          "p_remote": 0.5,
+          "comm_bytes": 33816576,
+          "comm_gb": 0.0338,
+          "avg_replicas": 4,
+          "gini": 0.15
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 3532,
+          "p_remote": 0.5,
+          "comm_bytes": 36175872,
+          "comm_gb": 0.0362,
+          "avg_replicas": 4,
+          "gini": 0.3
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 1536,
+          "p_remote": 0.25,
+          "comm_bytes": 15728640,
+          "comm_gb": 0.0157,
+          "avg_replicas": 6,
+          "gini": 0.0
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 1651,
+          "p_remote": 0.25,
+          "comm_bytes": 16908288,
+          "comm_gb": 0.0169,
+          "avg_replicas": 6,
+          "gini": 0.15
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 1766,
+          "p_remote": 0.25,
+          "comm_bytes": 18087936,
+          "comm_gb": 0.0181,
+          "avg_replicas": 6,
+          "gini": 0.3
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 0,
+          "p_remote": 0.0,
+          "comm_bytes": 0,
+          "comm_gb": 0.0,
+          "avg_replicas": 8,
+          "gini": 0.0
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 0,
+          "p_remote": 0.0,
+          "comm_bytes": 0,
+          "comm_gb": 0.0,
+          "avg_replicas": 8,
+          "gini": 0.15
+        },
+        {
+          "total_dispatches": 6144,
+          "remote_dispatches": 0,
+          "p_remote": 0.0,
+          "comm_bytes": 0,
+          "comm_gb": 0.0,
+          "avg_replicas": 8,
+          "gini": 0.3
+        }
+      ],
+      "memory_vs_hot_experts": [
+        {
+          "num_hot_experts": 16,
+          "replicas_per_hot_expert": 2,
+          "total_replicas": 960,
+          "total_memory_gb": 48.0,
+          "per_gpu_memory_gb": 6.0,
+          "pct_gpu_capacity": 7.5,
+          "hot_fraction": 0.1
+        },
+        {
+          "num_hot_experts": 16,
+          "replicas_per_hot_expert": 3,
+          "total_replicas": 1920,
+          "total_memory_gb": 96.0,
+          "per_gpu_memory_gb": 12.0,
+          "pct_gpu_capacity": 15.0,
+          "hot_fraction": 0.1
+        },
+        {
+          "num_hot_experts": 16,
+          "replicas_per_hot_expert": 4,
+          "total_replicas": 2880,
+          "total_memory_gb": 144.0,
+          "per_gpu_memory_gb": 18.0,
+          "pct_gpu_capacity": 22.5,
+          "hot_fraction": 0.1
+        },
+        {
+          "num_hot_experts": 32,
+          "replicas_per_hot_expert": 2,
+          "total_replicas": 1920,
+          "total_memory_gb": 96.0,
+          "per_gpu_memory_gb": 12.0,
+          "pct_gpu_capacity": 15.0,
+          "hot_fraction": 0.2
+        },
+        {
+          "num_hot_experts": 32,
+          "replicas_per_hot_expert": 3,
+          "total_replicas": 3840,
+          "total_memory_gb": 192.0,
+          "per_gpu_memory_gb": 24.0,
+          "pct_gpu_capacity": 30.0,
+          "hot_fraction": 0.2
+        },
+        {
+          "num_hot_experts": 32,
+          "replicas_per_hot_expert": 4,
+          "total_replicas": 5760,
+          "total_memory_gb": 288.0,
+          "per_gpu_memory_gb": 36.0,
+          "pct_gpu_capacity": 45.0,
+          "hot_fraction": 0.2
+        },
+        {
+          "num_hot_experts": 48,
+          "replicas_per_hot_expert": 2,
+          "total_replicas": 2880,
+          "total_memory_gb": 144.0,
+          "per_gpu_memory_gb": 18.0,
+          "pct_gpu_capacity": 22.5,
+          "hot_fraction": 0.3
+        },
+        {
+          "num_hot_experts": 48,
+          "replicas_per_hot_expert": 3,
+          "total_replicas": 5760,
+          "total_memory_gb": 288.0,
+          "per_gpu_memory_gb": 36.0,
+          "pct_gpu_capacity": 45.0,
+          "hot_fraction": 0.3
+        },
+        {
+          "num_hot_experts": 48,
+          "replicas_per_hot_expert": 4,
+          "total_replicas": 8640,
+          "total_memory_gb": 432.0,
+          "per_gpu_memory_gb": 54.0,
+          "pct_gpu_capacity": 67.5,
+          "hot_fraction": 0.3
+        },
+        {
+          "num_hot_experts": 80,
+          "replicas_per_hot_expert": 2,
+          "total_replicas": 4800,
+          "total_memory_gb": 240.0,
+          "per_gpu_memory_gb": 30.0,
+          "pct_gpu_capacity": 37.5,
+          "hot_fraction": 0.5
+        },
+        {
+          "num_hot_experts": 80,
+          "replicas_per_hot_expert": 3,
+          "total_replicas": 9600,
+          "total_memory_gb": 480.0,
+          "per_gpu_memory_gb": 60.0,
+          "pct_gpu_capacity": 75.0,
+          "hot_fraction": 0.5
+        },
+        {
+          "num_hot_experts": 80,
+          "replicas_per_hot_expert": 4,
+          "total_replicas": 14400,
+          "total_memory_gb": 720.0,
+          "per_gpu_memory_gb": 90.0,
+          "pct_gpu_capacity": 112.5,
+          "hot_fraction": 0.5
+        },
+        {
+          "num_hot_experts": 120,
+          "replicas_per_hot_expert": 2,
+          "total_replicas": 7200,
+          "total_memory_gb": 360.0,
+          "per_gpu_memory_gb": 45.0,
+          "pct_gpu_capacity": 56.25,
+          "hot_fraction": 0.75
+        },
+        {
+          "num_hot_experts": 120,
+          "replicas_per_hot_expert": 3,
+          "total_replicas": 14400,
+          "total_memory_gb": 720.0,
+          "per_gpu_memory_gb": 90.0,
+          "pct_gpu_capacity": 112.5,
+          "hot_fraction": 0.75
+        },
+        {
+          "num_hot_experts": 120,
+          "replicas_per_hot_expert": 4,
+          "total_replicas": 21600,
+          "total_memory_gb": 1080.0,
+          "per_gpu_memory_gb": 135.0,
+          "pct_gpu_capacity": 168.75,
+          "hot_fraction": 0.75
+        },
+        {
+          "num_hot_experts": 160,
+          "replicas_per_hot_expert": 2,
+          "total_replicas": 9600,
+          "total_memory_gb": 480.0,
+          "per_gpu_memory_gb": 60.0,
+          "pct_gpu_capacity": 75.0,
+          "hot_fraction": 1.0
+        },
+        {
+          "num_hot_experts": 160,
+          "replicas_per_hot_expert": 3,
+          "total_replicas": 19200,
+          "total_memory_gb": 960.0,
+          "per_gpu_memory_gb": 120.0,
+          "pct_gpu_capacity": 150.0,
+          "hot_fraction": 1.0
+        },
+        {
+          "num_hot_experts": 160,
+          "replicas_per_hot_expert": 4,
+          "total_replicas": 28800,
+          "total_memory_gb": 1440.0,
+          "per_gpu_memory_gb": 180.0,
+          "pct_gpu_capacity": 225.0,
+          "hot_fraction": 1.0
+        }
+      ]
+    }
+  ]
+}

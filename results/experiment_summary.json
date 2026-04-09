@@ -1,0 +1,194 @@
+{
+  "generated_at": "2026-03-08 05:36:09",
+  "system_info": {
+    "gpus": [
+      {
+        "index": 0,
+        "name": "NVIDIA H100 80GB HBM3",
+        "driver": "580.65.06",
+        "memory_mb": "81559 MiB"
+      },
+      {
+        "index": 1,
+        "name": "NVIDIA H100 80GB HBM3",
+        "driver": "580.65.06",
+        "memory_mb": "81559 MiB"
+      },
+      {
+        "index": 2,
+        "name": "NVIDIA H100 80GB HBM3",
+        "driver": "580.65.06",
+        "memory_mb": "81559 MiB"
+      },
+      {
+        "index": 3,
+        "name": "NVIDIA H100 80GB HBM3",
+        "driver": "580.65.06",
+        "memory_mb": "81559 MiB"
+      },
+      {
+        "index": 4,
+        "name": "NVIDIA H100 80GB HBM3",
+        "driver": "580.65.06",
+        "memory_mb": "81559 MiB"
+      },
+      {
+        "index": 5,
+        "name": "NVIDIA H100 80GB HBM3",
+        "driver": "580.65.06",
+        "memory_mb": "81559 MiB"
+      },
+      {
+        "index": 6,
+        "name": "NVIDIA H100 80GB HBM3",
+        "driver": "580.65.06",
+        "memory_mb": "81559 MiB"
+      },
+      {
+        "index": 7,
+        "name": "NVIDIA H100 80GB HBM3",
+        "driver": "580.65.06",
+        "memory_mb": "81559 MiB"
+      }
+    ],
+    "num_gpus": 8,
+    "cpu_cores": 208,
+    "ram_gb": 1842,
+    "pytorch_version": "2.6.0+cu124",
+    "cuda_version": "12.4",
+    "nccl_version": "2.21.5"
+  },
+  "throughput_latency": [
+    {
+      "batch_size": 4,
+      "max_new_tokens": 64,
+      "baseline_throughput": 16.79,
+      "baseline_latency_mean_ms": 59.572,
+      "baseline_latency_p99_ms": 59.572,
+      "ef_throughput": 15.49,
+      "ef_latency_mean_ms": 64.553,
+      "ef_latency_p99_ms": 64.553,
+      "ef_overhead_ms": 582.856,
+      "ef_load_balance_cov": 0.0382,
+      "ef_local_hit_rate": 0.0
+    },
+    {
+      "batch_size": 4,
+      "max_new_tokens": 512,
+      "baseline_throughput": 16.61,
+      "baseline_latency_mean_ms": 60.211,
+      "baseline_latency_p99_ms": 60.211,
+      "ef_throughput": 15.35,
+      "ef_latency_mean_ms": 65.165,
+      "ef_latency_p99_ms": 65.165,
+      "ef_overhead_ms": 4148.379,
+      "ef_load_balance_cov": 0.0466,
+      "ef_local_hit_rate": 0.0
+    },
+    {
+      "batch_size": 8,
+      "max_new_tokens": 128,
+      "baseline_throughput": 16.74,
+      "baseline_latency_mean_ms": 59.726,
+      "baseline_latency_p99_ms": 59.731,
+      "ef_throughput": 15.48,
+      "ef_latency_mean_ms": 64.595,
+      "ef_latency_p99_ms": 64.638,
+      "ef_overhead_ms": 2157.289,
+      "ef_load_balance_cov": 0.0499,
+      "ef_local_hit_rate": 0.0
+    },
+    {
+      "batch_size": 8,
+      "max_new_tokens": 256,
+      "baseline_throughput": 16.67,
+      "baseline_latency_mean_ms": 59.99,
+      "baseline_latency_p99_ms": 59.998,
+      "ef_throughput": 15.44,
+      "ef_latency_mean_ms": 64.776,
+      "ef_latency_p99_ms": 64.785,
+      "ef_overhead_ms": 4141.701,
+      "ef_load_balance_cov": 0.0488,
+      "ef_local_hit_rate": 0.0
+    },
+    {
+      "batch_size": 16,
+      "max_new_tokens": 128,
+      "baseline_throughput": 16.74,
+      "baseline_latency_mean_ms": 59.75,
+      "baseline_latency_p99_ms": 59.776,
+      "ef_throughput": 15.48,
+      "ef_latency_mean_ms": 64.593,
+      "ef_latency_p99_ms": 64.656,
+      "ef_overhead_ms": 4314.21,
+      "ef_load_balance_cov": 0.0483,
+      "ef_local_hit_rate": 0.0
+    }
+  ],
+  "overhead": {
+    "profiler_mean_us": 785.62,
+    "replicator_mean_us": 658.96,
+    "dispatcher_mean_us": 5.93,
+    "e2e_mean_ms_per_step": 53.6973,
+    "distribution_comparison": {
+      "uniform": {
+        "total_replicas": 0,
+        "local_hit_rate": 0.124658203125,
+        "heat_cov": 0.023
+      },
+      "mild_skew": {
+        "total_replicas": 105,
+        "local_hit_rate": 0.1348291015625,
+        "heat_cov": 0.2648
+      },
+      "heavy_skew": {
+        "total_replicas": 120,
+        "local_hit_rate": 0.1543994140625,
+        "heat_cov": 1.0081
+      }
+    }
+  },
+  "nvlink": [
+    {
+      "distribution": "uniform",
+      "baseline_remote_pct": 87.33,
+      "ef_remote_pct": 84.69,
+      "traffic_reduction_pct": 3.02
+    },
+    {
+      "distribution": "mild_skew",
+      "baseline_remote_pct": 87.48,
+      "ef_remote_pct": 76.88,
+      "traffic_reduction_pct": 12.12
+    },
+    {
+      "distribution": "heavy_skew",
+      "baseline_remote_pct": 87.91,
+      "ef_remote_pct": 78.78,
+      "traffic_reduction_pct": 10.39
+    }
+  ],
+  "scaling": [
+    {
+      "num_gpus": 2,
+      "baseline_throughput": 16.89,
+      "baseline_latency_ms": 59.191,
+      "ef_throughput": 15.58,
+      "ef_latency_ms": 64.197
+    },
+    {
+      "num_gpus": 4,
+      "baseline_throughput": 16.7,
+      "baseline_latency_ms": 59.871,
+      "ef_throughput": 15.51,
+      "ef_latency_ms": 64.469
+    },
+    {
+      "num_gpus": 8,
+      "baseline_throughput": 16.79,
+      "baseline_latency_ms": 59.572,
+      "ef_throughput": 15.49,
+      "ef_latency_ms": 64.553
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-03-30 03:02:25 UTC",
+  "setup": {
+    "world_size": 8,
+    "gpu_model": "NVIDIA H100 80GB HBM3",
+    "interconnect": "NVSwitch/NVLink 4.0",
+    "warmup": 10,
+    "iterations": 50
+  },
+  "allreduce": [
+    {
+      "size_mb": 0.1,
+      "time_ms": 0.0255,
+      "algbw_gbps": 4.11,
+      "busbw_gbps": 7.2
+    },
+    {
+      "size_mb": 0.5,
+      "time_ms": 0.0264,
+      "algbw_gbps": 19.87,
+      "busbw_gbps": 34.77
+    },
+    {
+      "size_mb": 1.0,
+      "time_ms": 0.0287,
+      "algbw_gbps": 36.56,
+      "busbw_gbps": 63.97
+    },
+    {
+      "size_mb": 2.0,
+      "time_ms": 0.0431,
+      "algbw_gbps": 48.7,
+      "busbw_gbps": 85.23
+    },
+    {
+      "size_mb": 4.0,
+      "time_ms": 0.0535,
+      "algbw_gbps": 78.47,
+      "busbw_gbps": 137.32
+    },
+    {
+      "size_mb": 8.0,
+      "time_ms": 0.0782,
+      "algbw_gbps": 107.21,
+      "busbw_gbps": 187.61
+    },
+    {
+      "size_mb": 16.0,
+      "time_ms": 0.1203,
+      "algbw_gbps": 139.43,
+      "busbw_gbps": 244.0
+    },
+    {
+      "size_mb": 32.0,
+      "time_ms": 0.1986,
+      "algbw_gbps": 168.95,
+      "busbw_gbps": 295.65
+    },
+    {
+      "size_mb": 64.0,
+      "time_ms": 0.3245,
+      "algbw_gbps": 206.8,
+      "busbw_gbps": 361.89
+    },
+    {
+      "size_mb": 128.0,
+      "time_ms": 0.588,
+      "algbw_gbps": 228.26,
+      "busbw_gbps": 399.45
+    },
+    {
+      "size_mb": 256.0,
+      "time_ms": 1.112,
+      "algbw_gbps": 241.41,
+      "busbw_gbps": 422.46
+    },
+    {
+      "size_mb": 512.0,
+      "time_ms": 2.1489,
+      "algbw_gbps": 249.83,
+      "busbw_gbps": 437.2
+    },
+    {
+      "size_mb": 1024.0,
+      "time_ms": 4.0186,
+      "algbw_gbps": 267.2,
+      "busbw_gbps": 467.59
+    },
+    {
+      "size_mb": 2048.0,
+      "time_ms": 7.9166,
+      "algbw_gbps": 271.26,
+      "busbw_gbps": 474.71
+    },
+    {
+      "size_mb": 4096.0,
+      "time_ms": 15.7186,
+      "algbw_gbps": 273.24,
+      "busbw_gbps": 478.17
+    }
+  ]
+}

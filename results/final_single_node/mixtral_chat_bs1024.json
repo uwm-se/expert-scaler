@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+    "num_layers": 32,
+    "num_experts": 8,
+    "num_gpus": 8,
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "batch_size": 1024,
+    "warmup": 0,
+    "bench_iters": 5,
+    "alpha": 0.3,
+    "timestamp": "2026-04-08 14:32:44"
+  },
+  "workloads": {
+    "chat": {
+      "baseline": {
+        "latency_mean_ms": 79.48251733779907,
+        "latency_p50_ms": 19.3548481464386,
+        "throughput_tok_per_sec": 12883.336289514094,
+        "avg_cross_gpu": 57363.6,
+        "avg_local": 8172.4,
+        "local_hit_rate": 0.124700927734375,
+        "dispatch_cov": 0.07786373320830968,
+        "per_gpu_load_mean": [
+          9081.0,
+          7933.0,
+          8872.0,
+          7360.0,
+          8179.0,
+          7782.0,
+          8897.0,
+          7432.0
+        ],
+        "compute_ms": 75.27717971801758,
+        "comm_ms": 4.205337619781494,
+        "pad_ratio": 1.0
+      },
+      "expertscaler": {
+        "latency_mean_ms": 45.666669034957884,
+        "latency_p50_ms": 26.248320817947388,
+        "throughput_tok_per_sec": 22423.356501349528,
+        "avg_cross_gpu": 54739.2,
+        "avg_local": 10796.8,
+        "local_hit_rate": 0.16474609375,
+        "dispatch_cov": 0.07005103345649119,
+        "per_gpu_load_mean": [
+          9139.4,
+          8275.2,
+          8736.2,
+          7344.6,
+          8105.0,
+          7783.6,
+          8583.2,
+          7568.8
+        ],
+        "compute_ms": 42.32730903625488,
+        "comm_ms": 3.339359998703003,
+        "pad_ratio": 1.1921234130859375
+      },
+      "gini": 0.19178382495299792,
+      "xfer_reduction": 0.04575026671966198,
+      "hit_rate_improvement": 1.321129655915031,
+      "speedup": 1.7404929901271124,
+      "total_replicas": 94,
+      "profile_time_ms": 24352.911895141006
+    }
+  }
+}

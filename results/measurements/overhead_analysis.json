@@ -1,0 +1,169 @@
+{
+  "config": {
+    "num_experts": 8,
+    "top_k": 2,
+    "num_layers": 32,
+    "num_gpus": 8
+  },
+  "profiler": {
+    "component": "profiler",
+    "iterations": 1000,
+    "batch_size": 32,
+    "mean_us": 785.62,
+    "median_us": 781.22,
+    "p99_us": 917.55,
+    "std_us": 29.32
+  },
+  "replicator": {
+    "component": "replicator",
+    "iterations": 100,
+    "mean_us": 658.96,
+    "median_us": 628.97,
+    "p99_us": 1865.33,
+    "std_us": 229.73,
+    "total_replicas": 120,
+    "memory_overhead_gb": 39.6
+  },
+  "dispatcher": {
+    "component": "dispatcher",
+    "iterations": 10000,
+    "mean_us": 5.93,
+    "median_us": 5.645,
+    "p99_us": 10.737,
+    "std_us": 1.25
+  },
+  "end_to_end": {
+    "component": "end_to_end",
+    "num_steps": 500,
+    "batch_size": 32,
+    "num_layers": 32,
+    "per_step_overhead_us": {
+      "mean": 53697.28,
+      "median": 53314.41,
+      "p99": 60503.99,
+      "std": 1835.39
+    },
+    "per_step_overhead_ms": {
+      "mean": 53.6973,
+      "median": 53.3144,
+      "p99": 60.504
+    },
+    "runtime_metrics": {
+      "profiler_overhead_ms": 11742.704159,
+      "replicator_overhead_ms": 29.689648,
+      "dispatcher_overhead_ms": 6033.384573,
+      "total_replicas": 0,
+      "memory_overhead_gb": 0,
+      "dispatch_stats": {
+        "total_dispatches": 1024000,
+        "local_hits": 131008,
+        "remote_dispatches": 892992,
+        "local_hit_rate": 0.1279375
+      }
+    }
+  },
+  "distribution_comparison": {
+    "uniform": {
+      "distribution_weights": [
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125
+      ],
+      "profiler_overhead_ms": 5440.471,
+      "replicator_overhead_ms": 12.253,
+      "dispatcher_overhead_ms": 2408.858,
+      "total_replicas": 0,
+      "memory_overhead_gb": 0,
+      "dispatch_stats": {
+        "total_dispatches": 409600,
+        "local_hits": 51060,
+        "remote_dispatches": 358540,
+        "local_hit_rate": 0.124658203125
+      },
+      "heat_scores": [
+        0.12241443991661072,
+        0.12384127080440521,
+        0.12624116241931915,
+        0.12706604599952698,
+        0.1225663423538208,
+        0.1290389895439148,
+        0.12059198319911957,
+        0.12823976576328278
+      ],
+      "heat_cov": 0.023
+    },
+    "mild_skew": {
+      "distribution_weights": [
+        0.2,
+        0.15,
+        0.15,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "profiler_overhead_ms": 5458.014,
+      "replicator_overhead_ms": 15.668,
+      "dispatcher_overhead_ms": 2682.926,
+      "total_replicas": 105,
+      "memory_overhead_gb": 34.65,
+      "dispatch_stats": {
+        "total_dispatches": 409600,
+        "local_hits": 55226,
+        "remote_dispatches": 354374,
+        "local_hit_rate": 0.1348291015625
+      },
+      "heat_scores": [
+        0.19266542792320251,
+        0.1522771120071411,
+        0.14907021820545197,
+        0.10066363960504532,
+        0.09962408244609833,
+        0.10193216800689697,
+        0.0980926901102066,
+        0.10567465424537659
+      ],
+      "heat_cov": 0.2648
+    },
+    "heavy_skew": {
+      "distribution_weights": [
+        0.4,
+        0.25,
+        0.15,
+        0.08,
+        0.05,
+        0.03,
+        0.02,
+        0.02
+      ],
+      "profiler_overhead_ms": 5471.145,
+      "replicator_overhead_ms": 16.265,
+      "dispatcher_overhead_ms": 3208.901,
+      "total_replicas": 120,
+      "memory_overhead_gb": 39.6,
+      "dispatch_stats": {
+        "total_dispatches": 409600,
+        "local_hits": 63242,
+        "remote_dispatches": 346358,
+        "local_hit_rate": 0.1543994140625
+      },
+      "heat_scores": [
+        0.39435604214668274,
+        0.25016698241233826,
+        0.15138061344623566,
+        0.08087122440338135,
+        0.05173249915242195,
+        0.03144339472055435,
+        0.01977989263832569,
+        0.02026933804154396
+      ],
+      "heat_cov": 1.0081
+    }
+  }
+}

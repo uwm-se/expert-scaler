@@ -1,0 +1,404 @@
+{
+  "experiments": [
+    {
+      "distribution": "uniform",
+      "num_tokens": 2000,
+      "weights": [
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125
+      ],
+      "strategies": [
+        {
+          "strategy": "static_placement",
+          "total_dispatches": 128000,
+          "remote_dispatches": 111968,
+          "remote_pct": 87.48,
+          "load_balance_cov": 0.0266,
+          "replicas": 0,
+          "memory_overhead_gb": 0.0
+        },
+        {
+          "strategy": "naive_full_replication",
+          "total_dispatches": 128000,
+          "remote_dispatches": 0,
+          "remote_pct": 0.0,
+          "load_balance_cov": 0.0,
+          "replicas": 1792,
+          "memory_overhead_gb": 591.36
+        },
+        {
+          "strategy": "random_replication",
+          "total_dispatches": 128000,
+          "remote_dispatches": 104914,
+          "remote_pct": 81.96,
+          "load_balance_cov": 0.0048,
+          "replicas": 114,
+          "memory_overhead_gb": 37.62
+        },
+        {
+          "strategy": "load_aware_no_replication",
+          "total_dispatches": 128000,
+          "remote_dispatches": 111968,
+          "remote_pct": 87.48,
+          "load_balance_cov": 0.0334,
+          "replicas": 0,
+          "memory_overhead_gb": 0.0
+        },
+        {
+          "strategy": "tutel_adaptive",
+          "total_dispatches": 128000,
+          "remote_dispatches": 4480,
+          "remote_pct": 3.5,
+          "load_balance_cov": 0.0,
+          "replicas": 0,
+          "memory_overhead_gb": 0.0,
+          "dropped_tokens": 122880,
+          "drop_rate_pct": 96.0,
+          "capacity_factor": 1.25
+        },
+        {
+          "strategy": "expertflow",
+          "total_dispatches": 128000,
+          "remote_dispatches": 110038,
+          "remote_pct": 85.97,
+          "load_balance_cov": 0.0708,
+          "replicas": 32,
+          "memory_overhead_gb": 10.56,
+          "dispatch_stats": {
+            "total_dispatches": 128000,
+            "local_hits": 17962,
+            "remote_dispatches": 110038,
+            "local_hit_rate": 0.140328125
+          },
+          "profiler_overhead_ms": 0.0
+        }
+      ]
+    },
+    {
+      "distribution": "mild_skew",
+      "num_tokens": 2000,
+      "weights": [
+        0.19230768084526062,
+        0.17307691276073456,
+        0.1538461446762085,
+        0.13461537659168243,
+        0.11538461595773697,
+        0.09615384042263031,
+        0.07692307233810425,
+        0.057692307978868484
+      ],
+      "strategies": [
+        {
+          "strategy": "static_placement",
+          "total_dispatches": 128000,
+          "remote_dispatches": 111680,
+          "remote_pct": 87.25,
+          "load_balance_cov": 0.3116,
+          "replicas": 0,
+          "memory_overhead_gb": 0.0
+        },
+        {
+          "strategy": "naive_full_replication",
+          "total_dispatches": 128000,
+          "remote_dispatches": 0,
+          "remote_pct": 0.0,
+          "load_balance_cov": 0.0,
+          "replicas": 1792,
+          "memory_overhead_gb": 591.36
+        },
+        {
+          "strategy": "random_replication",
+          "total_dispatches": 128000,
+          "remote_dispatches": 104227,
+          "remote_pct": 81.43,
+          "load_balance_cov": 0.0474,
+          "replicas": 119,
+          "memory_overhead_gb": 39.27
+        },
+        {
+          "strategy": "load_aware_no_replication",
+          "total_dispatches": 128000,
+          "remote_dispatches": 111680,
+          "remote_pct": 87.25,
+          "load_balance_cov": 0.3107,
+          "replicas": 0,
+          "memory_overhead_gb": 0.0
+        },
+        {
+          "strategy": "tutel_adaptive",
+          "total_dispatches": 128000,
+          "remote_dispatches": 4400,
+          "remote_pct": 3.44,
+          "load_balance_cov": 0.0,
+          "replicas": 0,
+          "memory_overhead_gb": 0.0,
+          "dropped_tokens": 122880,
+          "drop_rate_pct": 96.0,
+          "capacity_factor": 1.25
+        },
+        {
+          "strategy": "expertflow",
+          "total_dispatches": 128000,
+          "remote_dispatches": 107105,
+          "remote_pct": 83.68,
+          "load_balance_cov": 0.2759,
+          "replicas": 71,
+          "memory_overhead_gb": 23.43,
+          "dispatch_stats": {
+            "total_dispatches": 128000,
+            "local_hits": 20895,
+            "remote_dispatches": 107105,
+            "local_hit_rate": 0.1632421875
+          },
+          "profiler_overhead_ms": 0.0
+        }
+      ]
+    },
+    {
+      "distribution": "heavy_skew",
+      "num_tokens": 2000,
+      "weights": [
+        0.3499999940395355,
+        0.25,
+        0.15000000596046448,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.05000000074505806
+      ],
+      "strategies": [
+        {
+          "strategy": "static_placement",
+          "total_dispatches": 128000,
+          "remote_dispatches": 112064,
+          "remote_pct": 87.55,
+          "load_balance_cov": 0.8104,
+          "replicas": 0,
+          "memory_overhead_gb": 0.0
+        },
+        {
+          "strategy": "naive_full_replication",
+          "total_dispatches": 128000,
+          "remote_dispatches": 0,
+          "remote_pct": 0.0,
+          "load_balance_cov": 0.0,
+          "replicas": 1792,
+          "memory_overhead_gb": 591.36
+        },
+        {
+          "strategy": "random_replication",
+          "total_dispatches": 128000,
+          "remote_dispatches": 104407,
+          "remote_pct": 81.57,
+          "load_balance_cov": 0.423,
+          "replicas": 119,
+          "memory_overhead_gb": 39.27
+        },
+        {
+          "strategy": "load_aware_no_replication",
+          "total_dispatches": 128000,
+          "remote_dispatches": 112064,
+          "remote_pct": 87.55,
+          "load_balance_cov": 0.8017,
+          "replicas": 0,
+          "memory_overhead_gb": 0.0
+        },
+        {
+          "strategy": "tutel_adaptive",
+          "total_dispatches": 128000,
+          "remote_dispatches": 4300,
+          "remote_pct": 3.36,
+          "load_balance_cov": 0.0,
+          "replicas": 0,
+          "memory_overhead_gb": 0.0,
+          "dropped_tokens": 122880,
+          "drop_rate_pct": 96.0,
+          "capacity_factor": 1.25
+        },
+        {
+          "strategy": "expertflow",
+          "total_dispatches": 128000,
+          "remote_dispatches": 98157,
+          "remote_pct": 76.69,
+          "load_balance_cov": 0.5999,
+          "replicas": 120,
+          "memory_overhead_gb": 39.6,
+          "dispatch_stats": {
+            "total_dispatches": 128000,
+            "local_hits": 29843,
+            "remote_dispatches": 98157,
+            "local_hit_rate": 0.2331484375
+          },
+          "profiler_overhead_ms": 0.0
+        }
+      ]
+    },
+    {
+      "distribution": "coding",
+      "num_tokens": 2000,
+      "weights": [
+        0.30000001192092896,
+        0.2199999988079071,
+        0.18000000715255737,
+        0.11999999731779099,
+        0.04500000178813934,
+        0.04500000178813934,
+        0.04500000178813934,
+        0.04500000178813934
+      ],
+      "strategies": [
+        {
+          "strategy": "static_placement",
+          "total_dispatches": 128000,
+          "remote_dispatches": 111456,
+          "remote_pct": 87.08,
+          "load_balance_cov": 0.7116,
+          "replicas": 0,
+          "memory_overhead_gb": 0.0
+        },
+        {
+          "strategy": "naive_full_replication",
+          "total_dispatches": 128000,
+          "remote_dispatches": 0,
+          "remote_pct": 0.0,
+          "load_balance_cov": 0.0,
+          "replicas": 1792,
+          "memory_overhead_gb": 591.36
+        },
+        {
+          "strategy": "random_replication",
+          "total_dispatches": 128000,
+          "remote_dispatches": 103922,
+          "remote_pct": 81.19,
+          "load_balance_cov": 0.3504,
+          "replicas": 120,
+          "memory_overhead_gb": 39.6
+        },
+        {
+          "strategy": "load_aware_no_replication",
+          "total_dispatches": 128000,
+          "remote_dispatches": 111456,
+          "remote_pct": 87.08,
+          "load_balance_cov": 0.7154,
+          "replicas": 0,
+          "memory_overhead_gb": 0.0
+        },
+        {
+          "strategy": "tutel_adaptive",
+          "total_dispatches": 128000,
+          "remote_dispatches": 4180,
+          "remote_pct": 3.27,
+          "load_balance_cov": 0.0111,
+          "replicas": 0,
+          "memory_overhead_gb": 0.0,
+          "dropped_tokens": 122900,
+          "drop_rate_pct": 96.02,
+          "capacity_factor": 1.25
+        },
+        {
+          "strategy": "expertflow",
+          "total_dispatches": 128000,
+          "remote_dispatches": 98585,
+          "remote_pct": 77.02,
+          "load_balance_cov": 0.5446,
+          "replicas": 120,
+          "memory_overhead_gb": 39.6,
+          "dispatch_stats": {
+            "total_dispatches": 128000,
+            "local_hits": 29415,
+            "remote_dispatches": 98585,
+            "local_hit_rate": 0.2298046875
+          },
+          "profiler_overhead_ms": 0.0
+        }
+      ]
+    },
+    {
+      "distribution": "sharegpt",
+      "num_tokens": 2000,
+      "weights": [
+        0.25,
+        0.20000000298023224,
+        0.15000000596046448,
+        0.11999999731779099,
+        0.10000000149011612,
+        0.05999999865889549,
+        0.05999999865889549,
+        0.05999999865889549
+      ],
+      "strategies": [
+        {
+          "strategy": "static_placement",
+          "total_dispatches": 128000,
+          "remote_dispatches": 112992,
+          "remote_pct": 88.28,
+          "load_balance_cov": 0.5096,
+          "replicas": 0,
+          "memory_overhead_gb": 0.0
+        },
+        {
+          "strategy": "naive_full_replication",
+          "total_dispatches": 128000,
+          "remote_dispatches": 0,
+          "remote_pct": 0.0,
+          "load_balance_cov": 0.0,
+          "replicas": 1792,
+          "memory_overhead_gb": 591.36
+        },
+        {
+          "strategy": "random_replication",
+          "total_dispatches": 128000,
+          "remote_dispatches": 105648,
+          "remote_pct": 82.54,
+          "load_balance_cov": 0.1982,
+          "replicas": 120,
+          "memory_overhead_gb": 39.6
+        },
+        {
+          "strategy": "load_aware_no_replication",
+          "total_dispatches": 128000,
+          "remote_dispatches": 112992,
+          "remote_pct": 88.28,
+          "load_balance_cov": 0.492,
+          "replicas": 0,
+          "memory_overhead_gb": 0.0
+        },
+        {
+          "strategy": "tutel_adaptive",
+          "total_dispatches": 128000,
+          "remote_dispatches": 4600,
+          "remote_pct": 3.59,
+          "load_balance_cov": 0.0,
+          "replicas": 0,
+          "memory_overhead_gb": 0.0,
+          "dropped_tokens": 122880,
+          "drop_rate_pct": 96.0,
+          "capacity_factor": 1.25
+        },
+        {
+          "strategy": "expertflow",
+          "total_dispatches": 128000,
+          "remote_dispatches": 101672,
+          "remote_pct": 79.43,
+          "load_balance_cov": 0.3711,
+          "replicas": 120,
+          "memory_overhead_gb": 39.6,
+          "dispatch_stats": {
+            "total_dispatches": 128000,
+            "local_hits": 26328,
+            "remote_dispatches": 101672,
+            "local_hit_rate": 0.2056875
+          },
+          "profiler_overhead_ms": 0.0
+        }
+      ]
+    }
+  ]
+}

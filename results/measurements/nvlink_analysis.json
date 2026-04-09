@@ -1,0 +1,144 @@
+{
+  "system_info": {
+    "gpus": [
+      {
+        "index": 0,
+        "name": "NVIDIA H100 80GB HBM3",
+        "driver": "580.65.06",
+        "memory_mb": "81559 MiB"
+      },
+      {
+        "index": 1,
+        "name": "NVIDIA H100 80GB HBM3",
+        "driver": "580.65.06",
+        "memory_mb": "81559 MiB"
+      },
+      {
+        "index": 2,
+        "name": "NVIDIA H100 80GB HBM3",
+        "driver": "580.65.06",
+        "memory_mb": "81559 MiB"
+      },
+      {
+        "index": 3,
+        "name": "NVIDIA H100 80GB HBM3",
+        "driver": "580.65.06",
+        "memory_mb": "81559 MiB"
+      },
+      {
+        "index": 4,
+        "name": "NVIDIA H100 80GB HBM3",
+        "driver": "580.65.06",
+        "memory_mb": "81559 MiB"
+      },
+      {
+        "index": 5,
+        "name": "NVIDIA H100 80GB HBM3",
+        "driver": "580.65.06",
+        "memory_mb": "81559 MiB"
+      },
+      {
+        "index": 6,
+        "name": "NVIDIA H100 80GB HBM3",
+        "driver": "580.65.06",
+        "memory_mb": "81559 MiB"
+      },
+      {
+        "index": 7,
+        "name": "NVIDIA H100 80GB HBM3",
+        "driver": "580.65.06",
+        "memory_mb": "81559 MiB"
+      }
+    ],
+    "num_gpus": 8,
+    "cpu_cores": 208,
+    "ram_gb": 1842,
+    "pytorch_version": "2.6.0+cu124",
+    "cuda_version": "12.4",
+    "nccl_version": "2.21.5"
+  },
+  "experiments": [
+    {
+      "total_dispatches": 10000,
+      "baseline_remote_dispatches": 8733,
+      "ef_remote_dispatches": 8469,
+      "baseline_remote_pct": 87.33,
+      "ef_remote_pct": 84.69,
+      "baseline_traffic_gb": 0.0715,
+      "ef_traffic_gb": 0.0694,
+      "traffic_reduction_pct": 3.02,
+      "token_size_bytes": 8192,
+      "distribution": "uniform",
+      "warmup_replicas": 2,
+      "ef_metrics": {
+        "profiler_overhead_ms": 101526.997437,
+        "replicator_overhead_ms": 408.683151,
+        "dispatcher_overhead_ms": 73.842195,
+        "total_replicas": 2,
+        "memory_overhead_gb": 0.6599999999999999,
+        "dispatch_stats": {
+          "total_dispatches": 10000,
+          "local_hits": 1531,
+          "remote_dispatches": 8469,
+          "local_hit_rate": 0.1531
+        }
+      }
+    },
+    {
+      "total_dispatches": 10000,
+      "baseline_remote_dispatches": 8748,
+      "ef_remote_dispatches": 7688,
+      "baseline_remote_pct": 87.48,
+      "ef_remote_pct": 76.88,
+      "baseline_traffic_gb": 0.0717,
+      "ef_traffic_gb": 0.063,
+      "traffic_reduction_pct": 12.12,
+      "token_size_bytes": 8192,
+      "distribution": "mild_skew",
+      "warmup_replicas": 115,
+      "ef_metrics": {
+        "profiler_overhead_ms": 101501.318726,
+        "replicator_overhead_ms": 440.164685,
+        "dispatcher_overhead_ms": 87.707985,
+        "total_replicas": 115,
+        "memory_overhead_gb": 37.949999999999996,
+        "dispatch_stats": {
+          "total_dispatches": 10000,
+          "local_hits": 2312,
+          "remote_dispatches": 7688,
+          "local_hit_rate": 0.2312
+        }
+      }
+    },
+    {
+      "total_dispatches": 10000,
+      "baseline_remote_dispatches": 8791,
+      "ef_remote_dispatches": 7878,
+      "baseline_remote_pct": 87.91,
+      "ef_remote_pct": 78.78,
+      "baseline_traffic_gb": 0.072,
+      "ef_traffic_gb": 0.0645,
+      "traffic_reduction_pct": 10.39,
+      "token_size_bytes": 8192,
+      "distribution": "heavy_skew",
+      "warmup_replicas": 120,
+      "ef_metrics": {
+        "profiler_overhead_ms": 101905.069833,
+        "replicator_overhead_ms": 477.947663,
+        "dispatcher_overhead_ms": 95.391392,
+        "total_replicas": 120,
+        "memory_overhead_gb": 39.6,
+        "dispatch_stats": {
+          "total_dispatches": 10000,
+          "local_hits": 2122,
+          "remote_dispatches": 7878,
+          "local_hit_rate": 0.2122
+        }
+      }
+    }
+  ],
+  "nvlink_counters_snapshot": {
+    "raw": "GPU 0: NVIDIA H100 80GB HBM3 (UUID: GPU-3b7c86f5-855d-3c42-9699-fc1263755960)\n\t Link 0: Data Tx: 193350036904 KiB\n\t Link 0: Data Rx: 153664760063 KiB\n\t Link 1: Data Tx: 193384395282 KiB\n\t Link 1: Data Rx: 153682388864 KiB\n\t Link 2: Data Tx: 192981208707 KiB\n\t Link 2: Data Rx: 154001355437 KiB\n\t Link 3: Data Tx: 192998417440 KiB\n\t Link 3: Data Rx: 153999121840 KiB\n\t Link 4: Data Tx: 193416050223 KiB\n\t Link 4: Data Rx: 153576908001 KiB\n\t Link 5: Data Tx: 193414888257 KiB\n\t Link 5: Data Rx: 153585277329 KiB\n\t Link 6: Data Tx: 193270952127 KiB\n\t Link 6: Data Rx: 153771422362 KiB\n\t Link 7: Data Tx: 193254736946 KiB\n\t Link 7: Data Rx: 153748774978 KiB\n\t Link 8: Data Tx: 194013307772 KiB\n\t Link 8: Data Rx: 154215317434 KiB\n\t Link 9: Data Tx: 194017240307 KiB\n\t Link 9: Data Rx: 154261805648 KiB\n\t Link 10: Data Tx: 193267723764 KiB\n\t Link 10: Data Rx: 153828657808 KiB\n\t Link 11: Data Tx: 193282403312 KiB\n\t Link 11: Data Rx: 153869683954 KiB\n\t Link 12: Data Tx: 193438714819 KiB\n\t Link 12: Data Rx: 153869520285 KiB\n\t Link 13: Data Tx: 193445542640 KiB\n\t Link 13: Data Rx: 153856476877 KiB\n\t Link 14: Data Tx: 192891689813 KiB\n\t Link 14: Data Rx: 153914032561 KiB\n\t Link 15: Data Tx: 192935733006 KiB\n\t Link 15: Data Rx: 153897474938 KiB\n\t Link 16: Data Tx: 193374064959 KiB\n\t Link 16: Data Rx: 154238227447 KiB\n\t Link 17: Data Tx: 193347098450 KiB\n\t Link 17: Data Rx: 154250363050 KiB\nGPU 1: NVIDIA H100 80GB HBM3 (UUID: GPU-f4c0a786-3093-511e-62e8-2aaefc0da051)\n\t Link 0: Data Tx: 154258555614 KiB\n\t Link 0: Data Rx: 193044757368 KiB\n\t Link 1: Data Tx: 154279925695 KiB\n\t Link 1: Data Rx: 193929427501 KiB\n\t Link 2: Data Tx: 154153278570 KiB\n\t Link 2: Data Rx: 194031792527 KiB\n\t Link 3: Data Tx: 154139052985 KiB\n\t Link 3: Data Rx: 193685839400 KiB\n\t Link 4: Data Tx: 154372325778 KiB\n\t Link 4: Data Rx: 193300335082 KiB\n\t Link 5: Data Tx: 154396923304 KiB\n\t Link 5: Data Rx: 193495713122 KiB\n\t Link 6: Data Tx: 154435619043 KiB\n\t Link 6: Data Rx: 193790793293 KiB\n\t Link 7: Data Tx: 154395486885 KiB\n\t Link 7: Data Rx: 193831750594 KiB\n\t Link 8: Data Tx: 154622702141 KiB\n\t Link 8: Data Rx: 194029019709 KiB\n\t Link 9: Data Tx: 154609419435 KiB\n\t Link 9: Data Rx: 194022435342 KiB\n\t Link 10: Data Tx: 154432948446 KiB\n\t Link 10: Data Rx: 194620849288 KiB\n\t Link 11: Data Tx: 154471287057 KiB\n\t Link 11: Data Rx: 194244551919 KiB\n\t Link 12: Data Tx: 154619757411 KiB\n\t Link 12: Data Rx: 194246547352 KiB\n\t Link 13: Data Tx: 154632885026 KiB\n\t Link 13: Data Rx: 194269848637 KiB\n\t Link 14: Data Tx: 154445376222 KiB\n\t Link 14: Data Rx: 194182089323 KiB\n\t Link 15: Data Tx: 154491703845 KiB\n\t Link 15: Data Rx: 194158941430 KiB\n\t Link 16: Data Tx: 154535587439 KiB\n\t Link 16: Data Rx: 194118198707 KiB\n\t Link 17: Data Tx: 154538712315 KiB\n\t Link 17: Data Rx: 194093964496 KiB\nGPU 2: NVIDIA H100 80GB HBM3 (UUID: GPU-2f2678e3-4e0e-c081-5a6e-64f0a53f3d30)\n\t Link 0: Data Tx: 194061695881 KiB\n\t Link 0: Data Rx: 193999117584 KiB\n\t Link 1: Data Tx: 194098786746 KiB\n\t Link 1: Data Rx: 193825379577 KiB\n\t Link 2: Data Tx: 193860695022 KiB\n\t Link 2: Data Rx: 194357345764 KiB\n\t Link 3: Data Tx: 193859052774 KiB\n\t Link 3: Data Rx: 194327488090 KiB\n\t Link 4: Data Tx: 194059444917 KiB\n\t Link 4: Data Rx: 194249018415 KiB\n\t Link 5: Data Tx: 194080031389 KiB\n\t Link 5: Data Rx: 194246938316 KiB\n\t Link 6: Data Tx: 194102626077 KiB\n\t Link 6: Data Rx: 193706893650 KiB\n\t Link 7: Data Tx: 194065982848 KiB\n\t Link 7: Data Rx: 193539826454 KiB\n\t Link 8: Data Tx: 194677090590 KiB\n\t Link 8: Data Rx: 194352877683 KiB\n\t Link 9: Data Tx: 194679912156 KiB\n\t Link 9: Data Rx: 194374745225 KiB\n\t Link 10: Data Tx: 194067539648 KiB\n\t Link 10: Data Rx: 193654152486 KiB\n\t Link 11: Data Tx: 194081689160 KiB\n\t Link 11: Data Rx: 193812906673 KiB\n\t Link 12: Data Tx: 194147241721 KiB\n\t Link 12: Data Rx: 194131642457 KiB\n\t Link 13: Data Tx: 194148956852 KiB\n\t Link 13: Data Rx: 194109783767 KiB\n\t Link 14: Data Tx: 193601785693 KiB\n\t Link 14: Data Rx: 194525526920 KiB\n\t Link 15: Data Tx: 193667568814 KiB\n\t Link 15: Data Rx: 194481876575 KiB\n\t Link 16: Data Tx: 194171494809 KiB\n\t Link 16: Data Rx: 193929583831 KiB\n\t Link 17: Data Tx: 194146019151 KiB\n\t Link 17: Data Rx: 193987094145 KiB\nGPU 3: NVIDIA H100 80GB HBM3 (UUID: GPU-cc7a1fa1-8c84-be1c-0d7e-8c92c4f2e12e)\n\t Link 0: Data Tx: 193688817556 KiB\n\t Link 0: Data Rx: 194965731596 KiB\n\t Link 1: Data Tx: 193726488372 KiB\n\t Link 1: Data Rx: 194931191600 KiB\n\t Link 2: Data Tx: 193396900898 KiB\n\t Link 2: Data Rx: 194833305382 KiB\n\t Link 3: Data Tx: 193396286439 KiB\n\t Link 3: Data Rx: 194506653353 KiB\n\t Link 4: Data Tx: 193826638386 KiB\n\t Link 4: Data Rx: 194263131605 KiB\n\t Link 5: Data Tx: 193845131731 KiB\n\t Link 5: Data Rx: 194239412037 KiB\n\t Link 6: Data Tx: 193632885889 KiB\n\t Link 6: Data Rx: 194232151958 KiB\n\t Link 7: Data Tx: 193595485856 KiB\n\t Link 7: Data Rx: 194194504432 KiB\n\t Link 8: Data Tx: 194432741418 KiB\n\t Link 8: Data Rx: 193895951296 KiB\n\t Link 9: Data Tx: 194434982173 KiB\n\t Link 9: Data Rx: 194745995072 KiB\n\t Link 10: Data Tx: 193605143890 KiB\n\t Link 10: Data Rx: 194015486809 KiB\n\t Link 11: Data Tx: 193621882941 KiB\n\t Link 11: Data Rx: 194956749882 KiB\n\t Link 12: Data Tx: 193895132169 KiB\n\t Link 12: Data Rx: 194410769460 KiB\n\t Link 13: Data Tx: 193897129549 KiB\n\t Link 13: Data Rx: 194417962130 KiB\n\t Link 14: Data Tx: 193209037849 KiB\n\t Link 14: Data Rx: 193695424723 KiB\n\t Link 15: Data Tx: 193276385385 KiB\n\t Link 15: Data Rx: 193437021580 KiB\n\t Link 16: Data Tx: 193755900345 KiB\n\t Link 16: Data Rx: 194211726898 KiB\n\t Link 17: Data Tx: 193731855702 KiB\n\t Link 17: Data Rx: 194224708110 KiB\nGPU 4: NVIDIA H100 80GB HBM3 (UUID: GPU-5808dabe-610b-1126-b570-6b95fd4863b0)\n\t Link 0: Data Tx: 194086018490 KiB\n\t Link 0: Data Rx: 194397831867 KiB\n\t Link 1: Data Tx: 194122581412 KiB\n\t Link 1: Data Rx: 194377756526 KiB\n\t Link 2: Data Tx: 193871216377 KiB\n\t Link 2: Data Rx: 193936841031 KiB\n\t Link 3: Data Tx: 193868115415 KiB\n\t Link 3: Data Rx: 193923246784 KiB\n\t Link 4: Data Tx: 194093343725 KiB\n\t Link 4: Data Rx: 193280355140 KiB\n\t Link 5: Data Tx: 194113961800 KiB\n\t Link 5: Data Rx: 193735356645 KiB\n\t Link 6: Data Tx: 194112899063 KiB\n\t Link 6: Data Rx: 194241418216 KiB\n\t Link 7: Data Tx: 194076484624 KiB\n\t Link 7: Data Rx: 194187398676 KiB\n\t Link 8: Data Tx: 194724922459 KiB\n\t Link 8: Data Rx: 193813258299 KiB\n\t Link 9: Data Tx: 194727941617 KiB\n\t Link 9: Data Rx: 193795187038 KiB\n\t Link 10: Data Tx: 194093104235 KiB\n\t Link 10: Data Rx: 194263047818 KiB\n\t Link 11: Data Tx: 194108441178 KiB\n\t Link 11: Data Rx: 193708892267 KiB\n\t Link 12: Data Tx: 194191106833 KiB\n\t Link 12: Data Rx: 193714533600 KiB\n\t Link 13: Data Tx: 194191947696 KiB\n\t Link 13: Data Rx: 193759691222 KiB\n\t Link 14: Data Tx: 193614687339 KiB\n\t Link 14: Data Rx: 194230967182 KiB\n\t Link 15: Data Tx: 193680312347 KiB\n\t Link 15: Data Rx: 194384711691 KiB\n\t Link 16: Data Tx: 194185646447 KiB\n\t Link 16: Data Rx: 193882440755 KiB\n\t Link 17: Data Tx: 194159304770 KiB\n\t Link 17: Data Rx: 193845032232 KiB\nGPU 5: NVIDIA H100 80GB HBM3 (UUID: GPU-cb46169d-e849-e825-ed32-548281735fdd)\n\t Link 0: Data Tx: 194569704841 KiB\n\t Link 0: Data Rx: 193124010179 KiB\n\t Link 1: Data Tx: 194606427942 KiB\n\t Link 1: Data Rx: 193195919435 KiB\n\t Link 2: Data Tx: 194277569857 KiB\n\t Link 2: Data Rx: 193863404235 KiB\n\t Link 3: Data Tx: 194276542584 KiB\n\t Link 3: Data Rx: 193856957278 KiB\n\t Link 4: Data Tx: 194625753514 KiB\n\t Link 4: Data Rx: 194211674418 KiB\n\t Link 5: Data Tx: 194643950360 KiB\n\t Link 5: Data Rx: 194182307202 KiB\n\t Link 6: Data Tx: 194506217877 KiB\n\t Link 6: Data Rx: 193710420525 KiB\n\t Link 7: Data Tx: 194469492843 KiB\n\t Link 7: Data Rx: 193714884180 KiB\n\t Link 8: Data Tx: 195237967884 KiB\n\t Link 8: Data Rx: 194238638192 KiB\n\t Link 9: Data Tx: 195239996715 KiB\n\t Link 9: Data Rx: 194189583744 KiB\n\t Link 10: Data Tx: 194467332143 KiB\n\t Link 10: Data Rx: 194045475271 KiB\n\t Link 11: Data Tx: 194483732099 KiB\n\t Link 11: Data Rx: 193517629652 KiB\n\t Link 12: Data Tx: 194685417614 KiB\n\t Link 12: Data Rx: 194654403287 KiB\n\t Link 13: Data Tx: 194689100202 KiB\n\t Link 13: Data Rx: 194620120456 KiB\n\t Link 14: Data Tx: 194073718776 KiB\n\t Link 14: Data Rx: 194607870728 KiB\n\t Link 15: Data Tx: 194141228191 KiB\n\t Link 15: Data Rx: 194620317612 KiB\n\t Link 16: Data Tx: 194644170788 KiB\n\t Link 16: Data Rx: 193872428989 KiB\n\t Link 17: Data Tx: 194619478968 KiB\n\t Link 17: Data Rx: 194307062882 KiB\nGPU 6: NVIDIA H100 80GB HBM3 (UUID: GPU-6d065bc1-773c-b2ef-5c0d-7e8ce1b8bd99)\n\t Link 0: Data Tx: 194624724408 KiB\n\t Link 0: Data Rx: 193646991053 KiB\n\t Link 1: Data Tx: 194660236217 KiB\n\t Link 1: Data Rx: 194150601324 KiB\n\t Link 2: Data Tx: 194420810083 KiB\n\t Link 2: Data Rx: 193376390553 KiB\n\t Link 3: Data Tx: 194419408649 KiB\n\t Link 3: Data Rx: 193309956392 KiB\n\t Link 4: Data Tx: 194622799562 KiB\n\t Link 4: Data Rx: 193716294122 KiB\n\t Link 5: Data Tx: 194643994091 KiB\n\t Link 5: Data Rx: 193715265206 KiB\n\t Link 6: Data Tx: 194657376101 KiB\n\t Link 6: Data Rx: 194221110782 KiB\n\t Link 7: Data Tx: 194620711405 KiB\n\t Link 7: Data Rx: 194172291854 KiB\n\t Link 8: Data Tx: 195245218438 KiB\n\t Link 8: Data Rx: 194448307883 KiB\n\t Link 9: Data Tx: 195245974647 KiB\n\t Link 9: Data Rx: 194453346718 KiB\n\t Link 10: Data Tx: 194637172762 KiB\n\t Link 10: Data Rx: 193880072137 KiB\n\t Link 11: Data Tx: 194652528361 KiB\n\t Link 11: Data Rx: 194453312313 KiB\n\t Link 12: Data Tx: 194718864010 KiB\n\t Link 12: Data Rx: 193591682204 KiB\n\t Link 13: Data Tx: 194720608422 KiB\n\t Link 13: Data Rx: 193619779740 KiB\n\t Link 14: Data Tx: 194166933205 KiB\n\t Link 14: Data Rx: 194487962236 KiB\n\t Link 15: Data Tx: 194232512874 KiB\n\t Link 15: Data Rx: 194529819111 KiB\n\t Link 16: Data Tx: 194728254282 KiB\n\t Link 16: Data Rx: 194219105218 KiB\n\t Link 17: Data Tx: 194702871729 KiB\n\t Link 17: Data Rx: 194177664866 KiB\nGPU 7: NVIDIA H100 80GB HBM3 (UUID: GPU-3fcd0e8d-b871-88b7-330e-fbe27648abbb)\n\t Link 0: Data Tx: 193132430211 KiB\n\t Link 0: Data Rx: 193724014142 KiB\n\t Link 1: Data Tx: 193160256945 KiB\n\t Link 1: Data Rx: 193725651048 KiB\n\t Link 2: Data Tx: 192905499728 KiB\n\t Link 2: Data Rx: 193706716991 KiB\n\t Link 3: Data Tx: 192929070761 KiB\n\t Link 3: Data Rx: 193738248587 KiB\n\t Link 4: Data Tx: 193440920705 KiB\n\t Link 4: Data Rx: 193682476625 KiB\n\t Link 5: Data Tx: 193415076686 KiB\n\t Link 5: Data Rx: 193397842900 KiB\n\t Link 6: Data Tx: 193173467231 KiB\n\t Link 6: Data Rx: 194211415960 KiB\n\t Link 7: Data Tx: 193183974764 KiB\n\t Link 7: Data Rx: 194232739500 KiB\n\t Link 8: Data Tx: 194030587744 KiB\n\t Link 8: Data Rx: 194087744760 KiB\n\t Link 9: Data Tx: 194038383073 KiB\n\t Link 9: Data Rx: 194138634105 KiB\n\t Link 10: Data Tx: 193041904349 KiB\n\t Link 10: Data Rx: 193480146678 KiB\n\t Link 11: Data Tx: 193056223570 KiB\n\t Link 11: Data Rx: 193768894048 KiB\n\t Link 12: Data Tx: 193490564297 KiB\n\t Link 12: Data Rx: 194682676285 KiB\n\t Link 13: Data Tx: 193469165039 KiB\n\t Link 13: Data Rx: 194659051392 KiB\n\t Link 14: Data Tx: 192651919435 KiB\n\t Link 14: Data Rx: 193803860553 KiB\n\t Link 15: Data Tx: 192718345112 KiB\n\t Link 15: Data Rx: 193823676113 KiB\n\t Link 16: Data Tx: 193309858838 KiB\n\t Link 16: Data Rx: 193382001376 KiB\n\t Link 17: Data Tx: 193285861747 KiB\n\t Link 17: Data Rx: 193351221709 KiB\n",
+    "timestamp": 1772937290.2535648
+  }
+}

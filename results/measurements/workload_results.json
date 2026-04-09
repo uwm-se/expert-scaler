@@ -1,0 +1,163 @@
+{
+  "system_info": {
+    "gpus": [
+      {
+        "index": 0,
+        "name": "NVIDIA H100 80GB HBM3",
+        "driver": "580.65.06",
+        "memory_mb": "81559 MiB"
+      },
+      {
+        "index": 1,
+        "name": "NVIDIA H100 80GB HBM3",
+        "driver": "580.65.06",
+        "memory_mb": "81559 MiB"
+      },
+      {
+        "index": 2,
+        "name": "NVIDIA H100 80GB HBM3",
+        "driver": "580.65.06",
+        "memory_mb": "81559 MiB"
+      },
+      {
+        "index": 3,
+        "name": "NVIDIA H100 80GB HBM3",
+        "driver": "580.65.06",
+        "memory_mb": "81559 MiB"
+      },
+      {
+        "index": 4,
+        "name": "NVIDIA H100 80GB HBM3",
+        "driver": "580.65.06",
+        "memory_mb": "81559 MiB"
+      },
+      {
+        "index": 5,
+        "name": "NVIDIA H100 80GB HBM3",
+        "driver": "580.65.06",
+        "memory_mb": "81559 MiB"
+      },
+      {
+        "index": 6,
+        "name": "NVIDIA H100 80GB HBM3",
+        "driver": "580.65.06",
+        "memory_mb": "81559 MiB"
+      },
+      {
+        "index": 7,
+        "name": "NVIDIA H100 80GB HBM3",
+        "driver": "580.65.06",
+        "memory_mb": "81559 MiB"
+      }
+    ],
+    "num_gpus": 8,
+    "cpu_cores": 208,
+    "ram_gb": 1842,
+    "pytorch_version": "2.6.0+cu124",
+    "cuda_version": "12.4",
+    "nccl_version": "2.21.5"
+  },
+  "load_time_s": 25.931245803833008,
+  "long_context": [
+    {
+      "prompt": "short_128",
+      "input_tokens": 13,
+      "generated_tokens": 128,
+      "baseline_tps": 12.98,
+      "baseline_ms_per_tok": 77.06,
+      "ef_tps": 11.74,
+      "ef_ms_per_tok": 85.21,
+      "ef_overhead_pct": 9.57,
+      "ef_gate_calls": 4096,
+      "ef_load_balance_cov": 0.0694
+    },
+    {
+      "prompt": "medium_512",
+      "input_tokens": 81,
+      "generated_tokens": 128,
+      "baseline_tps": 14.47,
+      "baseline_ms_per_tok": 69.12,
+      "ef_tps": 11.7,
+      "ef_ms_per_tok": 85.44,
+      "ef_overhead_pct": 19.1,
+      "ef_gate_calls": 4096,
+      "ef_load_balance_cov": 0.0749
+    },
+    {
+      "prompt": "long_1k",
+      "input_tokens": 305,
+      "generated_tokens": 128,
+      "baseline_tps": 14.43,
+      "baseline_ms_per_tok": 69.3,
+      "ef_tps": 11.5,
+      "ef_ms_per_tok": 86.96,
+      "ef_overhead_pct": 20.3,
+      "ef_gate_calls": 4096,
+      "ef_load_balance_cov": 0.0694
+    },
+    {
+      "prompt": "very_long_2k",
+      "input_tokens": 641,
+      "generated_tokens": 128,
+      "baseline_tps": 14.41,
+      "baseline_ms_per_tok": 69.38,
+      "ef_tps": 11.22,
+      "ef_ms_per_tok": 89.15,
+      "ef_overhead_pct": 22.17,
+      "ef_gate_calls": 4096,
+      "ef_load_balance_cov": 0.1153
+    }
+  ],
+  "concurrency": [
+    {
+      "batch_size": 1,
+      "input_tokens": 17,
+      "total_generated": 128,
+      "baseline_tps": 14.53,
+      "ef_tps": 11.79,
+      "ef_overhead_pct": 18.88,
+      "ef_gate_calls": 4096,
+      "ef_load_balance_cov": 0.0583
+    },
+    {
+      "batch_size": 4,
+      "input_tokens": 17,
+      "total_generated": 512,
+      "baseline_tps": 16.84,
+      "ef_tps": 15.61,
+      "ef_overhead_pct": 7.34,
+      "ef_gate_calls": 4096,
+      "ef_load_balance_cov": 0.0572
+    },
+    {
+      "batch_size": 8,
+      "input_tokens": 17,
+      "total_generated": 1024,
+      "baseline_tps": 17.35,
+      "ef_tps": 16.51,
+      "ef_overhead_pct": 4.8,
+      "ef_gate_calls": 4096,
+      "ef_load_balance_cov": 0.0624
+    },
+    {
+      "batch_size": 16,
+      "input_tokens": 18,
+      "total_generated": 2048,
+      "baseline_tps": 17.57,
+      "ef_tps": 17.02,
+      "ef_overhead_pct": 3.16,
+      "ef_gate_calls": 4096,
+      "ef_load_balance_cov": 0.0586
+    },
+    {
+      "batch_size": 32,
+      "input_tokens": 18,
+      "total_generated": 4096,
+      "baseline_tps": 17.65,
+      "ef_tps": 17.23,
+      "ef_overhead_pct": 2.37,
+      "ef_gate_calls": 4096,
+      "ef_load_balance_cov": 0.0592
+    }
+  ]
+}

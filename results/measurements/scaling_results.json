@@ -1,0 +1,3196 @@
+{
+  "experiments": [
+    {
+      "num_gpus": 2,
+      "baseline": {
+        "system_info": {
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 1,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 2,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 3,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 4,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 5,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 6,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 7,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            }
+          ],
+          "num_gpus": 8,
+          "cpu_cores": 208,
+          "ram_gb": 1842,
+          "pytorch_version": "2.6.0+cu124",
+          "cuda_version": "12.4",
+          "nccl_version": "2.21.5"
+        },
+        "load_time_s": 22.925177335739136,
+        "experiments": [
+          {
+            "experiment": "baseline",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 4,
+            "max_new_tokens": 64,
+            "total_tokens_generated": 256,
+            "total_time_s": 15.153,
+            "throughput_tokens_per_sec": 16.89,
+            "latency_ms_per_token": {
+              "mean": 59.191,
+              "median": 59.191,
+              "p99": 59.191,
+              "min": 59.191,
+              "max": 59.191
+            },
+            "gpu_utilization_pct_mean": [
+              0.0,
+              56.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              49713.0,
+              49713.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_after_mb": [
+              51543.0,
+              51537.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 64,
+                "total_generated": 256,
+                "elapsed_s": 15.152921298518777,
+                "tokens_per_sec": 16.89443210036499,
+                "ms_per_token": 59.19109882233897
+              }
+            ],
+            "config": {
+              "batch_size": 4,
+              "max_new_tokens": 64
+            },
+            "num_gpus": 2
+          },
+          {
+            "experiment": "baseline",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 8,
+            "max_new_tokens": 128,
+            "total_tokens_generated": 1024,
+            "total_time_s": 60.62,
+            "throughput_tokens_per_sec": 16.89,
+            "latency_ms_per_token": {
+              "mean": 59.199,
+              "median": 59.199,
+              "p99": 59.211,
+              "min": 59.187,
+              "max": 59.211
+            },
+            "gpu_utilization_pct_mean": [
+              13.0,
+              90.5,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              49715.0,
+              49713.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_after_mb": [
+              51545.0,
+              51541.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 30.316046677529812,
+                "tokens_per_sec": 16.888745602159705,
+                "ms_per_token": 59.211028667050414
+              },
+              {
+                "batch_idx": 1,
+                "batch_size": 4,
+                "input_tokens": 29,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 30.303491031751037,
+                "tokens_per_sec": 16.89574311631431,
+                "ms_per_token": 59.18650592138874
+              }
+            ],
+            "config": {
+              "batch_size": 8,
+              "max_new_tokens": 128
+            },
+            "num_gpus": 2
+          },
+          {
+            "experiment": "baseline",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 16,
+            "max_new_tokens": 128,
+            "total_tokens_generated": 2048,
+            "total_time_s": 121.319,
+            "throughput_tokens_per_sec": 16.88,
+            "latency_ms_per_token": {
+              "mean": 59.238,
+              "median": 59.198,
+              "p99": 59.369,
+              "min": 59.18,
+              "max": 59.375
+            },
+            "gpu_utilization_pct_mean": [
+              52.8,
+              42.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              49715.0,
+              49713.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_after_mb": [
+              51545.0,
+              51541.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 30.39979967288673,
+                "tokens_per_sec": 16.842216248439545,
+                "ms_per_token": 59.37460873610689
+              },
+              {
+                "batch_idx": 1,
+                "batch_size": 4,
+                "input_tokens": 29,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 30.300391159951687,
+                "tokens_per_sec": 16.897471629894838,
+                "ms_per_token": 59.18045148428064
+              },
+              {
+                "batch_idx": 2,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 30.306476470083,
+                "tokens_per_sec": 16.894078746020515,
+                "ms_per_token": 59.192336855630856
+              },
+              {
+                "batch_idx": 3,
+                "batch_size": 4,
+                "input_tokens": 31,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 30.311961881816387,
+                "tokens_per_sec": 16.891021504851516,
+                "ms_per_token": 59.20305055042263
+              }
+            ],
+            "config": {
+              "batch_size": 16,
+              "max_new_tokens": 128
+            },
+            "num_gpus": 2
+          },
+          {
+            "experiment": "baseline",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 8,
+            "max_new_tokens": 256,
+            "total_tokens_generated": 2048,
+            "total_time_s": 121.819,
+            "throughput_tokens_per_sec": 16.81,
+            "latency_ms_per_token": {
+              "mean": 59.482,
+              "median": 59.482,
+              "p99": 59.492,
+              "min": 59.472,
+              "max": 59.493
+            },
+            "gpu_utilization_pct_mean": [
+              25.5,
+              10.5,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              49715.0,
+              49713.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_after_mb": [
+              51545.0,
+              51541.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 256,
+                "total_generated": 1024,
+                "elapsed_s": 60.920380579307675,
+                "tokens_per_sec": 16.80882473586867,
+                "ms_per_token": 59.49255915948015
+              },
+              {
+                "batch_idx": 1,
+                "batch_size": 4,
+                "input_tokens": 29,
+                "generated_tokens_per_seq": 256,
+                "total_generated": 1024,
+                "elapsed_s": 60.899069583043456,
+                "tokens_per_sec": 16.81470680933226,
+                "ms_per_token": 59.471747639690875
+              }
+            ],
+            "config": {
+              "batch_size": 8,
+              "max_new_tokens": 256
+            },
+            "num_gpus": 2
+          },
+          {
+            "experiment": "baseline",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 4,
+            "max_new_tokens": 512,
+            "total_tokens_generated": 2048,
+            "total_time_s": 122.224,
+            "throughput_tokens_per_sec": 16.76,
+            "latency_ms_per_token": {
+              "mean": 59.68,
+              "median": 59.68,
+              "p99": 59.68,
+              "min": 59.68,
+              "max": 59.68
+            },
+            "gpu_utilization_pct_mean": [
+              0.0,
+              81.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              49715.0,
+              49713.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_after_mb": [
+              51543.0,
+              51539.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 512,
+                "total_generated": 2048,
+                "elapsed_s": 122.22398902662098,
+                "tokens_per_sec": 16.75612141536254,
+                "ms_per_token": 59.67968214190478
+              }
+            ],
+            "config": {
+              "batch_size": 4,
+              "max_new_tokens": 512
+            },
+            "num_gpus": 2
+          }
+        ]
+      },
+      "expertflow": {
+        "system_info": {
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 1,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 2,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 3,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 4,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 5,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 6,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 7,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            }
+          ],
+          "num_gpus": 8,
+          "cpu_cores": 208,
+          "ram_gb": 1842,
+          "pytorch_version": "2.6.0+cu124",
+          "cuda_version": "12.4",
+          "nccl_version": "2.21.5"
+        },
+        "load_time_s": 23.83693265914917,
+        "expertflow_config": {
+          "num_experts": 8,
+          "top_k": 2,
+          "num_layers": 32,
+          "num_gpus": 2,
+          "ewma_alpha": 0.3,
+          "hot_threshold": 1.3,
+          "cold_threshold": 0.7,
+          "hysteresis_window": 5
+        },
+        "experiments": [
+          {
+            "experiment": "expertflow",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 4,
+            "max_new_tokens": 64,
+            "total_tokens_generated": 256,
+            "total_time_s": 16.434,
+            "throughput_tokens_per_sec": 15.58,
+            "latency_ms_per_token": {
+              "mean": 64.197,
+              "median": 64.197,
+              "p99": 64.197,
+              "min": 64.197,
+              "max": 64.197
+            },
+            "gpu_utilization_pct_mean": [
+              0.0,
+              30.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              49713.0,
+              49713.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_after_mb": [
+              51543.0,
+              51537.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "expertflow_metrics": {
+              "profiler_overhead_ms": 572.44,
+              "replicator_overhead_ms": 0.0,
+              "dispatcher_overhead_ms": 0.0,
+              "total_overhead_ms": 572.44,
+              "total_replicas_created": 0,
+              "memory_overhead_gb": 0,
+              "dispatch_stats": {
+                "total_dispatches": 0,
+                "local_hits": 0,
+                "remote_dispatches": 0,
+                "local_hit_rate": 0.0
+              }
+            },
+            "routing_analysis": {
+              "expert_activation_counts": [
+                3018.0,
+                3049.0,
+                2800.0,
+                2901.0,
+                3012.0,
+                3189.0,
+                2978.0,
+                2861.0
+              ],
+              "expert_frequency": [
+                0.12676411867141724,
+                0.12806619703769684,
+                0.11760752648115158,
+                0.12184979766607285,
+                0.1265120953321457,
+                0.13394656777381897,
+                0.1250840127468109,
+                0.12016969174146652
+              ],
+              "load_balance_cov": 0.0382,
+              "mean_gini_coefficient": 1.0418,
+              "total_gate_calls": 2048
+            },
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 64,
+                "total_generated": 256,
+                "elapsed_s": 16.43435580842197,
+                "tokens_per_sec": 15.577124104177539,
+                "ms_per_token": 64.19670237664832
+              }
+            ],
+            "config": {
+              "batch_size": 4,
+              "max_new_tokens": 64
+            },
+            "num_gpus": 2
+          },
+          {
+            "experiment": "expertflow",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 8,
+            "max_new_tokens": 128,
+            "total_tokens_generated": 1024,
+            "total_time_s": 65.659,
+            "throughput_tokens_per_sec": 15.6,
+            "latency_ms_per_token": {
+              "mean": 64.12,
+              "median": 64.12,
+              "p99": 64.127,
+              "min": 64.113,
+              "max": 64.127
+            },
+            "gpu_utilization_pct_mean": [
+              7.5,
+              77.5,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              49715.0,
+              49713.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_after_mb": [
+              51545.0,
+              51541.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "expertflow_metrics": {
+              "profiler_overhead_ms": 2153.906,
+              "replicator_overhead_ms": 0.0,
+              "dispatcher_overhead_ms": 0.0,
+              "total_overhead_ms": 2153.906,
+              "total_replicas_created": 0,
+              "memory_overhead_gb": 0,
+              "dispatch_stats": {
+                "total_dispatches": 0,
+                "local_hits": 0,
+                "remote_dispatches": 0,
+                "local_hit_rate": 0.0
+              }
+            },
+            "routing_analysis": {
+              "expert_activation_counts": [
+                9845.0,
+                10181.0,
+                9576.0,
+                9467.0,
+                10516.0,
+                10799.0,
+                10393.0,
+                9351.0
+              ],
+              "expert_frequency": [
+                0.12286591529846191,
+                0.127059206366539,
+                0.1195087879896164,
+                0.11814846098423004,
+                0.13124001026153564,
+                0.13477186858654022,
+                0.12970496714115143,
+                0.11670077592134476
+              ],
+              "load_balance_cov": 0.0499,
+              "mean_gini_coefficient": 1.0421,
+              "total_gate_calls": 8192
+            },
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 32.83301868289709,
+                "tokens_per_sec": 15.594058071386039,
+                "ms_per_token": 64.12698961503338
+              },
+              {
+                "batch_idx": 1,
+                "batch_size": 4,
+                "input_tokens": 29,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 32.82569100521505,
+                "tokens_per_sec": 15.59753913234174,
+                "ms_per_token": 64.11267774456064
+              }
+            ],
+            "config": {
+              "batch_size": 8,
+              "max_new_tokens": 128
+            },
+            "num_gpus": 2
+          },
+          {
+            "experiment": "expertflow",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 16,
+            "max_new_tokens": 128,
+            "total_tokens_generated": 2048,
+            "total_time_s": 131.06,
+            "throughput_tokens_per_sec": 15.63,
+            "latency_ms_per_token": {
+              "mean": 63.994,
+              "median": 63.974,
+              "p99": 64.083,
+              "min": 63.943,
+              "max": 64.086
+            },
+            "gpu_utilization_pct_mean": [
+              63.2,
+              89.8,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              49715.0,
+              49713.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_after_mb": [
+              51545.0,
+              51541.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "expertflow_metrics": {
+              "profiler_overhead_ms": 4279.488,
+              "replicator_overhead_ms": 0.0,
+              "dispatcher_overhead_ms": 0.0,
+              "total_overhead_ms": 4279.488,
+              "total_replicas_created": 0,
+              "memory_overhead_gb": 0,
+              "dispatch_stats": {
+                "total_dispatches": 0,
+                "local_hits": 0,
+                "remote_dispatches": 0,
+                "local_hit_rate": 0.0
+              }
+            },
+            "routing_analysis": {
+              "expert_activation_counts": [
+                19840.0,
+                20348.0,
+                19454.0,
+                18920.0,
+                21058.0,
+                21519.0,
+                20933.0,
+                18696.0
+              ],
+              "expert_frequency": [
+                0.12340764701366425,
+                0.12656748294830322,
+                0.12100666761398315,
+                0.11768510937690735,
+                0.13098378479480743,
+                0.13385125994682312,
+                0.13020625710487366,
+                0.11629179865121841
+              ],
+              "load_balance_cov": 0.0483,
+              "mean_gini_coefficient": 1.0416,
+              "total_gate_calls": 16384
+            },
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 32.81185869127512,
+                "tokens_per_sec": 15.604114500716902,
+                "ms_per_token": 64.08566150639672
+              },
+              {
+                "batch_idx": 1,
+                "batch_size": 4,
+                "input_tokens": 29,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 32.765564577654004,
+                "tokens_per_sec": 15.626161386188418,
+                "ms_per_token": 63.99524331573048
+              },
+              {
+                "batch_idx": 2,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 32.738821966573596,
+                "tokens_per_sec": 15.638925570466556,
+                "ms_per_token": 63.943011653464055
+              },
+              {
+                "batch_idx": 3,
+                "batch_size": 4,
+                "input_tokens": 31,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 32.7437151838094,
+                "tokens_per_sec": 15.636588491130222,
+                "ms_per_token": 63.952568718377734
+              }
+            ],
+            "config": {
+              "batch_size": 16,
+              "max_new_tokens": 128
+            },
+            "num_gpus": 2
+          },
+          {
+            "experiment": "expertflow",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 8,
+            "max_new_tokens": 256,
+            "total_tokens_generated": 2048,
+            "total_time_s": 131.259,
+            "throughput_tokens_per_sec": 15.6,
+            "latency_ms_per_token": {
+              "mean": 64.091,
+              "median": 64.091,
+              "p99": 64.099,
+              "min": 64.083,
+              "max": 64.1
+            },
+            "gpu_utilization_pct_mean": [
+              0.0,
+              30.5,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              49715.0,
+              49713.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_after_mb": [
+              51543.0,
+              51541.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "expertflow_metrics": {
+              "profiler_overhead_ms": 4143.961,
+              "replicator_overhead_ms": 0.0,
+              "dispatcher_overhead_ms": 0.0,
+              "total_overhead_ms": 4143.961,
+              "total_replicas_created": 0,
+              "memory_overhead_gb": 0,
+              "dispatch_stats": {
+                "total_dispatches": 0,
+                "local_hits": 0,
+                "remote_dispatches": 0,
+                "local_hit_rate": 0.0
+              }
+            },
+            "routing_analysis": {
+              "expert_activation_counts": [
+                17991.0,
+                18391.0,
+                17738.0,
+                16917.0,
+                19257.0,
+                19492.0,
+                18793.0,
+                17085.0
+              ],
+              "expert_frequency": [
+                0.12351027131080627,
+                0.1262563169002533,
+                0.12177339941263199,
+                0.11613713949918747,
+                0.13220150768756866,
+                0.13381481170654297,
+                0.12901608645915985,
+                0.11729047447443008
+              ],
+              "load_balance_cov": 0.0488,
+              "mean_gini_coefficient": 1.0412,
+              "total_gate_calls": 16384
+            },
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 256,
+                "total_generated": 1024,
+                "elapsed_s": 65.63805806078017,
+                "tokens_per_sec": 15.600705295878598,
+                "ms_per_token": 64.09966607498063
+              },
+              {
+                "batch_idx": 1,
+                "batch_size": 4,
+                "input_tokens": 29,
+                "generated_tokens_per_seq": 256,
+                "total_generated": 1024,
+                "elapsed_s": 65.62078046053648,
+                "tokens_per_sec": 15.604812878076341,
+                "ms_per_token": 64.08279341849266
+              }
+            ],
+            "config": {
+              "batch_size": 8,
+              "max_new_tokens": 256
+            },
+            "num_gpus": 2
+          },
+          {
+            "experiment": "expertflow",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 4,
+            "max_new_tokens": 512,
+            "total_tokens_generated": 2048,
+            "total_time_s": 131.596,
+            "throughput_tokens_per_sec": 15.56,
+            "latency_ms_per_token": {
+              "mean": 64.256,
+              "median": 64.256,
+              "p99": 64.256,
+              "min": 64.256,
+              "max": 64.256
+            },
+            "gpu_utilization_pct_mean": [
+              0.0,
+              74.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              49715.0,
+              49713.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_after_mb": [
+              51543.0,
+              51539.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "expertflow_metrics": {
+              "profiler_overhead_ms": 4058.229,
+              "replicator_overhead_ms": 0.0,
+              "dispatcher_overhead_ms": 0.0,
+              "total_overhead_ms": 4058.229,
+              "total_replicas_created": 0,
+              "memory_overhead_gb": 0,
+              "dispatch_stats": {
+                "total_dispatches": 0,
+                "local_hits": 0,
+                "remote_dispatches": 0,
+                "local_hit_rate": 0.0
+              }
+            },
+            "routing_analysis": {
+              "expert_activation_counts": [
+                17252.0,
+                17616.0,
+                17021.0,
+                15951.0,
+                18042.0,
+                18519.0,
+                17769.0,
+                16326.0
+              ],
+              "expert_frequency": [
+                0.12456677109003067,
+                0.12719501554965973,
+                0.12289885431528091,
+                0.11517300456762314,
+                0.13027091324329376,
+                0.13371504843235016,
+                0.12829972803592682,
+                0.11788065731525421
+              ],
+              "load_balance_cov": 0.0466,
+              "mean_gini_coefficient": 1.0401,
+              "total_gate_calls": 16384
+            },
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 512,
+                "total_generated": 2048,
+                "elapsed_s": 131.59637999534607,
+                "tokens_per_sec": 15.562738124501813,
+                "ms_per_token": 64.25604491960257
+              }
+            ],
+            "config": {
+              "batch_size": 4,
+              "max_new_tokens": 512
+            },
+            "num_gpus": 2
+          }
+        ]
+      }
+    },
+    {
+      "num_gpus": 4,
+      "baseline": {
+        "system_info": {
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 1,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 2,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 3,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 4,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 5,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 6,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 7,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            }
+          ],
+          "num_gpus": 8,
+          "cpu_cores": 208,
+          "ram_gb": 1842,
+          "pytorch_version": "2.6.0+cu124",
+          "cuda_version": "12.4",
+          "nccl_version": "2.21.5"
+        },
+        "load_time_s": 24.16666293144226,
+        "experiments": [
+          {
+            "experiment": "baseline",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 4,
+            "max_new_tokens": 64,
+            "total_tokens_generated": 256,
+            "total_time_s": 15.327,
+            "throughput_tokens_per_sec": 16.7,
+            "latency_ms_per_token": {
+              "mean": 59.871,
+              "median": 59.871,
+              "p99": 59.871,
+              "min": 59.871,
+              "max": 59.871
+            },
+            "gpu_utilization_pct_mean": [
+              59.0,
+              38.0,
+              39.0,
+              45.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              27569.0,
+              30087.0,
+              30087.0,
+              22033.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_after_mb": [
+              29381.0,
+              31897.0,
+              31897.0,
+              23837.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 64,
+                "total_generated": 256,
+                "elapsed_s": 15.327008578926325,
+                "tokens_per_sec": 16.70254170484278,
+                "ms_per_token": 59.871127261430956
+              }
+            ],
+            "config": {
+              "batch_size": 4,
+              "max_new_tokens": 64
+            },
+            "num_gpus": 4
+          },
+          {
+            "experiment": "baseline",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 8,
+            "max_new_tokens": 128,
+            "total_tokens_generated": 1024,
+            "total_time_s": 61.286,
+            "throughput_tokens_per_sec": 16.71,
+            "latency_ms_per_token": {
+              "mean": 59.85,
+              "median": 59.85,
+              "p99": 59.955,
+              "min": 59.743,
+              "max": 59.957
+            },
+            "gpu_utilization_pct_mean": [
+              32.0,
+              33.0,
+              61.0,
+              23.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              27571.0,
+              30087.0,
+              30087.0,
+              22033.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_after_mb": [
+              29387.0,
+              31897.0,
+              31897.0,
+              23839.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 30.697952274233103,
+                "tokens_per_sec": 16.678636914480993,
+                "ms_per_token": 59.95693803561153
+              },
+              {
+                "batch_idx": 1,
+                "batch_size": 4,
+                "input_tokens": 29,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 30.588313814252615,
+                "tokens_per_sec": 16.73841857086721,
+                "ms_per_token": 59.74280041846214
+              }
+            ],
+            "config": {
+              "batch_size": 8,
+              "max_new_tokens": 128
+            },
+            "num_gpus": 4
+          },
+          {
+            "experiment": "baseline",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 16,
+            "max_new_tokens": 128,
+            "total_tokens_generated": 2048,
+            "total_time_s": 122.332,
+            "throughput_tokens_per_sec": 16.74,
+            "latency_ms_per_token": {
+              "mean": 59.733,
+              "median": 59.695,
+              "p99": 59.857,
+              "min": 59.678,
+              "max": 59.862
+            },
+            "gpu_utilization_pct_mean": [
+              0.5,
+              3.2,
+              49.2,
+              16.2,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              27571.0,
+              30087.0,
+              30087.0,
+              22033.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_after_mb": [
+              29387.0,
+              31899.0,
+              31899.0,
+              23839.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 30.649451659992337,
+                "tokens_per_sec": 16.705029691227043,
+                "ms_per_token": 59.862210273422534
+              },
+              {
+                "batch_idx": 1,
+                "batch_size": 4,
+                "input_tokens": 29,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 30.555038306862116,
+                "tokens_per_sec": 16.756647295219196,
+                "ms_per_token": 59.67780919309007
+              },
+              {
+                "batch_idx": 2,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 30.56845361739397,
+                "tokens_per_sec": 16.749293451621096,
+                "ms_per_token": 59.7040109714726
+              },
+              {
+                "batch_idx": 3,
+                "batch_size": 4,
+                "input_tokens": 31,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 30.55941968038678,
+                "tokens_per_sec": 16.754244856573788,
+                "ms_per_token": 59.68636656325543
+              }
+            ],
+            "config": {
+              "batch_size": 16,
+              "max_new_tokens": 128
+            },
+            "num_gpus": 4
+          },
+          {
+            "experiment": "baseline",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 8,
+            "max_new_tokens": 256,
+            "total_tokens_generated": 2048,
+            "total_time_s": 122.659,
+            "throughput_tokens_per_sec": 16.7,
+            "latency_ms_per_token": {
+              "mean": 59.892,
+              "median": 59.892,
+              "p99": 59.902,
+              "min": 59.882,
+              "max": 59.902
+            },
+            "gpu_utilization_pct_mean": [
+              53.0,
+              30.0,
+              54.5,
+              5.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              27571.0,
+              30087.0,
+              30087.0,
+              22033.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_after_mb": [
+              29387.0,
+              31897.0,
+              31897.0,
+              23839.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 256,
+                "total_generated": 1024,
+                "elapsed_s": 61.3396913446486,
+                "tokens_per_sec": 16.693921628109656,
+                "ms_per_token": 59.9020423287584
+              },
+              {
+                "batch_idx": 1,
+                "batch_size": 4,
+                "input_tokens": 29,
+                "generated_tokens_per_seq": 256,
+                "total_generated": 1024,
+                "elapsed_s": 61.31963532231748,
+                "tokens_per_sec": 16.699381766011772,
+                "ms_per_token": 59.882456369450665
+              }
+            ],
+            "config": {
+              "batch_size": 8,
+              "max_new_tokens": 256
+            },
+            "num_gpus": 4
+          },
+          {
+            "experiment": "baseline",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 4,
+            "max_new_tokens": 512,
+            "total_tokens_generated": 2048,
+            "total_time_s": 123.155,
+            "throughput_tokens_per_sec": 16.63,
+            "latency_ms_per_token": {
+              "mean": 60.134,
+              "median": 60.134,
+              "p99": 60.134,
+              "min": 60.134,
+              "max": 60.134
+            },
+            "gpu_utilization_pct_mean": [
+              0.0,
+              66.0,
+              66.0,
+              30.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              27571.0,
+              30087.0,
+              30087.0,
+              22033.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_after_mb": [
+              29387.0,
+              31897.0,
+              31897.0,
+              23837.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 512,
+                "total_generated": 2048,
+                "elapsed_s": 123.15508379787207,
+                "tokens_per_sec": 16.629439377113123,
+                "ms_per_token": 60.13431826067972
+              }
+            ],
+            "config": {
+              "batch_size": 4,
+              "max_new_tokens": 512
+            },
+            "num_gpus": 4
+          }
+        ]
+      },
+      "expertflow": {
+        "system_info": {
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 1,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 2,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 3,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 4,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 5,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 6,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 7,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            }
+          ],
+          "num_gpus": 8,
+          "cpu_cores": 208,
+          "ram_gb": 1842,
+          "pytorch_version": "2.6.0+cu124",
+          "cuda_version": "12.4",
+          "nccl_version": "2.21.5"
+        },
+        "load_time_s": 27.303346872329712,
+        "expertflow_config": {
+          "num_experts": 8,
+          "top_k": 2,
+          "num_layers": 32,
+          "num_gpus": 4,
+          "ewma_alpha": 0.3,
+          "hot_threshold": 1.3,
+          "cold_threshold": 0.7,
+          "hysteresis_window": 5
+        },
+        "experiments": [
+          {
+            "experiment": "expertflow",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 4,
+            "max_new_tokens": 64,
+            "total_tokens_generated": 256,
+            "total_time_s": 16.504,
+            "throughput_tokens_per_sec": 15.51,
+            "latency_ms_per_token": {
+              "mean": 64.469,
+              "median": 64.469,
+              "p99": 64.469,
+              "min": 64.469,
+              "max": 64.469
+            },
+            "gpu_utilization_pct_mean": [
+              0.0,
+              0.0,
+              40.0,
+              14.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              27567.0,
+              30085.0,
+              30085.0,
+              21135.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_after_mb": [
+              29381.0,
+              31897.0,
+              31001.0,
+              22941.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "expertflow_metrics": {
+              "profiler_overhead_ms": 567.48,
+              "replicator_overhead_ms": 0.0,
+              "dispatcher_overhead_ms": 0.0,
+              "total_overhead_ms": 567.48,
+              "total_replicas_created": 0,
+              "memory_overhead_gb": 0,
+              "dispatch_stats": {
+                "total_dispatches": 0,
+                "local_hits": 0,
+                "remote_dispatches": 0,
+                "local_hit_rate": 0.0
+              }
+            },
+            "routing_analysis": {
+              "expert_activation_counts": [
+                3018.0,
+                3049.0,
+                2800.0,
+                2901.0,
+                3012.0,
+                3189.0,
+                2978.0,
+                2861.0
+              ],
+              "expert_frequency": [
+                0.12676411867141724,
+                0.12806619703769684,
+                0.11760752648115158,
+                0.12184979766607285,
+                0.1265120953321457,
+                0.13394656777381897,
+                0.1250840127468109,
+                0.12016969174146652
+              ],
+              "load_balance_cov": 0.0382,
+              "mean_gini_coefficient": 1.0418,
+              "total_gate_calls": 2048
+            },
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 64,
+                "total_generated": 256,
+                "elapsed_s": 16.503966119140387,
+                "tokens_per_sec": 15.511423021106749,
+                "ms_per_token": 64.46861765289214
+              }
+            ],
+            "config": {
+              "batch_size": 4,
+              "max_new_tokens": 64
+            },
+            "num_gpus": 4
+          },
+          {
+            "experiment": "expertflow",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 8,
+            "max_new_tokens": 128,
+            "total_tokens_generated": 1024,
+            "total_time_s": 66.193,
+            "throughput_tokens_per_sec": 15.47,
+            "latency_ms_per_token": {
+              "mean": 64.641,
+              "median": 64.641,
+              "p99": 64.709,
+              "min": 64.573,
+              "max": 64.71
+            },
+            "gpu_utilization_pct_mean": [
+              5.0,
+              0.0,
+              35.5,
+              29.5,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              27569.0,
+              30085.0,
+              30085.0,
+              21135.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_after_mb": [
+              29383.0,
+              31897.0,
+              31001.0,
+              22943.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "expertflow_metrics": {
+              "profiler_overhead_ms": 2126.222,
+              "replicator_overhead_ms": 0.0,
+              "dispatcher_overhead_ms": 0.0,
+              "total_overhead_ms": 2126.222,
+              "total_replicas_created": 0,
+              "memory_overhead_gb": 0,
+              "dispatch_stats": {
+                "total_dispatches": 0,
+                "local_hits": 0,
+                "remote_dispatches": 0,
+                "local_hit_rate": 0.0
+              }
+            },
+            "routing_analysis": {
+              "expert_activation_counts": [
+                9845.0,
+                10181.0,
+                9576.0,
+                9467.0,
+                10516.0,
+                10799.0,
+                10393.0,
+                9351.0
+              ],
+              "expert_frequency": [
+                0.12286591529846191,
+                0.127059206366539,
+                0.1195087879896164,
+                0.11814846098423004,
+                0.13124001026153564,
+                0.13477186858654022,
+                0.12970496714115143,
+                0.11670077592134476
+              ],
+              "load_balance_cov": 0.0499,
+              "mean_gini_coefficient": 1.0421,
+              "total_gate_calls": 8192
+            },
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 33.13149668648839,
+                "tokens_per_sec": 15.453572920199607,
+                "ms_per_token": 64.70995446579764
+              },
+              {
+                "batch_idx": 1,
+                "batch_size": 4,
+                "input_tokens": 29,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 33.06139429844916,
+                "tokens_per_sec": 15.486340212336927,
+                "ms_per_token": 64.57303573915851
+              }
+            ],
+            "config": {
+              "batch_size": 8,
+              "max_new_tokens": 128
+            },
+            "num_gpus": 4
+          },
+          {
+            "experiment": "expertflow",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 16,
+            "max_new_tokens": 128,
+            "total_tokens_generated": 2048,
+            "total_time_s": 132.12,
+            "throughput_tokens_per_sec": 15.5,
+            "latency_ms_per_token": {
+              "mean": 64.511,
+              "median": 64.511,
+              "p99": 64.605,
+              "min": 64.416,
+              "max": 64.608
+            },
+            "gpu_utilization_pct_mean": [
+              20.0,
+              26.5,
+              25.2,
+              18.5,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              27569.0,
+              30085.0,
+              30085.0,
+              21135.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_after_mb": [
+              29383.0,
+              31899.0,
+              31003.0,
+              22943.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "expertflow_metrics": {
+              "profiler_overhead_ms": 4247.677,
+              "replicator_overhead_ms": 0.0,
+              "dispatcher_overhead_ms": 0.0,
+              "total_overhead_ms": 4247.677,
+              "total_replicas_created": 0,
+              "memory_overhead_gb": 0,
+              "dispatch_stats": {
+                "total_dispatches": 0,
+                "local_hits": 0,
+                "remote_dispatches": 0,
+                "local_hit_rate": 0.0
+              }
+            },
+            "routing_analysis": {
+              "expert_activation_counts": [
+                19840.0,
+                20348.0,
+                19454.0,
+                18920.0,
+                21058.0,
+                21519.0,
+                20933.0,
+                18696.0
+              ],
+              "expert_frequency": [
+                0.12340764701366425,
+                0.12656748294830322,
+                0.12100666761398315,
+                0.11768510937690735,
+                0.13098378479480743,
+                0.13385125994682312,
+                0.13020625710487366,
+                0.11629179865121841
+              ],
+              "load_balance_cov": 0.0483,
+              "mean_gini_coefficient": 1.0416,
+              "total_gate_calls": 16384
+            },
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 33.07908766530454,
+                "tokens_per_sec": 15.478056867239971,
+                "ms_per_token": 64.60759309629793
+              },
+              {
+                "batch_idx": 1,
+                "batch_size": 4,
+                "input_tokens": 29,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 33.034244887530804,
+                "tokens_per_sec": 15.499067762655622,
+                "ms_per_token": 64.5200095459586
+              },
+              {
+                "batch_idx": 2,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 33.02513221278787,
+                "tokens_per_sec": 15.503344443894317,
+                "ms_per_token": 64.5022113531013
+              },
+              {
+                "batch_idx": 3,
+                "batch_size": 4,
+                "input_tokens": 31,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 32.98108617588878,
+                "tokens_per_sec": 15.524049064651601,
+                "ms_per_token": 64.41618393728277
+              }
+            ],
+            "config": {
+              "batch_size": 16,
+              "max_new_tokens": 128
+            },
+            "num_gpus": 4
+          },
+          {
+            "experiment": "expertflow",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 8,
+            "max_new_tokens": 256,
+            "total_tokens_generated": 2048,
+            "total_time_s": 132.317,
+            "throughput_tokens_per_sec": 15.48,
+            "latency_ms_per_token": {
+              "mean": 64.608,
+              "median": 64.608,
+              "p99": 64.614,
+              "min": 64.602,
+              "max": 64.614
+            },
+            "gpu_utilization_pct_mean": [
+              21.0,
+              28.0,
+              38.0,
+              22.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              27569.0,
+              30085.0,
+              30085.0,
+              21135.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_after_mb": [
+              29383.0,
+              31897.0,
+              31001.0,
+              22943.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "expertflow_metrics": {
+              "profiler_overhead_ms": 4072.383,
+              "replicator_overhead_ms": 0.0,
+              "dispatcher_overhead_ms": 0.0,
+              "total_overhead_ms": 4072.383,
+              "total_replicas_created": 0,
+              "memory_overhead_gb": 0,
+              "dispatch_stats": {
+                "total_dispatches": 0,
+                "local_hits": 0,
+                "remote_dispatches": 0,
+                "local_hit_rate": 0.0
+              }
+            },
+            "routing_analysis": {
+              "expert_activation_counts": [
+                17991.0,
+                18391.0,
+                17738.0,
+                16917.0,
+                19257.0,
+                19492.0,
+                18793.0,
+                17085.0
+              ],
+              "expert_frequency": [
+                0.12351027131080627,
+                0.1262563169002533,
+                0.12177339941263199,
+                0.11613713949918747,
+                0.13220150768756866,
+                0.13381481170654297,
+                0.12901608645915985,
+                0.11729047447443008
+              ],
+              "load_balance_cov": 0.0488,
+              "mean_gini_coefficient": 1.0412,
+              "total_gate_calls": 16384
+            },
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 256,
+                "total_generated": 1024,
+                "elapsed_s": 66.16482686065137,
+                "tokens_per_sec": 15.476500862862215,
+                "ms_per_token": 64.61408873110486
+              },
+              {
+                "batch_idx": 1,
+                "batch_size": 4,
+                "input_tokens": 29,
+                "generated_tokens_per_seq": 256,
+                "total_generated": 1024,
+                "elapsed_s": 66.15252517163754,
+                "tokens_per_sec": 15.479378864875642,
+                "ms_per_token": 64.60207536292728
+              }
+            ],
+            "config": {
+              "batch_size": 8,
+              "max_new_tokens": 256
+            },
+            "num_gpus": 4
+          },
+          {
+            "experiment": "expertflow",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 4,
+            "max_new_tokens": 512,
+            "total_tokens_generated": 2048,
+            "total_time_s": 132.658,
+            "throughput_tokens_per_sec": 15.44,
+            "latency_ms_per_token": {
+              "mean": 64.774,
+              "median": 64.774,
+              "p99": 64.774,
+              "min": 64.774,
+              "max": 64.774
+            },
+            "gpu_utilization_pct_mean": [
+              0.0,
+              39.0,
+              45.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              27569.0,
+              30085.0,
+              30085.0,
+              21135.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_after_mb": [
+              29383.0,
+              31897.0,
+              31001.0,
+              22941.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "expertflow_metrics": {
+              "profiler_overhead_ms": 3995.38,
+              "replicator_overhead_ms": 0.0,
+              "dispatcher_overhead_ms": 0.0,
+              "total_overhead_ms": 3995.38,
+              "total_replicas_created": 0,
+              "memory_overhead_gb": 0,
+              "dispatch_stats": {
+                "total_dispatches": 0,
+                "local_hits": 0,
+                "remote_dispatches": 0,
+                "local_hit_rate": 0.0
+              }
+            },
+            "routing_analysis": {
+              "expert_activation_counts": [
+                17252.0,
+                17616.0,
+                17021.0,
+                15951.0,
+                18042.0,
+                18519.0,
+                17769.0,
+                16326.0
+              ],
+              "expert_frequency": [
+                0.12456677109003067,
+                0.12719501554965973,
+                0.12289885431528091,
+                0.11517300456762314,
+                0.13027091324329376,
+                0.13371504843235016,
+                0.12829972803592682,
+                0.11788065731525421
+              ],
+              "load_balance_cov": 0.0466,
+              "mean_gini_coefficient": 1.0401,
+              "total_gate_calls": 16384
+            },
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 512,
+                "total_generated": 2048,
+                "elapsed_s": 132.6581020411104,
+                "tokens_per_sec": 15.438182579796974,
+                "ms_per_token": 64.77446388726094
+              }
+            ],
+            "config": {
+              "batch_size": 4,
+              "max_new_tokens": 512
+            },
+            "num_gpus": 4
+          }
+        ]
+      }
+    },
+    {
+      "num_gpus": 8,
+      "baseline": {
+        "system_info": {
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 1,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 2,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 3,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 4,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 5,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 6,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 7,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            }
+          ],
+          "num_gpus": 8,
+          "cpu_cores": 208,
+          "ram_gb": 1842,
+          "pytorch_version": "2.6.0+cu124",
+          "cuda_version": "12.4",
+          "nccl_version": "2.21.5"
+        },
+        "load_time_s": 151.48532462120056,
+        "experiments": [
+          {
+            "experiment": "baseline",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 4,
+            "max_new_tokens": 64,
+            "total_tokens_generated": 256,
+            "total_time_s": 15.25,
+            "throughput_tokens_per_sec": 16.79,
+            "latency_ms_per_token": {
+              "mean": 59.572,
+              "median": 59.572,
+              "p99": 59.572,
+              "min": 59.572,
+              "max": 59.572
+            },
+            "gpu_utilization_pct_mean": [
+              0.0,
+              32.0,
+              0.0,
+              4.0,
+              37.0,
+              23.0,
+              0.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              16499.0,
+              19017.0,
+              19017.0,
+              19017.0,
+              19017.0,
+              19017.0,
+              12835.0,
+              4.0
+            ],
+            "memory_after_mb": [
+              16509.0,
+              20819.0,
+              19027.0,
+              19027.0,
+              20819.0,
+              19027.0,
+              12841.0,
+              4.0
+            ],
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 64,
+                "total_generated": 256,
+                "elapsed_s": 15.250345541164279,
+                "tokens_per_sec": 16.786504889938108,
+                "ms_per_token": 59.571662270172965
+              }
+            ],
+            "config": {
+              "batch_size": 4,
+              "max_new_tokens": 64
+            },
+            "num_gpus": 8
+          },
+          {
+            "experiment": "baseline",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 8,
+            "max_new_tokens": 128,
+            "total_tokens_generated": 1024,
+            "total_time_s": 61.159,
+            "throughput_tokens_per_sec": 16.74,
+            "latency_ms_per_token": {
+              "mean": 59.726,
+              "median": 59.726,
+              "p99": 59.731,
+              "min": 59.72,
+              "max": 59.731
+            },
+            "gpu_utilization_pct_mean": [
+              15.0,
+              18.5,
+              21.5,
+              18.5,
+              16.0,
+              18.5,
+              11.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              16501.0,
+              19017.0,
+              19017.0,
+              19017.0,
+              19017.0,
+              19017.0,
+              12835.0,
+              4.0
+            ],
+            "memory_after_mb": [
+              16513.0,
+              20819.0,
+              19027.0,
+              19027.0,
+              20819.0,
+              19027.0,
+              12841.0,
+              4.0
+            ],
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 30.582527285441756,
+                "tokens_per_sec": 16.741585651874104,
+                "ms_per_token": 59.73149860437843
+              },
+              {
+                "batch_idx": 1,
+                "batch_size": 4,
+                "input_tokens": 29,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 30.576619056984782,
+                "tokens_per_sec": 16.74482057829219,
+                "ms_per_token": 59.7199590956734
+              }
+            ],
+            "config": {
+              "batch_size": 8,
+              "max_new_tokens": 128
+            },
+            "num_gpus": 8
+          },
+          {
+            "experiment": "baseline",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 16,
+            "max_new_tokens": 128,
+            "total_tokens_generated": 2048,
+            "total_time_s": 122.368,
+            "throughput_tokens_per_sec": 16.74,
+            "latency_ms_per_token": {
+              "mean": 59.75,
+              "median": 59.748,
+              "p99": 59.776,
+              "min": 59.728,
+              "max": 59.777
+            },
+            "gpu_utilization_pct_mean": [
+              3.0,
+              18.5,
+              17.8,
+              17.5,
+              20.8,
+              17.5,
+              5.5,
+              0.0
+            ],
+            "memory_before_mb": [
+              16501.0,
+              19017.0,
+              19017.0,
+              19017.0,
+              19017.0,
+              19017.0,
+              12835.0,
+              4.0
+            ],
+            "memory_after_mb": [
+              16513.0,
+              20819.0,
+              19027.0,
+              19027.0,
+              20819.0,
+              19027.0,
+              12841.0,
+              4.0
+            ],
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 30.589569641277194,
+                "tokens_per_sec": 16.73773139028126,
+                "ms_per_token": 59.74525320561952
+              },
+              {
+                "batch_idx": 1,
+                "batch_size": 4,
+                "input_tokens": 29,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 30.58073265850544,
+                "tokens_per_sec": 16.742568129988772,
+                "ms_per_token": 59.72799347364344
+              },
+              {
+                "batch_idx": 2,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 30.591944567859173,
+                "tokens_per_sec": 16.73643199974685,
+                "ms_per_token": 59.74989173409995
+              },
+              {
+                "batch_idx": 3,
+                "batch_size": 4,
+                "input_tokens": 31,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 30.605975011363626,
+                "tokens_per_sec": 16.728759655913613,
+                "ms_per_token": 59.77729494406958
+              }
+            ],
+            "config": {
+              "batch_size": 16,
+              "max_new_tokens": 128
+            },
+            "num_gpus": 8
+          },
+          {
+            "experiment": "baseline",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 8,
+            "max_new_tokens": 256,
+            "total_tokens_generated": 2048,
+            "total_time_s": 122.86,
+            "throughput_tokens_per_sec": 16.67,
+            "latency_ms_per_token": {
+              "mean": 59.99,
+              "median": 59.99,
+              "p99": 59.998,
+              "min": 59.982,
+              "max": 59.998
+            },
+            "gpu_utilization_pct_mean": [
+              15.5,
+              18.5,
+              18.5,
+              18.0,
+              18.5,
+              14.0,
+              17.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              16501.0,
+              19017.0,
+              19017.0,
+              19017.0,
+              19017.0,
+              19017.0,
+              12835.0,
+              4.0
+            ],
+            "memory_after_mb": [
+              16513.0,
+              20819.0,
+              19027.0,
+              19027.0,
+              20819.0,
+              19027.0,
+              12841.0,
+              4.0
+            ],
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 256,
+                "total_generated": 1024,
+                "elapsed_s": 61.438411841169,
+                "tokens_per_sec": 16.667097493458193,
+                "ms_per_token": 59.9984490636416
+              },
+              {
+                "batch_idx": 1,
+                "batch_size": 4,
+                "input_tokens": 29,
+                "generated_tokens_per_seq": 256,
+                "total_generated": 1024,
+                "elapsed_s": 61.42114513553679,
+                "tokens_per_sec": 16.671782946090634,
+                "ms_per_token": 59.981587046422646
+              }
+            ],
+            "config": {
+              "batch_size": 8,
+              "max_new_tokens": 256
+            },
+            "num_gpus": 8
+          },
+          {
+            "experiment": "baseline",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 4,
+            "max_new_tokens": 512,
+            "total_tokens_generated": 2048,
+            "total_time_s": 123.312,
+            "throughput_tokens_per_sec": 16.61,
+            "latency_ms_per_token": {
+              "mean": 60.211,
+              "median": 60.211,
+              "p99": 60.211,
+              "min": 60.211,
+              "max": 60.211
+            },
+            "gpu_utilization_pct_mean": [
+              0.0,
+              0.0,
+              38.0,
+              37.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              16501.0,
+              19017.0,
+              19017.0,
+              19017.0,
+              19017.0,
+              19017.0,
+              12835.0,
+              4.0
+            ],
+            "memory_after_mb": [
+              16513.0,
+              20819.0,
+              19027.0,
+              19027.0,
+              20819.0,
+              19027.0,
+              12841.0,
+              4.0
+            ],
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 512,
+                "total_generated": 2048,
+                "elapsed_s": 123.31166890449822,
+                "tokens_per_sec": 16.608322782380995,
+                "ms_per_token": 60.21077583227452
+              }
+            ],
+            "config": {
+              "batch_size": 4,
+              "max_new_tokens": 512
+            },
+            "num_gpus": 8
+          }
+        ]
+      },
+      "expertflow": {
+        "system_info": {
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 1,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 2,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 3,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 4,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 5,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 6,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            },
+            {
+              "index": 7,
+              "name": "NVIDIA H100 80GB HBM3",
+              "driver": "580.65.06",
+              "memory_mb": "81559 MiB"
+            }
+          ],
+          "num_gpus": 8,
+          "cpu_cores": 208,
+          "ram_gb": 1842,
+          "pytorch_version": "2.6.0+cu124",
+          "cuda_version": "12.4",
+          "nccl_version": "2.21.5"
+        },
+        "load_time_s": 25.764575242996216,
+        "expertflow_config": {
+          "num_experts": 8,
+          "top_k": 2,
+          "num_layers": 32,
+          "num_gpus": 8,
+          "ewma_alpha": 0.3,
+          "hot_threshold": 1.3,
+          "cold_threshold": 0.7,
+          "hysteresis_window": 5
+        },
+        "experiments": [
+          {
+            "experiment": "expertflow",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 4,
+            "max_new_tokens": 64,
+            "total_tokens_generated": 256,
+            "total_time_s": 16.525,
+            "throughput_tokens_per_sec": 15.49,
+            "latency_ms_per_token": {
+              "mean": 64.553,
+              "median": 64.553,
+              "p99": 64.553,
+              "min": 64.553,
+              "max": 64.553
+            },
+            "gpu_utilization_pct_mean": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              15.0,
+              35.0,
+              22.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              16497.0,
+              19015.0,
+              19015.0,
+              19015.0,
+              19015.0,
+              19015.0,
+              12833.0,
+              4.0
+            ],
+            "memory_after_mb": [
+              18303.0,
+              20819.0,
+              20819.0,
+              20819.0,
+              20819.0,
+              20819.0,
+              14633.0,
+              4.0
+            ],
+            "expertflow_metrics": {
+              "profiler_overhead_ms": 582.856,
+              "replicator_overhead_ms": 0.0,
+              "dispatcher_overhead_ms": 0.0,
+              "total_overhead_ms": 582.856,
+              "total_replicas_created": 0,
+              "memory_overhead_gb": 0,
+              "dispatch_stats": {
+                "total_dispatches": 0,
+                "local_hits": 0,
+                "remote_dispatches": 0,
+                "local_hit_rate": 0.0
+              }
+            },
+            "routing_analysis": {
+              "expert_activation_counts": [
+                3018.0,
+                3049.0,
+                2800.0,
+                2901.0,
+                3012.0,
+                3189.0,
+                2978.0,
+                2861.0
+              ],
+              "expert_frequency": [
+                0.12676411867141724,
+                0.12806619703769684,
+                0.11760752648115158,
+                0.12184979766607285,
+                0.1265120953321457,
+                0.13394656777381897,
+                0.1250840127468109,
+                0.12016969174146652
+              ],
+              "load_balance_cov": 0.0382,
+              "mean_gini_coefficient": 1.0418,
+              "total_gate_calls": 2048
+            },
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 64,
+                "total_generated": 256,
+                "elapsed_s": 16.52548194117844,
+                "tokens_per_sec": 15.491227481971064,
+                "ms_per_token": 64.55266383272829
+              }
+            ],
+            "config": {
+              "batch_size": 4,
+              "max_new_tokens": 64
+            },
+            "num_gpus": 8
+          },
+          {
+            "experiment": "expertflow",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 8,
+            "max_new_tokens": 128,
+            "total_tokens_generated": 1024,
+            "total_time_s": 66.145,
+            "throughput_tokens_per_sec": 15.48,
+            "latency_ms_per_token": {
+              "mean": 64.595,
+              "median": 64.595,
+              "p99": 64.638,
+              "min": 64.551,
+              "max": 64.639
+            },
+            "gpu_utilization_pct_mean": [
+              0.0,
+              0.0,
+              10.5,
+              18.5,
+              29.0,
+              0.5,
+              11.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              16499.0,
+              19015.0,
+              19015.0,
+              19015.0,
+              19015.0,
+              19015.0,
+              12833.0,
+              4.0
+            ],
+            "memory_after_mb": [
+              18303.0,
+              20819.0,
+              20819.0,
+              20819.0,
+              20819.0,
+              20819.0,
+              14633.0,
+              4.0
+            ],
+            "expertflow_metrics": {
+              "profiler_overhead_ms": 2157.289,
+              "replicator_overhead_ms": 0.0,
+              "dispatcher_overhead_ms": 0.0,
+              "total_overhead_ms": 2157.289,
+              "total_replicas_created": 0,
+              "memory_overhead_gb": 0,
+              "dispatch_stats": {
+                "total_dispatches": 0,
+                "local_hits": 0,
+                "remote_dispatches": 0,
+                "local_hit_rate": 0.0
+              }
+            },
+            "routing_analysis": {
+              "expert_activation_counts": [
+                9845.0,
+                10181.0,
+                9576.0,
+                9467.0,
+                10516.0,
+                10799.0,
+                10393.0,
+                9351.0
+              ],
+              "expert_frequency": [
+                0.12286591529846191,
+                0.127059206366539,
+                0.1195087879896164,
+                0.11814846098423004,
+                0.13124001026153564,
+                0.13477186858654022,
+                0.12970496714115143,
+                0.11670077592134476
+              ],
+              "load_balance_cov": 0.0499,
+              "mean_gini_coefficient": 1.0421,
+              "total_gate_calls": 8192
+            },
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 33.09494279883802,
+                "tokens_per_sec": 15.47064163585672,
+                "ms_per_token": 64.6385601539805
+              },
+              {
+                "batch_idx": 1,
+                "batch_size": 4,
+                "input_tokens": 29,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 33.04993553087115,
+                "tokens_per_sec": 15.491709492799254,
+                "ms_per_token": 64.55065533373272
+              }
+            ],
+            "config": {
+              "batch_size": 8,
+              "max_new_tokens": 128
+            },
+            "num_gpus": 8
+          },
+          {
+            "experiment": "expertflow",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 16,
+            "max_new_tokens": 128,
+            "total_tokens_generated": 2048,
+            "total_time_s": 132.287,
+            "throughput_tokens_per_sec": 15.48,
+            "latency_ms_per_token": {
+              "mean": 64.593,
+              "median": 64.604,
+              "p99": 64.656,
+              "min": 64.509,
+              "max": 64.656
+            },
+            "gpu_utilization_pct_mean": [
+              0.0,
+              3.8,
+              7.0,
+              20.0,
+              23.0,
+              12.8,
+              22.2,
+              0.0
+            ],
+            "memory_before_mb": [
+              16499.0,
+              19015.0,
+              19015.0,
+              19015.0,
+              19015.0,
+              19015.0,
+              12833.0,
+              4.0
+            ],
+            "memory_after_mb": [
+              18305.0,
+              20819.0,
+              20819.0,
+              20819.0,
+              20819.0,
+              20819.0,
+              14633.0,
+              4.0
+            ],
+            "expertflow_metrics": {
+              "profiler_overhead_ms": 4314.21,
+              "replicator_overhead_ms": 0.0,
+              "dispatcher_overhead_ms": 0.0,
+              "total_overhead_ms": 4314.21,
+              "total_replicas_created": 0,
+              "memory_overhead_gb": 0,
+              "dispatch_stats": {
+                "total_dispatches": 0,
+                "local_hits": 0,
+                "remote_dispatches": 0,
+                "local_hit_rate": 0.0
+              }
+            },
+            "routing_analysis": {
+              "expert_activation_counts": [
+                19840.0,
+                20348.0,
+                19454.0,
+                18920.0,
+                21058.0,
+                21519.0,
+                20933.0,
+                18696.0
+              ],
+              "expert_frequency": [
+                0.12340764701366425,
+                0.12656748294830322,
+                0.12100666761398315,
+                0.11768510937690735,
+                0.13098378479480743,
+                0.13385125994682312,
+                0.13020625710487366,
+                0.11629179865121841
+              ],
+              "load_balance_cov": 0.0483,
+              "mean_gini_coefficient": 1.0416,
+              "total_gate_calls": 16384
+            },
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 33.10379673540592,
+                "tokens_per_sec": 15.466503860337994,
+                "ms_per_token": 64.65585299883969
+              },
+              {
+                "batch_idx": 1,
+                "batch_size": 4,
+                "input_tokens": 29,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 33.05392804928124,
+                "tokens_per_sec": 15.489838279935794,
+                "ms_per_token": 64.55845322125242
+              },
+              {
+                "batch_idx": 2,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 33.02851736731827,
+                "tokens_per_sec": 15.501755477120634,
+                "ms_per_token": 64.5088229830435
+              },
+              {
+                "batch_idx": 3,
+                "batch_size": 4,
+                "input_tokens": 31,
+                "generated_tokens_per_seq": 128,
+                "total_generated": 512,
+                "elapsed_s": 33.10032675601542,
+                "tokens_per_sec": 15.468125247644352,
+                "ms_per_token": 64.64907569534262
+              }
+            ],
+            "config": {
+              "batch_size": 16,
+              "max_new_tokens": 128
+            },
+            "num_gpus": 8
+          },
+          {
+            "experiment": "expertflow",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 8,
+            "max_new_tokens": 256,
+            "total_tokens_generated": 2048,
+            "total_time_s": 132.661,
+            "throughput_tokens_per_sec": 15.44,
+            "latency_ms_per_token": {
+              "mean": 64.776,
+              "median": 64.776,
+              "p99": 64.785,
+              "min": 64.766,
+              "max": 64.785
+            },
+            "gpu_utilization_pct_mean": [
+              0.0,
+              0.0,
+              18.5,
+              5.0,
+              18.5,
+              0.0,
+              2.5,
+              0.0
+            ],
+            "memory_before_mb": [
+              16499.0,
+              19015.0,
+              19015.0,
+              19015.0,
+              19015.0,
+              19015.0,
+              12833.0,
+              4.0
+            ],
+            "memory_after_mb": [
+              18305.0,
+              20819.0,
+              20819.0,
+              20819.0,
+              20819.0,
+              20819.0,
+              14633.0,
+              4.0
+            ],
+            "expertflow_metrics": {
+              "profiler_overhead_ms": 4141.701,
+              "replicator_overhead_ms": 0.0,
+              "dispatcher_overhead_ms": 0.0,
+              "total_overhead_ms": 4141.701,
+              "total_replicas_created": 0,
+              "memory_overhead_gb": 0,
+              "dispatch_stats": {
+                "total_dispatches": 0,
+                "local_hits": 0,
+                "remote_dispatches": 0,
+                "local_hit_rate": 0.0
+              }
+            },
+            "routing_analysis": {
+              "expert_activation_counts": [
+                17991.0,
+                18391.0,
+                17738.0,
+                16917.0,
+                19257.0,
+                19492.0,
+                18793.0,
+                17085.0
+              ],
+              "expert_frequency": [
+                0.12351027131080627,
+                0.1262563169002533,
+                0.12177339941263199,
+                0.11613713949918747,
+                0.13220150768756866,
+                0.13381481170654297,
+                0.12901608645915985,
+                0.11729047447443008
+              ],
+              "load_balance_cov": 0.0488,
+              "mean_gini_coefficient": 1.0412,
+              "total_gate_calls": 16384
+            },
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 256,
+                "total_generated": 1024,
+                "elapsed_s": 66.34019146300852,
+                "tokens_per_sec": 15.435590061131874,
+                "ms_per_token": 64.78534322559426
+              },
+              {
+                "batch_idx": 1,
+                "batch_size": 4,
+                "input_tokens": 29,
+                "generated_tokens_per_seq": 256,
+                "total_generated": 1024,
+                "elapsed_s": 66.32068097218871,
+                "tokens_per_sec": 15.440130966529278,
+                "ms_per_token": 64.76629001190304
+              }
+            ],
+            "config": {
+              "batch_size": 8,
+              "max_new_tokens": 256
+            },
+            "num_gpus": 8
+          },
+          {
+            "experiment": "expertflow",
+            "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+            "num_prompts": 4,
+            "max_new_tokens": 512,
+            "total_tokens_generated": 2048,
+            "total_time_s": 133.459,
+            "throughput_tokens_per_sec": 15.35,
+            "latency_ms_per_token": {
+              "mean": 65.165,
+              "median": 65.165,
+              "p99": 65.165,
+              "min": 65.165,
+              "max": 65.165
+            },
+            "gpu_utilization_pct_mean": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              37.0,
+              37.0,
+              0.0,
+              0.0
+            ],
+            "memory_before_mb": [
+              16499.0,
+              19015.0,
+              19015.0,
+              19015.0,
+              19015.0,
+              19015.0,
+              12833.0,
+              4.0
+            ],
+            "memory_after_mb": [
+              18303.0,
+              20819.0,
+              20819.0,
+              20819.0,
+              20819.0,
+              20819.0,
+              14633.0,
+              4.0
+            ],
+            "expertflow_metrics": {
+              "profiler_overhead_ms": 4148.379,
+              "replicator_overhead_ms": 0.0,
+              "dispatcher_overhead_ms": 0.0,
+              "total_overhead_ms": 4148.379,
+              "total_replicas_created": 0,
+              "memory_overhead_gb": 0,
+              "dispatch_stats": {
+                "total_dispatches": 0,
+                "local_hits": 0,
+                "remote_dispatches": 0,
+                "local_hit_rate": 0.0
+              }
+            },
+            "routing_analysis": {
+              "expert_activation_counts": [
+                17252.0,
+                17616.0,
+                17021.0,
+                15951.0,
+                18042.0,
+                18519.0,
+                17769.0,
+                16326.0
+              ],
+              "expert_frequency": [
+                0.12456677109003067,
+                0.12719501554965973,
+                0.12289885431528091,
+                0.11517300456762314,
+                0.13027091324329376,
+                0.13371504843235016,
+                0.12829972803592682,
+                0.11788065731525421
+              ],
+              "load_balance_cov": 0.0466,
+              "mean_gini_coefficient": 1.0401,
+              "total_gate_calls": 16384
+            },
+            "per_batch_details": [
+              {
+                "batch_idx": 0,
+                "batch_size": 4,
+                "input_tokens": 30,
+                "generated_tokens_per_seq": 512,
+                "total_generated": 2048,
+                "elapsed_s": 133.458713369444,
+                "tokens_per_sec": 15.345569789292597,
+                "ms_per_token": 65.16538738742383
+              }
+            ],
+            "config": {
+              "batch_size": 4,
+              "max_new_tokens": 512
+            },
+            "num_gpus": 8
+          }
+        ]
+      }
+    }
+  ]
+}

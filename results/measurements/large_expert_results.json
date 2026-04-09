@@ -1,0 +1,104 @@
+{
+  "experiments": [
+    {
+      "model": "mixtral_8e",
+      "label": "Mixtral-8x7B (8E, k=2)",
+      "num_experts": 8,
+      "top_k": 2,
+      "num_layers": 32,
+      "expert_size_gb": 0.33,
+      "distribution_gini": 0.3121,
+      "num_tokens": 1000,
+      "static": {
+        "remote_pct": 87.5,
+        "load_balance_cov": 0.5479,
+        "replicas": 0,
+        "memory_gb": 0
+      },
+      "expertflow": {
+        "remote_pct": 70.29,
+        "load_balance_cov": 0.2841,
+        "replicas": 227,
+        "memory_gb": 74.91,
+        "dispatch_local_hit_rate": 0.2971
+      },
+      "cov_improvement_pct": 48.15,
+      "remote_reduction_pct": 19.67
+    },
+    {
+      "model": "custom_32e",
+      "label": "Custom-32E (32E, k=4)",
+      "num_experts": 32,
+      "top_k": 4,
+      "num_layers": 32,
+      "expert_size_gb": 0.12,
+      "distribution_gini": 0.4281,
+      "num_tokens": 1000,
+      "static": {
+        "remote_pct": 87.58,
+        "load_balance_cov": 0.3457,
+        "replicas": 0,
+        "memory_gb": 0
+      },
+      "expertflow": {
+        "remote_pct": 75.45,
+        "load_balance_cov": 0.1143,
+        "replicas": 664,
+        "memory_gb": 79.68,
+        "dispatch_local_hit_rate": 0.2455
+      },
+      "cov_improvement_pct": 66.94,
+      "remote_reduction_pct": 13.85
+    },
+    {
+      "model": "custom_64e",
+      "label": "Custom-64E (64E, k=6)",
+      "num_experts": 64,
+      "top_k": 6,
+      "num_layers": 48,
+      "expert_size_gb": 0.08,
+      "distribution_gini": 0.4703,
+      "num_tokens": 1000,
+      "static": {
+        "remote_pct": 87.55,
+        "load_balance_cov": 0.2619,
+        "replicas": 0,
+        "memory_gb": 0
+      },
+      "expertflow": {
+        "remote_pct": 80.67,
+        "load_balance_cov": 0.1054,
+        "replicas": 992,
+        "memory_gb": 79.36,
+        "dispatch_local_hit_rate": 0.1933
+      },
+      "cov_improvement_pct": 59.76,
+      "remote_reduction_pct": 7.86
+    },
+    {
+      "model": "deepseek_160e",
+      "label": "DeepSeek-V2 (160E, k=6)",
+      "num_experts": 160,
+      "top_k": 6,
+      "num_layers": 60,
+      "expert_size_gb": 0.05,
+      "distribution_gini": 0.514,
+      "num_tokens": 1000,
+      "static": {
+        "remote_pct": 87.45,
+        "load_balance_cov": 0.1975,
+        "replicas": 0,
+        "memory_gb": 0
+      },
+      "expertflow": {
+        "remote_pct": 80.31,
+        "load_balance_cov": 0.0399,
+        "replicas": 1592,
+        "memory_gb": 79.6,
+        "dispatch_local_hit_rate": 0.1969
+      },
+      "cov_improvement_pct": 79.8,
+      "remote_reduction_pct": 8.16
+    }
+  ]
+}

@@ -1,0 +1,543 @@
+{
+  "metadata": {
+    "model": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+    "layer_idx": 16,
+    "num_gpus": 8,
+    "gpu_name": "NVIDIA H100 80GB HBM3",
+    "num_experts": 8,
+    "top_k": 2,
+    "hidden_size": 4096,
+    "intermediate_size": 14336,
+    "warmup_iters": 3,
+    "bench_iters": 20,
+    "batch_sizes": [
+      32,
+      64,
+      128,
+      256,
+      512
+    ],
+    "timestamp": "2026-03-08 06:16:09"
+  },
+  "profiling": {
+    "hot_experts": [
+      1,
+      0,
+      5
+    ],
+    "freq_pct": [
+      13.906249046325684,
+      12.8828125,
+      12.4765625,
+      13.890625953674316,
+      11.1953125,
+      11.6953125,
+      11.796875,
+      12.15625
+    ],
+    "heat_scores": [
+      0.13973551988601685,
+      0.14389216899871826,
+      0.11619482934474945,
+      0.13130322098731995,
+      0.09790408611297607,
+      0.13735872507095337,
+      0.10932150483131409,
+      0.12428991496562958
+    ]
+  },
+  "replication_results": {
+    "baseline": {
+      "32": {
+        "latency_mean_ms": 2.728191576898098,
+        "latency_std_ms": 0.019092272594810836,
+        "latency_p50_ms": 2.729330211877823,
+        "latency_p99_ms": 2.7705781161785126,
+        "throughput_tokens_per_sec": 11729.381569450996,
+        "cross_gpu_transfers": 53.0,
+        "local_computations": 11.0,
+        "bytes_transferred": 868352.0,
+        "total_dispatches": 64.0,
+        "local_hit_rate": 0.171875
+      },
+      "64": {
+        "latency_mean_ms": 2.798724267631769,
+        "latency_std_ms": 0.02468190646060736,
+        "latency_p50_ms": 2.79099028557539,
+        "latency_p99_ms": 2.8415427915751934,
+        "throughput_tokens_per_sec": 22867.561745964947,
+        "cross_gpu_transfers": 110.0,
+        "local_computations": 18.0,
+        "bytes_transferred": 1802240.0,
+        "total_dispatches": 128.0,
+        "local_hit_rate": 0.140625
+      },
+      "128": {
+        "latency_mean_ms": 2.789702359586954,
+        "latency_std_ms": 0.05076932593106582,
+        "latency_p50_ms": 2.778521738946438,
+        "latency_p99_ms": 2.8828617557883263,
+        "throughput_tokens_per_sec": 45883.03105531007,
+        "cross_gpu_transfers": 214.0,
+        "local_computations": 42.0,
+        "bytes_transferred": 3506176.0,
+        "total_dispatches": 256.0,
+        "local_hit_rate": 0.1640625
+      },
+      "256": {
+        "latency_mean_ms": 2.933685202151537,
+        "latency_std_ms": 0.08143482110517025,
+        "latency_p50_ms": 2.887195907533169,
+        "latency_p99_ms": 3.074904754757881,
+        "throughput_tokens_per_sec": 87262.25970402415,
+        "cross_gpu_transfers": 442.0,
+        "local_computations": 70.0,
+        "bytes_transferred": 7241728.0,
+        "total_dispatches": 512.0,
+        "local_hit_rate": 0.13671875
+      },
+      "512": {
+        "latency_mean_ms": 3.059915639460087,
+        "latency_std_ms": 0.022735087200140943,
+        "latency_p50_ms": 3.05141881108284,
+        "latency_p99_ms": 3.0949718691408634,
+        "throughput_tokens_per_sec": 167324.87438455687,
+        "cross_gpu_transfers": 859.0,
+        "local_computations": 165.0,
+        "bytes_transferred": 14073856.0,
+        "total_dispatches": 1024.0,
+        "local_hit_rate": 0.1611328125
+      }
+    },
+    "replicate_top1": {
+      "batch_results": {
+        "32": {
+          "latency_mean_ms": 2.7375783771276474,
+          "latency_std_ms": 0.025150394731717273,
+          "latency_p50_ms": 2.7366094291210175,
+          "latency_p99_ms": 2.7864284440875053,
+          "throughput_tokens_per_sec": 11689.163045470646,
+          "cross_gpu_transfers": 52.0,
+          "local_computations": 12.0,
+          "bytes_transferred": 851968.0,
+          "total_dispatches": 64.0,
+          "local_hit_rate": 0.1875
+        },
+        "64": {
+          "latency_mean_ms": 2.761164680123329,
+          "latency_std_ms": 0.0337104951830698,
+          "latency_p50_ms": 2.758062444627285,
+          "latency_p99_ms": 2.840224262326956,
+          "throughput_tokens_per_sec": 23178.624752342334,
+          "cross_gpu_transfers": 99.0,
+          "local_computations": 29.0,
+          "bytes_transferred": 1622016.0,
+          "total_dispatches": 128.0,
+          "local_hit_rate": 0.2265625
+        },
+        "128": {
+          "latency_mean_ms": 2.716265246272087,
+          "latency_std_ms": 0.023543421022166524,
+          "latency_p50_ms": 2.720803953707218,
+          "latency_p99_ms": 2.7648907899856567,
+          "throughput_tokens_per_sec": 47123.52748895654,
+          "cross_gpu_transfers": 184.0,
+          "local_computations": 72.0,
+          "bytes_transferred": 3014656.0,
+          "total_dispatches": 256.0,
+          "local_hit_rate": 0.28125
+        },
+        "256": {
+          "latency_mean_ms": 2.8252153657376766,
+          "latency_std_ms": 0.022803900854639955,
+          "latency_p50_ms": 2.8198091313242912,
+          "latency_p99_ms": 2.8667225129902363,
+          "throughput_tokens_per_sec": 90612.56111820602,
+          "cross_gpu_transfers": 383.0,
+          "local_computations": 129.0,
+          "bytes_transferred": 6275072.0,
+          "total_dispatches": 512.0,
+          "local_hit_rate": 0.251953125
+        },
+        "512": {
+          "latency_mean_ms": 3.0203809961676598,
+          "latency_std_ms": 0.02197316474162503,
+          "latency_p50_ms": 3.021620213985443,
+          "latency_p99_ms": 3.0674365162849426,
+          "throughput_tokens_per_sec": 169515.0382185689,
+          "cross_gpu_transfers": 734.0,
+          "local_computations": 290.0,
+          "bytes_transferred": 12025856.0,
+          "total_dispatches": 1024.0,
+          "local_hit_rate": 0.283203125
+        }
+      },
+      "replicated_experts": [
+        1
+      ],
+      "replication_times": [
+        {
+          "expert": 1,
+          "time_ms": 1.6889646649360657
+        }
+      ],
+      "gpu0_memory_mb": 672.0
+    },
+    "replicate_top2": {
+      "batch_results": {
+        "32": {
+          "latency_mean_ms": 2.738063782453537,
+          "latency_std_ms": 0.06575614416040068,
+          "latency_p50_ms": 2.723206765949726,
+          "latency_p99_ms": 2.908613942563534,
+          "throughput_tokens_per_sec": 11687.090784760789,
+          "cross_gpu_transfers": 43.0,
+          "local_computations": 21.0,
+          "bytes_transferred": 704512.0,
+          "total_dispatches": 64.0,
+          "local_hit_rate": 0.328125
+        },
+        "64": {
+          "latency_mean_ms": 2.7169059962034225,
+          "latency_std_ms": 0.03041010369783314,
+          "latency_p50_ms": 2.7230363339185715,
+          "latency_p99_ms": 2.778005599975586,
+          "throughput_tokens_per_sec": 23556.206983028842,
+          "cross_gpu_transfers": 94.0,
+          "local_computations": 34.0,
+          "bytes_transferred": 1540096.0,
+          "total_dispatches": 128.0,
+          "local_hit_rate": 0.265625
+        },
+        "128": {
+          "latency_mean_ms": 2.6840556412935257,
+          "latency_std_ms": 0.027501360675563847,
+          "latency_p50_ms": 2.685711719095707,
+          "latency_p99_ms": 2.7452946826815605,
+          "throughput_tokens_per_sec": 47689.02627454959,
+          "cross_gpu_transfers": 197.0,
+          "local_computations": 59.0,
+          "bytes_transferred": 3227648.0,
+          "total_dispatches": 256.0,
+          "local_hit_rate": 0.23046875
+        },
+        "256": {
+          "latency_mean_ms": 2.8041044250130653,
+          "latency_std_ms": 0.025513660403938782,
+          "latency_p50_ms": 2.810555510222912,
+          "latency_p99_ms": 2.845800220966339,
+          "throughput_tokens_per_sec": 91294.74555813205,
+          "cross_gpu_transfers": 379.0,
+          "local_computations": 133.0,
+          "bytes_transferred": 6209536.0,
+          "total_dispatches": 512.0,
+          "local_hit_rate": 0.259765625
+        },
+        "512": {
+          "latency_mean_ms": 3.0239964835345745,
+          "latency_std_ms": 0.02426793748945509,
+          "latency_p50_ms": 3.026316873729229,
+          "latency_p99_ms": 3.0811120197176933,
+          "throughput_tokens_per_sec": 169312.3661974477,
+          "cross_gpu_transfers": 749.0,
+          "local_computations": 275.0,
+          "bytes_transferred": 12271616.0,
+          "total_dispatches": 1024.0,
+          "local_hit_rate": 0.2685546875
+        }
+      },
+      "replicated_experts": [
+        1,
+        0
+      ],
+      "replication_times": [],
+      "gpu0_memory_mb": 672.0
+    },
+    "replicate_top3": {
+      "batch_results": {
+        "32": {
+          "latency_mean_ms": 2.6495263911783695,
+          "latency_std_ms": 0.02949614262141129,
+          "latency_p50_ms": 2.642236649990082,
+          "latency_p99_ms": 2.702049445360899,
+          "throughput_tokens_per_sec": 12077.63021593006,
+          "cross_gpu_transfers": 42.0,
+          "local_computations": 22.0,
+          "bytes_transferred": 688128.0,
+          "total_dispatches": 64.0,
+          "local_hit_rate": 0.34375
+        },
+        "64": {
+          "latency_mean_ms": 2.6921484619379044,
+          "latency_std_ms": 0.04623166356262925,
+          "latency_p50_ms": 2.6812218129634857,
+          "latency_p99_ms": 2.771790362894535,
+          "throughput_tokens_per_sec": 23772.834561259864,
+          "cross_gpu_transfers": 77.0,
+          "local_computations": 51.0,
+          "bytes_transferred": 1261568.0,
+          "total_dispatches": 128.0,
+          "local_hit_rate": 0.3984375
+        },
+        "128": {
+          "latency_mean_ms": 2.6521737687289715,
+          "latency_std_ms": 0.026229286662699712,
+          "latency_p50_ms": 2.644800581037998,
+          "latency_p99_ms": 2.7055636420845985,
+          "throughput_tokens_per_sec": 48262.297708095786,
+          "cross_gpu_transfers": 161.0,
+          "local_computations": 95.0,
+          "bytes_transferred": 2637824.0,
+          "total_dispatches": 256.0,
+          "local_hit_rate": 0.37109375
+        },
+        "256": {
+          "latency_mean_ms": 2.7736689895391464,
+          "latency_std_ms": 0.03786616541284857,
+          "latency_p50_ms": 2.771134488284588,
+          "latency_p99_ms": 2.866279575973749,
+          "throughput_tokens_per_sec": 92296.5216705744,
+          "cross_gpu_transfers": 312.0,
+          "local_computations": 200.0,
+          "bytes_transferred": 5111808.0,
+          "total_dispatches": 512.0,
+          "local_hit_rate": 0.390625
+        },
+        "512": {
+          "latency_mean_ms": 2.993248775601387,
+          "latency_std_ms": 0.02653410054861078,
+          "latency_p50_ms": 2.988445572555065,
+          "latency_p99_ms": 3.044175747781992,
+          "throughput_tokens_per_sec": 171051.6025842629,
+          "cross_gpu_transfers": 607.0,
+          "local_computations": 417.0,
+          "bytes_transferred": 9945088.0,
+          "total_dispatches": 1024.0,
+          "local_hit_rate": 0.4072265625
+        }
+      },
+      "replicated_experts": [
+        1,
+        0,
+        5
+      ],
+      "replication_times": [
+        {
+          "expert": 5,
+          "time_ms": 1.875048503279686
+        }
+      ],
+      "gpu0_memory_mb": 1008.0
+    },
+    "multi_gpu": {
+      "0": {
+        "baseline": {
+          "latency_mean_ms": 2.7138538658618927,
+          "latency_std_ms": 0.021770535807201934,
+          "latency_p50_ms": 2.7094827964901924,
+          "latency_p99_ms": 2.766838241368532,
+          "throughput_tokens_per_sec": 47165.398848529556,
+          "cross_gpu_transfers": 218.0,
+          "local_computations": 38.0,
+          "bytes_transferred": 3571712.0,
+          "total_dispatches": 256.0,
+          "local_hit_rate": 0.1484375
+        },
+        "expertflow": {
+          "latency_mean_ms": 2.6555982418358326,
+          "latency_std_ms": 0.024267417949029417,
+          "latency_p50_ms": 2.6555946096777916,
+          "latency_p99_ms": 2.698603179305792,
+          "throughput_tokens_per_sec": 48200.06203630891,
+          "cross_gpu_transfers": 164.0,
+          "local_computations": 92.0,
+          "bytes_transferred": 2686976.0,
+          "total_dispatches": 256.0,
+          "local_hit_rate": 0.359375
+        },
+        "speedup": 1.021936911656406,
+        "cross_gpu_reduction": 0.24770642201834858
+      },
+      "1": {
+        "baseline": {
+          "latency_mean_ms": 2.755647525191307,
+          "latency_std_ms": 0.026138195046680277,
+          "latency_p50_ms": 2.7547813951969147,
+          "latency_p99_ms": 2.812855653464794,
+          "throughput_tokens_per_sec": 46450.06258233762,
+          "cross_gpu_transfers": 231.0,
+          "local_computations": 25.0,
+          "bytes_transferred": 3784704.0,
+          "total_dispatches": 256.0,
+          "local_hit_rate": 0.09765625
+        },
+        "expertflow": {
+          "latency_mean_ms": 2.9881450347602367,
+          "latency_std_ms": 0.17431911843720882,
+          "latency_p50_ms": 2.969859167933464,
+          "latency_p99_ms": 3.3129589818418026,
+          "throughput_tokens_per_sec": 42835.939524692614,
+          "cross_gpu_transfers": 224.0,
+          "local_computations": 32.0,
+          "bytes_transferred": 3670016.0,
+          "total_dispatches": 256.0,
+          "local_hit_rate": 0.125
+        },
+        "speedup": 0.9221933651598726,
+        "cross_gpu_reduction": 0.030303030303030276
+      },
+      "2": {
+        "baseline": {
+          "latency_mean_ms": 2.767506055533886,
+          "latency_std_ms": 0.06364926474726047,
+          "latency_p50_ms": 2.7510588988661766,
+          "latency_p99_ms": 2.973930370062589,
+          "throughput_tokens_per_sec": 46251.02797663336,
+          "cross_gpu_transfers": 217.0,
+          "local_computations": 39.0,
+          "bytes_transferred": 3555328.0,
+          "total_dispatches": 256.0,
+          "local_hit_rate": 0.15234375
+        },
+        "expertflow": {
+          "latency_mean_ms": 2.8082147240638733,
+          "latency_std_ms": 0.07269972912228427,
+          "latency_p50_ms": 2.7878405526280403,
+          "latency_p99_ms": 3.0153262615203857,
+          "throughput_tokens_per_sec": 45580.56009861182,
+          "cross_gpu_transfers": 227.0,
+          "local_computations": 29.0,
+          "bytes_transferred": 3719168.0,
+          "total_dispatches": 256.0,
+          "local_hit_rate": 0.11328125
+        },
+        "speedup": 0.9855037194338628,
+        "cross_gpu_reduction": -0.04608294930875578
+      },
+      "3": {
+        "baseline": {
+          "latency_mean_ms": 2.734208758920431,
+          "latency_std_ms": 0.029995807290406795,
+          "latency_p50_ms": 2.734951674938202,
+          "latency_p99_ms": 2.7868742495775223,
+          "throughput_tokens_per_sec": 46814.27472660838,
+          "cross_gpu_transfers": 224.0,
+          "local_computations": 32.0,
+          "bytes_transferred": 3670016.0,
+          "total_dispatches": 256.0,
+          "local_hit_rate": 0.125
+        },
+        "expertflow": {
+          "latency_mean_ms": 2.7706616558134556,
+          "latency_std_ms": 0.03209236754345676,
+          "latency_p50_ms": 2.7704546228051186,
+          "latency_p99_ms": 2.829338926821947,
+          "throughput_tokens_per_sec": 46198.351116394144,
+          "cross_gpu_transfers": 217.0,
+          "local_computations": 39.0,
+          "bytes_transferred": 3555328.0,
+          "total_dispatches": 256.0,
+          "local_hit_rate": 0.15234375
+        },
+        "speedup": 0.9868432521103621,
+        "cross_gpu_reduction": 0.03125
+      }
+    }
+  },
+  "memory_overhead": {
+    "0": {
+      "before_mb": 336.0,
+      "after_mb": 1008.0,
+      "overhead_mb": 672.0
+    },
+    "1": {
+      "before_mb": 336.0,
+      "after_mb": 336.0,
+      "overhead_mb": 0.0
+    },
+    "2": {
+      "before_mb": 336.0,
+      "after_mb": 336.0,
+      "overhead_mb": 0.0
+    },
+    "3": {
+      "before_mb": 336.0,
+      "after_mb": 336.0,
+      "overhead_mb": 0.0
+    },
+    "4": {
+      "before_mb": 336.0,
+      "after_mb": 336.0,
+      "overhead_mb": 0.0
+    },
+    "5": {
+      "before_mb": 336.0,
+      "after_mb": 336.0,
+      "overhead_mb": 0.0
+    },
+    "6": {
+      "before_mb": 336.0,
+      "after_mb": 336.0,
+      "overhead_mb": 0.0
+    },
+    "7": {
+      "before_mb": 336.0,
+      "after_mb": 336.0,
+      "overhead_mb": 0.0
+    }
+  },
+  "summary": {
+    "batch_comparisons": {
+      "32": {
+        "baseline_lat_ms": 2.728191576898098,
+        "ef_lat_ms": 2.6495263911783695,
+        "speedup": 1.0296902819996983,
+        "cross_gpu_reduction": 0.2075471698113207,
+        "throughput_gain_pct": 2.9690281999698254,
+        "baseline_local_hit": 0.171875,
+        "ef_local_hit": 0.34375
+      },
+      "64": {
+        "baseline_lat_ms": 2.798724267631769,
+        "ef_lat_ms": 2.6921484619379044,
+        "speedup": 1.0395876405780191,
+        "cross_gpu_reduction": 0.30000000000000004,
+        "throughput_gain_pct": 3.958764057801889,
+        "baseline_local_hit": 0.140625,
+        "ef_local_hit": 0.3984375
+      },
+      "128": {
+        "baseline_lat_ms": 2.789702359586954,
+        "ef_lat_ms": 2.6521737687289715,
+        "speedup": 1.0518550452762723,
+        "cross_gpu_reduction": 0.24766355140186913,
+        "throughput_gain_pct": 5.185504527627227,
+        "baseline_local_hit": 0.1640625,
+        "ef_local_hit": 0.37109375
+      },
+      "256": {
+        "baseline_lat_ms": 2.933685202151537,
+        "ef_lat_ms": 2.7736689895391464,
+        "speedup": 1.0576911712305577,
+        "cross_gpu_reduction": 0.2941176470588235,
+        "throughput_gain_pct": 5.769117123055767,
+        "baseline_local_hit": 0.13671875,
+        "ef_local_hit": 0.390625
+      },
+      "512": {
+        "baseline_lat_ms": 3.059915639460087,
+        "ef_lat_ms": 2.993248775601387,
+        "speedup": 1.0222724099654248,
+        "cross_gpu_reduction": 0.29336437718277064,
+        "throughput_gain_pct": 2.2272409965424567,
+        "baseline_local_hit": 0.1611328125,
+        "ef_local_hit": 0.4072265625
+      }
+    },
+    "averages": {
+      "mean_speedup": 1.0402193098099943,
+      "mean_xfer_reduction": 0.2685385490909568,
+      "mean_tput_gain_pct": 4.021930980999433
+    }
+  }
+}
